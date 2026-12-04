@@ -22,6 +22,127 @@
 "hero": false
 },
 {
+"id": "aj_yoga_brique",
+"file": "img/ajout/yoga_brique.jpg",
+"thumb": "img/ajout/t_yoga_brique.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Salles de yoga sous la charpente",
+"title": "Murs de brique et lumière du matin",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_yoga_enduit",
+"file": "img/ajout/yoga_enduit.jpg",
+"thumb": "img/ajout/t_yoga_enduit.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Salles de yoga sous la charpente",
+"title": "Murs enduits, lumière douce",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_yoga_tapis",
+"file": "img/ajout/yoga_tapis.jpg",
+"thumb": "img/ajout/t_yoga_tapis.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Salles de yoga sous la charpente",
+"title": "Tapis et coussins, pignon et petite fenêtre",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_yoga_soir",
+"file": "img/ajout/yoga_soir.jpg",
+"thumb": "img/ajout/t_yoga_soir.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Salles de yoga sous la charpente",
+"title": "Le soir, à la bougie",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_v16_cour",
+"file": "img/ajout/v16_cour.jpg",
+"thumb": "img/ajout/t_v16_cour.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Vues d’ensemble",
+"title": "La cour plantée, la grange et le logis",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_v16_grange_ouest",
+"file": "img/ajout/v16_grange_ouest.jpg",
+"thumb": "img/ajout/t_v16_grange_ouest.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Vues d’ensemble",
+"title": "La grange côté ouest et ses jardins privés",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_v16_grange_etage",
+"file": "img/ajout/v16_grange_etage.jpg",
+"thumb": "img/ajout/t_v16_grange_etage.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Vues d’ensemble",
+"title": "Étage de la grange, séjour sous la charpente",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_v16_grange_rez",
+"file": "img/ajout/v16_grange_rez.jpg",
+"thumb": "img/ajout/t_v16_grange_rez.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Vues d’ensemble",
+"title": "Rez de la grange, séjour et cuisine entre les piliers",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_v16_yoga",
+"file": "img/ajout/v16_yoga.jpg",
+"thumb": "img/ajout/t_v16_yoga.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Vues d’ensemble",
+"title": "Salle de yoga au rez, entre les piliers",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_v16_logis_combles",
+"file": "img/ajout/v16_logis_combles.jpg",
+"thumb": "img/ajout/t_v16_logis_combles.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Vues d’ensemble",
+"title": "Combles du logis, chambre sous la charpente",
+"isNew": false,
+"hero": false
+},
+{
+"id": "aj_v16_ecuries",
+"file": "img/ajout/v16_ecuries.jpg",
+"thumb": "img/ajout/t_v16_ecuries.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Vues d’ensemble",
+"title": "Écuries, séjour-cuisine sous la charpente",
+"isNew": false,
+"hero": false
+},
+{
 "id": "v33_F01",
 "file": "img/v33/F01.jpg",
 "thumb": "img/v33/t_F01.jpg",
