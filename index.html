@@ -586,7 +586,11 @@ function init3d() {
   const box = $('g3d'); const R = new THREE.WebGLRenderer({ antialias: true }); R.setPixelRatio(Math.min(2, window.devicePixelRatio || 1)); box.prepend(R.domElement);
   R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
   const S3 = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, 1.6, 0.5, 1400);
-  const ctl = new THREE.OrbitControls(cam, R.domElement); ctl.enableDamping = true; ctl.maxPolarAngle = Math.PI * .49;
+  const ctl = new THREE.OrbitControls(cam, R.domElement); ctl.enableDamping = true; ctl.dampingFactor = .07; ctl.maxPolarAngle = Math.PI * .47; ctl.minPolarAngle = Math.PI * .08;
+  ctl.zoomSpeed = .35; ctl.rotateSpeed = .45; ctl.panSpeed = .45; ctl.minDistance = 30; ctl.maxDistance = 215; ctl.screenSpacePanning = false;
+  ctl.addEventListener('change', () => { const c0 = T.home, t = ctl.target; if (!c0) return;   // le centre de la vue reste sur le domaine
+    const dx = t.x - c0.x, dz = t.z - c0.z, d = Math.hypot(dx, dz), L = 22; if (d > L) { const k = L / d; const nx = c0.x + dx * k, nz = c0.z + dz * k; cam.position.x += nx - t.x; cam.position.z += nz - t.z; t.x = nx; t.z = nz }
+    if (t.y < 0) { cam.position.y -= t.y; t.y = 0 } if (t.y > 8) { cam.position.y -= t.y - 8; t.y = 8 } });
   const hemi = new THREE.HemisphereLight(0xfdf6ec, 0x8c8270, .7); S3.add(hemi);
   const sun = new THREE.DirectionalLight(0xfff1dc, 1); sun.target.position.set(24, 0, -52); S3.add(sun, sun.target);
   sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); Object.assign(sun.shadow.camera, { left: -100, right: 100, top: 100, bottom: -100, near: 1, far: 420 }); sun.shadow.bias = -0.0003; sun.shadow.normalBias = .04;
@@ -660,9 +664,9 @@ function buildLand() {
   });
 }
 function resetCam() {
-  if (mode3 === 'rendu') { T.cam.position.set(150, 118, 58); T.ctl.target.set(26, 0, -48) }
-  else { T.cam.position.set(92, 62, 48); T.ctl.target.set(31, 2, -17) }
-  T.ctl.update();
+  if (mode3 === 'rendu') { T.cam.position.set(150, 118, 58); T.ctl.target.set(26, 0, -48); T.ctl.maxDistance = 215 }
+  else { T.cam.position.set(92, 62, 48); T.ctl.target.set(31, 2, -17); T.ctl.maxDistance = 125 }
+  T.home = T.ctl.target.clone(); T.ctl.update();
 }
 function applySun() {
   if (!T.ready) return;
