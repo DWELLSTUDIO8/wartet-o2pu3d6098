@@ -328,7 +328,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
       <div class="glass" id="tip" hidden></div>
     </section>
     <aside class="lots glass" aria-label="Lots">
-      <header><b>Les lots</b><span class="cap" id="lotsN"></span></header>
+      <header><b>Les logements</b><span class="cap" id="lotsN"></span></header>
       <div class="list" id="list"></div>
       <div class="detail" id="detail"></div>
     </aside>
@@ -350,7 +350,7 @@ function capBlock(k) {
   if (!CAP || !CAP.cap[k]) return '';
   const c = CAP.cap[k];
   const fair = k === '11' && c.fair ? `<p class="capl">Parts presque égales (un lot + un studio) : ${c.fair.parts.map(p => `<b>${p.lot}</b>+${p.st} ${F1(p.total)}`).join(' · ')} ; écart ${F1(c.fair.spread)} m².</p>` : '';
-  return `<div class="capb"><div class="cap" style="margin-bottom:5px">Retraite de 30 personnes : <b class="${c.ok_all ? 'okc' : 'koc'}">${c.ok_all ? 'règles respectées' : 'à revoir'}</b></div><div class="counts"><div><b>${c.beds}</b><span>couchages</span></div><div><b>${c.n_rooms}</b><span>chambres</span></div><div><b>${c.yoga_cap}</b><span>places de yoga</span></div></div><p class="capl">${c.n_double} chambres doubles et ${c.n_single} simples, chacune avec douche et WC : ${c.room_where.join(', ')}. Yoga ${F1(c.yoga)} m². ${c.n_lots} logements dont ${c.n_big} de 200 m² et plus ; ${c.studios.length} studios (logement d’appoint, bureau ou atelier).</p>${fair}</div>`;
+  return `<div class="capb"><div class="cap" style="margin-bottom:5px">Retraite de 30 personnes : <b class="${c.ok_all ? 'okc' : 'koc'}">${c.ok_all ? 'règles respectées' : 'à revoir'}</b></div><div class="counts"><div><b>${c.beds}</b><span>couchages</span></div><div><b>${c.n_rooms}</b><span>chambres</span></div><div><b>${c.yoga_cap}</b><span>places de yoga</span></div></div><p class="capl">${c.n_double} chambres doubles et ${c.n_single} simples, chacune avec douche et WC : ${c.room_where.join(', ')}. Yoga ${F1(c.yoga)} m². ${c.n_lots} logements dont ${c.n_big} de type A (200 m² et plus) ; ${c.studios.length} studios (logement d’appoint, bureau ou atelier).</p>${fair}</div>`;
 }
  const CRIT = [['s_rent', 'Rentabilité', 'rent'], ['s_conf', 'Confort des logements', 'conf'], ['s_be', 'Retraite, bien-être', 'be'], ['s_simp', 'Simplicité', 'simp']];
 let DATA = null, SITE = null, P = null, COL = {}, level = 0, view = 'plan', sel = null, mode3 = 'rendu', season = 'ete', hour = 14;
@@ -369,7 +369,7 @@ const short = lab => lab.split(' (')[0].split(',')[0];
 const unitOf = k => P.units.find(u => u.id === k);
 const progOf = k => P.programme.find(p => p.k === k);
 function progName(pr) { return pr.k === 'CELL' ? 'Chambres de la retraite' : pr.k === 'COLCH' ? 'Chambres du co-living' : pr.k === 'SOIN' ? 'Soins et méditation' : pr.k === 'SALON' ? 'Accueil et salon' : pr.k === 'REPAS' ? 'Cuisine et repas' : pr.name }
-function nameOf(k, z) { const u = unitOf(k); if (u) return [u.code, u.kind.replace('Logement ', '') + ' ' + u.type]; const pr = progOf(k); if (pr) return ['', progName(pr)]; return ['', short(z ? z.lab : k)] }
+function nameOf(k, z) { const u = unitOf(k); if (u) return [u.code, u.kind.replace('Appartement ', '').replace('Logement ', '') + ' ' + u.type]; const pr = progOf(k); if (pr) return ['', progName(pr)]; return ['', short(z ? z.lab : k)] }
 function colors() {
   COL = {}; const idx = { l200: 0, l100: 0, studio: 0 };
   P.units.forEach(u => { const f = PAL[u.fam] ? u.fam : 'studio'; COL[u.id] = PAL[f][idx[f]++ % PAL[f].length] });
@@ -383,7 +383,7 @@ function opts() {
   DATA.proposals.forEach(p => {
     const n2 = p.units.filter(u => u.fam === 'l200').length, n1 = p.units.filter(u => u.fam === 'l100').length, ns = p.units.filter(u => u.fam === 'studio').length;
     const b = document.createElement('button'); b.className = 'opt'; b.setAttribute('aria-selected', String(p === P)); b.title = p.title;
-    b.innerHTML = `<i>${p.key}</i><span>${p.title}</span><small>${n2}×200 · ${n1}×100 · ${ns} st.${p.key === '3' ? ' · préférée' : ''}</small>`;
+    b.innerHTML = `<i>${p.key}</i><span>${p.title}</span><small>${n2} A · ${n1} B · ${ns} studios</small>`;
     b.onclick = () => { location.hash = 'p' + p.key }; box.appendChild(b);
   });
 }
@@ -396,13 +396,13 @@ function card() {
   const c = $('card'); const min = c.classList.contains('min');
   const U = P.units, n2 = U.filter(u => u.fam === 'l200'), n1 = U.filter(u => u.fam === 'l100'), ns = U.filter(u => u.fam === 'studio');
   const sum = a => a.reduce((s, u) => s + u.total, 0), ret = P.programme.reduce((s, p) => s + p.a, 0);
-  const parts = [['200 m²', sum(n2), PAL.l200[0]], ['100 m²', sum(n1), PAL.l100[0]], ['Studios', sum(ns), PAL.studio[2]], ['Retraite et communs', ret, PAL.prog.SOIN]].filter(p => p[1] > 0);
+  const parts = [['Type A · env. 200 m²', sum(n2), PAL.l200[0]], ['Type B · env. 100 m²', sum(n1), PAL.l100[0]], ['Studios', sum(ns), PAL.studio[2]], ['Retraite et communs', ret, PAL.prog.SOIN]].filter(p => p[1] > 0);
   const tot = parts.reduce((s, p) => s + p[1], 0);
   c.innerHTML = `<button class="hide" type="button" aria-label="${min ? 'Déplier' : 'Replier'} la fiche">${min ? '+' : '–'}</button>
     <h1><em>${P.key}</em>${P.title}</h1>
     <p>${P.place}</p>
     ${scoreBlock(P.key, min)}
-    <div class="counts"><div><b>${n2.length}</b><span>logements 200</span></div><div><b>${n1.length}</b><span>logements 100</span></div><div><b>${ns.length}</b><span>studios</span></div></div>
+    <div class="counts"><div><b>${n2.length}</b><span>appartements A</span></div><div><b>${n1.length}</b><span>appartements B</span></div><div><b>${ns.length}</b><span>studios</span></div></div>
     ${capBlock(P.key)}
     <div><div class="row cap" style="display:flex;justify-content:space-between;margin-bottom:5px"><span>Surfaces nettes</span><span class="num">${F1(tot)} m²</span></div>
       <div class="bar">${parts.map(([t, a, col]) => `<i style="width:${a / tot * 100}%;background:${col}" title="${t} ${F1(a)} m²"></i>`).join('')}</div>
@@ -424,7 +424,7 @@ function lots() {
     });
     list.appendChild(g);
   };
-  grp('Logements de 200 m²', P.units.filter(u => u.fam === 'l200')); grp('Logements de 100 m²', P.units.filter(u => u.fam === 'l100')); grp('Studios', P.units.filter(u => u.fam === 'studio'));
+  grp('Appartements A · env. 200 m²', P.units.filter(u => u.fam === 'l200')); grp('Appartements B · env. 100 m²', P.units.filter(u => u.fam === 'l100')); grp('Studios', P.units.filter(u => u.fam === 'studio'));
   $('lotsN').textContent = P.units.length + ' lots · m² nets';
   const d = $('detail'); const u = sel && unitOf(sel), pr = sel && progOf(sel);
   const gi = imgsOf(sel);
@@ -445,7 +445,7 @@ function select(k) {
 function showTip(ev, h) { const t = $('tip'), r = $('stage').getBoundingClientRect(); t.innerHTML = h; t.hidden = false; t.style.left = (ev.clientX - r.left) + 'px'; t.style.top = (ev.clientY - r.top) + 'px' }
 function tipFor(k, extra = '') {
   const u = unitOf(k), pr = progOf(k);
-  if (u) return `<b>${u.code} · ${u.kind.replace('Logement ', '')} ${u.type}</b>${u.place}<br><span class="num">${u.levels.map(([w, a]) => w + ' ' + F1(a)).join(' + ')} = ${F1(u.total)} m²</span>`;
+  if (u) return `<b>${u.code} · ${u.kind.replace('Appartement ', '').replace('Logement ', '')} ${u.type}</b>${u.place}<br><span class="num">${u.levels.map(([w, a]) => w + ' ' + F1(a)).join(' + ')} = ${F1(u.total)} m²</span>`;
   if (pr) return `<b>${progName(pr)}</b><span class="num">${F1(pr.a)} m²</span>${extra}`;
   return '';
 }
@@ -791,11 +791,11 @@ function drawCmp() {
   const BL = [['s_tot', 'Meilleur équilibre'], ['s_rent', 'Plus rentable'], ['s_conf', 'Meilleur confort'], ['s_be', 'Meilleure retraite'], ['s_simp', 'Plus simple']];
   const tab = SC ? `<div class="ctab"><table><thead><tr><th>N°</th><th>Proposition</th>${CRIT.map(c => `<th>${c[1]}</th>`).join('')}<th>Note globale</th><th>Couchages retraite</th><th>Chambres</th><th>Logements</th></tr></thead><tbody>${ord.map(k => { const q = SC.scores[k], p = DATA.proposals.find(x => x.key === k);
       return `<tr data-k="${k}"><td class="n">${k}</td><td>${p.title}</td>${CRIT.map(c => `<td class="n${SC.best[c[0]] === k ? ' best' : ''}">${F1(q[c[0]])}</td>`).join('')}<td class="n${SC.best.s_tot === k ? ' best' : ''}">${F1(q.s_tot)}</td>${CAP ? (c => `<td class="n">${c.beds}</td><td class="n">${c.n_double} D + ${c.n_single} S</td><td class="n">${c.n_lots} + ${c.studios.length} st.</td>`)(CAP.cap[k]) : ''}</tr>` }).join('')}</tbody></table>
-      <div class="brief">${BL.map(([c, t]) => `<span>${t} : <b>${SC.best[c]}</b></span>`).join('')}<span>Note globale : 35 % rentabilité, 35 % confort, 15 % bien-être, 15 % simplicité</span><span>Règles : yoga ≥ 100 m², exactement 30 couchages en chambres avec douche et WC, au moins 6 logements dont 3 de 200 m² ; toutes respectées</span></div></div>` : '';
+      <div class="brief">${BL.map(([c, t]) => `<span>${t} : <b>${SC.best[c]}</b></span>`).join('')}<span>Note globale : 35 % rentabilité, 35 % confort, 15 % bien-être, 15 % simplicité</span><span>Règles : yoga ≥ 100 m², exactement 30 couchages en chambres avec douche et WC, au moins 6 logements dont 3 appartements A de 200 m² ; toutes respectées</span></div></div>` : '';
   $('cmp').innerHTML = tab + `<p class="cnote">Les onze propositions côte à côte, au rez. Chaque proposition loge exactement 30 personnes en retraite, en chambres avec douche et WC, regroupées autour du yoga. Chaque grand lot peut recevoir un studio, le plus proche, comme logement d’appoint, bureau ou atelier ; les paires proposées sont indiquées sous chaque plan. Cliquer une carte l’ouvre.</p><div class="cgrid">${DATA.proposals.map(p => {
     const n2 = p.units.filter(u => u.fam === 'l200').length, n1 = p.units.filter(u => u.fam === 'l100').length, ns = p.units.filter(u => u.fam === 'studio').length, ret = p.programme.reduce((s, q) => s + q.a, 0);
     const pr = pairsOf(p).map(([b, s]) => { const B = p.units.find(u => u.id === b), S = p.units.find(u => u.id === s); return `<b>${B.code}</b> + ${S.code}` }).join(' · ');
-    return `<button class="ccard" data-k="${p.key}" aria-current="${p === P}"><h3><em>${p.key}</em>${p.title}</h3>${miniPlan(p)}<div class="cstats"><span><b>${n2}</b>× 200</span><span><b>${n1}</b>× 100</span><span><b>${ns}</b>studios</span><span><b>${Math.round(ret)}</b>m² retraite</span></div><div class="cpairs">Studio, bureau ou atelier : ${pr || '—'}</div>${SC ? `<div class="cscore">${CRIT.map(([c, lab]) => `<div>${lab.split(/[ ,]/)[0]} ${F1(SC.scores[p.key][c])}<i><u style="width:${SC.scores[p.key][c] * 10}%"></u></i></div>`).join('')}<b>${F1(SC.scores[p.key].s_tot)}</b></div>` : ''}</button>`;
+    return `<button class="ccard" data-k="${p.key}" aria-current="${p === P}"><h3><em>${p.key}</em>${p.title}</h3>${miniPlan(p)}<div class="cstats"><span><b>${n2}</b>appart. A</span><span><b>${n1}</b>appart. B</span><span><b>${ns}</b>studios</span><span><b>${Math.round(ret)}</b>m² retraite</span></div><div class="cpairs">Studio, bureau ou atelier : ${pr || '—'}</div>${SC ? `<div class="cscore">${CRIT.map(([c, lab]) => `<div>${lab.split(/[ ,]/)[0]} ${F1(SC.scores[p.key][c])}<i><u style="width:${SC.scores[p.key][c] * 10}%"></u></i></div>`).join('')}<b>${F1(SC.scores[p.key].s_tot)}</b></div>` : ''}</button>`;
   }).join('')}</div>`;
   $('cmp').querySelectorAll('.ctab tr[data-k]').forEach(t => t.onclick = () => { view = 'plan'; location.hash = 'p' + t.dataset.k });
   $('cmp').querySelectorAll('.ccard').forEach(b => b.onclick = () => { view = 'plan'; location.hash = 'p' + b.dataset.k; if (P && P.key === b.dataset.k) render() });
@@ -838,7 +838,7 @@ function coverHeroes() {
 function showCover() { $('cover').hidden = false; requestAnimationFrame(() => $('cover').classList.add('in')) }
 function hideCover(v) { $('cover').hidden = true; $('cover').classList.remove('in'); dlMsg(''); if (v) { view = v; if (DATA) render() } }
 $('coverBrand').innerHTML = document.querySelector('.brand svg').outerHTML + '<span class="x" aria-hidden="true"></span><img class="hg" src="hg_logo.png" alt="Hélène Guillon, ensemblière">';
-$('coverFacts').innerHTML = '<span><b>11</b>propositions</span><span><b>≥ 6</b>logements, dont 3 de 200 m²</span><span><b>30</b>couchages de retraite, en chambres</span><span><b>≥ 100</b>m² de yoga</span>';
+$('coverFacts').innerHTML = '<span><b>11</b>propositions</span><span><b>≥ 6</b>logements, dont 3 de type A (200 m²)</span><span><b>30</b>couchages de retraite, en chambres</span><span><b>≥ 100</b>m² de yoga</span>';
 $('cEnter').onclick = () => hideCover('plan'); $('cProps').onclick = () => hideCover('cmp'); $('cImgs').onclick = () => hideCover('gal');
 
 document.querySelector('.brand').onclick = showCover;
