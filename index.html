@@ -269,7 +269,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
     <div class="brandc" id="coverBrand"></div>
     <div class="mid">
       <span class="eyebrow">Ferme-château de Wartet · Namur · pour Hélène</span>
-      <h1>Concept<br><em>séparation des lots</em></h1>
+      <h1>Cinq concepts<br><em>de division des lots</em></h1>
       <p class="lead">La grange, les écuries, l’étable et le logis classé : où placer les logements, les studios et la retraite de yoga pour trente personnes, sans toucher aux volumes du bâti.</p>
       <div class="facts" id="coverFacts"></div>
       <div class="acts">
@@ -290,7 +290,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
       <div><span class="cap">Ferme-château</span><b>Wartet</b></div>
     </div>
     <nav class="opts" id="opts" aria-label="Propositions"></nav>
-    <div class="topr"><a class="pdfb" id="pdfTop" href="Wartet_ferme-chateau_01.pdf" download="Wartet_ferme-chateau_01.pdf" title="Télécharger le PDF des onze propositions"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.5M4.5 7.2 8 10.7l3.5-3.5M3 13.5h10"/></svg>PDF</a><div class="pal" role="group" aria-label="Couleurs"><button data-p="" title="Graphite" style="--c:#141315"></button><button data-p="bordeaux" title="Bordeaux" style="--c:#3A1214"></button><button data-p="olive" title="Olive" style="--c:#262A1B"></button></div></div>
+    <div class="topr"><a class="pdfb" id="pdfTop" href="Wartet_ferme-chateau_01.pdf" download="Wartet_ferme-chateau_01.pdf" title="Télécharger le PDF des cinq propositions"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.5M4.5 7.2 8 10.7l3.5-3.5M3 13.5h10"/></svg>PDF</a><div class="pal" role="group" aria-label="Couleurs"><button data-p="" title="Graphite" style="--c:#141315"></button><button data-p="bordeaux" title="Bordeaux" style="--c:#3A1214"></button><button data-p="olive" title="Olive" style="--c:#262A1B"></button></div></div>
   </div>
   <div class="body">
     <section class="stage" id="stage" aria-label="Maquette">
@@ -787,12 +787,12 @@ function miniPlan(p) {
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Plan du rez, proposition ${p.key}">${polys}</svg>`;
 }
 function drawCmp() {
-  const ord = SC ? DATA.proposals.map(p => p.key).sort((a, b) => SC.scores[b].s_tot - SC.scores[a].s_tot) : [];
+  const ord = SC ? DATA.proposals.map(p => p.key) : [];
   const BL = [['s_tot', 'Meilleur équilibre'], ['s_rent', 'Plus rentable'], ['s_conf', 'Meilleur confort'], ['s_be', 'Meilleure retraite'], ['s_simp', 'Plus simple']];
   const tab = SC ? `<div class="ctab"><table><thead><tr><th>N°</th><th>Proposition</th>${CRIT.map(c => `<th>${c[1]}</th>`).join('')}<th>Note globale</th><th>Couchages retraite</th><th>Chambres</th><th>Logements</th></tr></thead><tbody>${ord.map(k => { const q = SC.scores[k], p = DATA.proposals.find(x => x.key === k);
       return `<tr data-k="${k}"><td class="n">${k}</td><td>${p.title}</td>${CRIT.map(c => `<td class="n${SC.best[c[0]] === k ? ' best' : ''}">${F1(q[c[0]])}</td>`).join('')}<td class="n${SC.best.s_tot === k ? ' best' : ''}">${F1(q.s_tot)}</td>${CAP ? (c => `<td class="n">${c.beds}</td><td class="n">${c.n_double} D + ${c.n_single} S</td><td class="n">${c.n_lots} + ${c.studios.length} st.</td>`)(CAP.cap[k]) : ''}</tr>` }).join('')}</tbody></table>
       <div class="brief">${BL.map(([c, t]) => `<span>${t} : <b>${SC.best[c]}</b></span>`).join('')}<span>Note globale : 35 % rentabilité, 35 % confort, 15 % bien-être, 15 % simplicité</span><span>Règles : yoga ≥ 100 m², exactement 30 couchages en chambres avec douche et WC, au moins 6 logements dont 3 appartements A de 200 m² ; toutes respectées</span></div></div>` : '';
-  $('cmp').innerHTML = tab + `<p class="cnote">Les onze propositions côte à côte, au rez. Chaque proposition loge exactement 30 personnes en retraite, en chambres avec douche et WC, regroupées autour du yoga. Chaque grand lot peut recevoir un studio, le plus proche, comme logement d’appoint, bureau ou atelier ; les paires proposées sont indiquées sous chaque plan. Cliquer une carte l’ouvre.</p><div class="cgrid">${DATA.proposals.map(p => {
+  $('cmp').innerHTML = tab + `<p class="cnote">Les cinq propositions retenues côte à côte, au rez. Chaque proposition loge exactement 30 personnes en retraite, en chambres avec douche et WC, regroupées autour du yoga. Chaque grand lot peut recevoir un studio, le plus proche, comme logement d’appoint, bureau ou atelier ; les paires proposées sont indiquées sous chaque plan. Cliquer une carte l’ouvre.</p><div class="cgrid">${DATA.proposals.map(p => {
     const n2 = p.units.filter(u => u.fam === 'l200').length, n1 = p.units.filter(u => u.fam === 'l100').length, ns = p.units.filter(u => u.fam === 'studio').length, ret = p.programme.reduce((s, q) => s + q.a, 0);
     const pr = pairsOf(p).map(([b, s]) => { const B = p.units.find(u => u.id === b), S = p.units.find(u => u.id === s); return `<b>${B.code}</b> + ${S.code}` }).join(' · ');
     return `<button class="ccard" data-k="${p.key}" aria-current="${p === P}"><h3><em>${p.key}</em>${p.title}</h3>${miniPlan(p)}<div class="cstats"><span><b>${n2}</b>appart. A</span><span><b>${n1}</b>appart. B</span><span><b>${ns}</b>studios</span><span><b>${Math.round(ret)}</b>m² retraite</span></div><div class="cpairs">Studio, bureau ou atelier : ${pr || '—'}</div>${SC ? `<div class="cscore">${CRIT.map(([c, lab]) => `<div>${lab.split(/[ ,]/)[0]} ${F1(SC.scores[p.key][c])}<i><u style="width:${SC.scores[p.key][c] * 10}%"></u></i></div>`).join('')}<b>${F1(SC.scores[p.key].s_tot)}</b></div>` : ''}</button>`;
@@ -840,7 +840,7 @@ function coverHeroes() {
 function showCover() { $('cover').hidden = false; requestAnimationFrame(() => $('cover').classList.add('in')) }
 function hideCover(v) { $('cover').hidden = true; $('cover').classList.remove('in'); dlMsg(''); if (v) { view = v; if (DATA) render() } }
 $('coverBrand').innerHTML = document.querySelector('.brand svg').outerHTML + '<span class="x" aria-hidden="true"></span><img class="hg" src="hg_logo.png" alt="Hélène Guillon, ensemblière">';
-$('coverFacts').innerHTML = '<span><b>11</b>propositions</span><span><b>≥ 6</b>logements, dont 3 de type A (200 m²)</span><span><b>30</b>couchages de retraite, en chambres</span><span><b>≥ 100</b>m² de yoga</span>';
+$('coverFacts').innerHTML = '<span><b>5</b>concepts retenus</span><span><b>≥ 6</b>logements, dont 3 de type A (200 m²)</span><span><b>30</b>couchages de retraite, en chambres</span><span><b>≥ 100</b>m² de yoga</span>';
 $('cEnter').onclick = () => hideCover('plan'); $('cProps').onclick = () => hideCover('cmp'); $('cImgs').onclick = () => hideCover('gal');
 
 document.querySelector('.brand').onclick = showCover;
