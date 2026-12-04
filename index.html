@@ -830,7 +830,7 @@ function heroTo(i) {
   $('coverThumbs').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', String(k === HI)));
 }
 function coverHeroes() {
-  HEROES = GAL.filter(g => g.hero).sort((a, b) => (a.heroRank ?? 99) - (b.heroRank ?? 99)); if (!HEROES.length) return;
+  HEROES = GAL.filter(g => g.hero).sort((a, b) => (a.heroRank ?? 99) - (b.heroRank ?? 99)); if (!HEROES.length) { $('coverHero').style.backgroundImage = 'url("plan_rez.jpg")'; $('coverHero').style.opacity = '.10'; $('coverHero').style.filter = 'invert(1) grayscale(1)'; return; }
   $('coverThumbs').innerHTML = HEROES.map((g, k) => `<button type="button" aria-label="${g.title}" aria-pressed="false"><img src="${g.thumb}" alt=""></button>`).join('');
   $('coverThumbs').querySelectorAll('button').forEach((b, k) => b.onclick = () => { heroTo(k); clearInterval(HT); HT = setInterval(() => heroTo(HI + 1), 7000) });
   heroTo(0); clearInterval(HT); HT = setInterval(() => heroTo(HI + 1), 7000);

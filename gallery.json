@@ -8,8 +8,7 @@
 "type": "Grange · propositions de façade",
 "title": "Façade ouest · arc vitré, lecture sobre",
 "isNew": true,
-"hero": true,
-"heroRank": 2
+"hero": false
 },
 {
 "id": "v33_F02",
@@ -31,8 +30,7 @@
 "type": "Grange · propositions de façade",
 "title": "Façade ouest · le soir, baies éclairées",
 "isNew": true,
-"hero": true,
-"heroRank": 0
+"hero": false
 },
 {
 "id": "v33_F04",
@@ -142,8 +140,7 @@
 "type": "Étable · façades vers les jardins",
 "title": "Étable côté jardin · pignon entièrement ouvert",
 "isNew": true,
-"hero": true,
-"heroRank": 3
+"hero": false
 },
 {
 "id": "v33_E03",
@@ -154,8 +151,7 @@
 "type": "Étable · façades vers les jardins",
 "title": "Étable côté jardin · le soir",
 "isNew": true,
-"hero": true,
-"heroRank": 1
+"hero": false
 },
 {
 "id": "v33_E04",
@@ -188,8 +184,7 @@
 "type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
 "title": "Étable rez · grande cuisine et salle à manger",
 "isNew": true,
-"hero": true,
-"heroRank": 4
+"hero": false
 },
 {
 "id": "v33_I02",
@@ -222,8 +217,7 @@
 "type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
 "title": "Étable combles · séjour de l’appartement",
 "isNew": true,
-"hero": true,
-"heroRank": 5
+"hero": false
 },
 {
 "id": "v33_I05",
@@ -254,7 +248,8 @@
 "lot": "G1",
 "lotLabel": "G1",
 "type": "Duplex de 200 m² dans la grange",
-"title": "Séjour côté jardin"
+"title": "Séjour côté jardin",
+"hero": false
 },
 {
 "id": "02_G1_rez_escalier",
@@ -263,7 +258,8 @@
 "lot": "G1",
 "lotLabel": "G1",
 "type": "Duplex de 200 m² dans la grange",
-"title": "Entrée et escalier"
+"title": "Entrée et escalier",
+"hero": false
 },
 {
 "id": "03_G1_etage_charpente",
@@ -272,7 +268,8 @@
 "lot": "G1",
 "lotLabel": "G1",
 "type": "Duplex de 200 m² dans la grange",
-"title": "Chambre sous la charpente"
+"title": "Chambre sous la charpente",
+"hero": false
 },
 {
 "id": "04_G2_rez_cuisine",
@@ -281,7 +278,8 @@
 "lot": "G2",
 "lotLabel": "G2",
 "type": "Duplex de 200 m² dans la grange",
-"title": "Cuisine et salle à manger"
+"title": "Cuisine et salle à manger",
+"hero": false
 },
 {
 "id": "05_G2_etage_chambre",
@@ -290,7 +288,8 @@
 "lot": "G2",
 "lotLabel": "G2",
 "type": "Duplex de 200 m² dans la grange",
-"title": "Étage sous la charpente"
+"title": "Étage sous la charpente",
+"hero": false
 },
 {
 "id": "17_G1_rez_cuisine",
@@ -299,7 +298,8 @@
 "lot": "G1",
 "lotLabel": "G1",
 "type": "Duplex de 200 m² dans la grange",
-"title": "Cuisine"
+"title": "Cuisine",
+"hero": false
 },
 {
 "id": "06_G3_rez_sejour",
@@ -308,7 +308,8 @@
 "lot": "G3",
 "lotLabel": "G3",
 "type": "Logements de 100 m² dans la grange",
-"title": "Séjour"
+"title": "Séjour",
+"hero": false
 },
 {
 "id": "07_G4_etage_charpente",
@@ -317,7 +318,8 @@
 "lot": "G4",
 "lotLabel": "G4",
 "type": "Logements de 100 m² dans la grange",
-"title": "Séjour-cuisine sous la charpente"
+"title": "Séjour-cuisine sous la charpente",
+"hero": false
 },
 {
 "id": "08_yoga_v1",
@@ -326,7 +328,8 @@
 "lot": "R-Yoga",
 "lotLabel": "Retraite",
 "type": "Retraite et yoga",
-"title": "Salle de yoga, jour"
+"title": "Salle de yoga, jour",
+"hero": false
 },
 {
 "id": "09_yoga_v2",
@@ -335,7 +338,8 @@
 "lot": "R-Yoga",
 "lotLabel": "Retraite",
 "type": "Retraite et yoga",
-"title": "Salle de yoga, soir"
+"title": "Salle de yoga, soir",
+"hero": false
 },
 {
 "id": "10_meditation_etage",
@@ -344,7 +348,8 @@
 "lot": "R-Soins",
 "lotLabel": "Retraite",
 "type": "Retraite et yoga",
-"title": "Méditation et soins à l’étage"
+"title": "Méditation et soins à l’étage",
+"hero": false
 },
 {
 "id": "11_petites_chambres",
@@ -353,7 +358,8 @@
 "lot": "R-Dortoirs",
 "lotLabel": "Retraite",
 "type": "Retraite et yoga",
-"title": "Petites chambres sous le toit"
+"title": "Petites chambres sous le toit",
+"hero": false
 },
 {
 "id": "12_salle_a_manger_retraite",
@@ -362,7 +368,8 @@
 "lot": "R-Repas",
 "lotLabel": "Retraite",
 "type": "Retraite et yoga",
-"title": "Salle à manger de la retraite"
+"title": "Salle à manger de la retraite",
+"hero": false
 },
 {
 "id": "13_accueil",
@@ -371,7 +378,8 @@
 "lot": "R-Accueil",
 "lotLabel": "Retraite",
 "type": "Retraite et yoga",
-"title": "Accueil"
+"title": "Accueil",
+"hero": false
 },
 {
 "id": "14_E2_rez_sejour",
@@ -380,7 +388,8 @@
 "lot": "E2",
 "lotLabel": "E2",
 "type": "Duplex de 100 m² des écuries",
-"title": "Séjour-cuisine"
+"title": "Séjour-cuisine",
+"hero": false
 },
 {
 "id": "15_E2_etage_chambre",
@@ -389,7 +398,8 @@
 "lot": "E2",
 "lotLabel": "E2",
 "type": "Duplex de 100 m² des écuries",
-"title": "Petite chambre sous le toit"
+"title": "Petite chambre sous le toit",
+"hero": false
 },
 {
 "id": "16_L2_sejour",
@@ -398,7 +408,8 @@
 "lot": "L2",
 "lotLabel": "L2",
 "type": "Logis",
-"title": "Séjour du logis"
+"title": "Séjour du logis",
+"hero": false
 },
 {
 "id": "18_S1_studio",
@@ -407,7 +418,8 @@
 "lot": "S1",
 "lotLabel": "S1",
 "type": "Studios",
-"title": "Studio de la maison du fermier"
+"title": "Studio de la maison du fermier",
+"hero": false
 },
 {
 "id": "19_S2_studio_porche",
@@ -416,7 +428,8 @@
 "lot": "S2",
 "lotLabel": "S2",
 "type": "Studios",
-"title": "Studio de la tour-porche"
+"title": "Studio de la tour-porche",
+"hero": false
 },
 {
 "id": "20_facade_jardin_v1",
@@ -425,7 +438,8 @@
 "lot": "facades",
 "lotLabel": "Façades",
 "type": "Façades et ouvertures",
-"title": "Façade jardin, proposition A"
+"title": "Façade jardin, proposition A",
+"hero": false
 },
 {
 "id": "21_facade_jardin_v2",
@@ -434,7 +448,8 @@
 "lot": "facades",
 "lotLabel": "Façades",
 "type": "Façades et ouvertures",
-"title": "Façade jardin, proposition B"
+"title": "Façade jardin, proposition B",
+"hero": false
 },
 {
 "id": "22_facade_cour_v1",
@@ -443,7 +458,8 @@
 "lot": "facades",
 "lotLabel": "Façades",
 "type": "Façades et ouvertures",
-"title": "Façade sur cour et cour plantée"
+"title": "Façade sur cour et cour plantée",
+"hero": false
 },
 {
 "id": "23_facade_cour_v2",
@@ -452,7 +468,8 @@
 "lot": "facades",
 "lotLabel": "Façades",
 "type": "Façades et ouvertures",
-"title": "Façade sur cour, détail"
+"title": "Façade sur cour, détail",
+"hero": false
 },
 {
 "id": "24_pignon_sud",
@@ -461,7 +478,8 @@
 "lot": "facades",
 "lotLabel": "Façades",
 "type": "Façades et ouvertures",
-"title": "Pignon sud"
+"title": "Pignon sud",
+"hero": false
 },
 {
 "id": "27_ecuries_facade_nord",
@@ -470,7 +488,8 @@
 "lot": "facades",
 "lotLabel": "Façades",
 "type": "Façades et ouvertures",
-"title": "Écuries côté jardin nord"
+"title": "Écuries côté jardin nord",
+"hero": false
 },
 {
 "id": "25_cour_vers_ecuries",
@@ -479,7 +498,8 @@
 "lot": "cour",
 "lotLabel": "Cour",
 "type": "La cour",
-"title": "La cour vers les écuries"
+"title": "La cour vers les écuries",
+"hero": false
 },
 {
 "id": "28_cour_vue_haute",
@@ -488,7 +508,8 @@
 "lot": "cour",
 "lotLabel": "Cour",
 "type": "La cour",
-"title": "La cour plantée, vue haute"
+"title": "La cour plantée, vue haute",
+"hero": false
 },
 {
 "id": "u00",
@@ -497,7 +518,8 @@
 "lot": "",
 "lotLabel": "Extérieurs",
 "type": "Ambiances, ta sélection · Extérieurs",
-"title": "La grange et la cour plantée"
+"title": "La grange et la cour plantée",
+"hero": false
 },
 {
 "id": "u01",
@@ -506,7 +528,8 @@
 "lot": "",
 "lotLabel": "Extérieurs",
 "type": "Ambiances, ta sélection · Extérieurs",
-"title": "Le porche et l’arrivée"
+"title": "Le porche et l’arrivée",
+"hero": false
 },
 {
 "id": "u02",
@@ -515,7 +538,8 @@
 "lot": "",
 "lotLabel": "Extérieurs",
 "type": "Ambiances, ta sélection · Extérieurs",
-"title": "Le logis face à la cour"
+"title": "Le logis face à la cour",
+"hero": false
 },
 {
 "id": "u03",
@@ -524,7 +548,8 @@
 "lot": "",
 "lotLabel": "Extérieurs",
 "type": "Ambiances, ta sélection · Extérieurs",
-"title": "La cour dans son ensemble"
+"title": "La cour dans son ensemble",
+"hero": false
 },
 {
 "id": "u04",
@@ -533,7 +558,8 @@
 "lot": "",
 "lotLabel": "Extérieurs",
 "type": "Ambiances, ta sélection · Extérieurs",
-"title": "Du portail au jardin de cour"
+"title": "Du portail au jardin de cour",
+"hero": false
 },
 {
 "id": "u05",
@@ -542,7 +568,8 @@
 "lot": "",
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
-"title": "Salon et table dans la même travée"
+"title": "Salon et table dans la même travée",
+"hero": false
 },
 {
 "id": "u06",
@@ -551,7 +578,8 @@
 "lot": "",
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
-"title": "Cuisine en retrait du salon"
+"title": "Cuisine en retrait du salon",
+"hero": false
 },
 {
 "id": "u07",
@@ -560,7 +588,8 @@
 "lot": "",
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
-"title": "Bibliothèque et salon côté cour"
+"title": "Bibliothèque et salon côté cour",
+"hero": false
 },
 {
 "id": "u08",
@@ -569,7 +598,8 @@
 "lot": "",
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
-"title": "Table sous les fermes"
+"title": "Table sous les fermes",
+"hero": false
 },
 {
 "id": "u09",
@@ -578,7 +608,8 @@
 "lot": "",
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
-"title": "Détail chêne, brique et enduit"
+"title": "Détail chêne, brique et enduit",
+"hero": false
 },
 {
 "id": "u10",
@@ -587,7 +618,8 @@
 "lot": "",
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
-"title": "Salon ouvert au rez"
+"title": "Salon ouvert au rez",
+"hero": false
 },
 {
 "id": "u11",
@@ -596,7 +628,8 @@
 "lot": "",
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
-"title": "Table de repas et cuisine"
+"title": "Table de repas et cuisine",
+"hero": false
 },
 {
 "id": "u12",
@@ -605,7 +638,8 @@
 "lot": "",
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
-"title": "Salon de lecture"
+"title": "Salon de lecture",
+"hero": false
 },
 {
 "id": "u13",
@@ -614,7 +648,8 @@
 "lot": "",
 "lotLabel": "Grange haute",
 "type": "Ambiances, ta sélection · Grange haute",
-"title": "Séjour sous charpente"
+"title": "Séjour sous charpente",
+"hero": false
 },
 {
 "id": "u14",
@@ -623,7 +658,8 @@
 "lot": "",
 "lotLabel": "Grange haute",
 "type": "Ambiances, ta sélection · Grange haute",
-"title": "Salle à manger"
+"title": "Salle à manger",
+"hero": false
 },
 {
 "id": "u15",
@@ -632,7 +668,8 @@
 "lot": "",
 "lotLabel": "Grange haute",
 "type": "Ambiances, ta sélection · Grange haute",
-"title": "Le séjour sous les fermes"
+"title": "Le séjour sous les fermes",
+"hero": false
 },
 {
 "id": "u16",
@@ -641,7 +678,8 @@
 "lot": "",
 "lotLabel": "Grange haute",
 "type": "Ambiances, ta sélection · Grange haute",
-"title": "Table au droit d’une ferme"
+"title": "Table au droit d’une ferme",
+"hero": false
 },
 {
 "id": "u17",
@@ -650,7 +688,8 @@
 "lot": "",
 "lotLabel": "Grange haute",
 "type": "Ambiances, ta sélection · Grange haute",
-"title": "Chambre attenante"
+"title": "Chambre attenante",
+"hero": false
 },
 {
 "id": "u18",
@@ -659,7 +698,8 @@
 "lot": "",
 "lotLabel": "Écuries",
 "type": "Ambiances, ta sélection · Écuries",
-"title": "Réfectoire autour des refends"
+"title": "Réfectoire autour des refends",
+"hero": false
 },
 {
 "id": "u19",
@@ -668,7 +708,8 @@
 "lot": "",
 "lotLabel": "Écuries",
 "type": "Ambiances, ta sélection · Écuries",
-"title": "Le salon commun"
+"title": "Le salon commun",
+"hero": false
 },
 {
 "id": "u20",
@@ -677,7 +718,8 @@
 "lot": "",
 "lotLabel": "Écuries",
 "type": "Ambiances, ta sélection · Écuries",
-"title": "Cuisine et passe"
+"title": "Cuisine et passe",
+"hero": false
 },
 {
 "id": "u21",
@@ -686,7 +728,8 @@
 "lot": "",
 "lotLabel": "Écuries",
 "type": "Ambiances, ta sélection · Écuries",
-"title": "Chambre double de retraite"
+"title": "Chambre double de retraite",
+"hero": false
 },
 {
 "id": "u22",
@@ -695,7 +738,8 @@
 "lot": "",
 "lotLabel": "Petite étable",
 "type": "Ambiances, ta sélection · Petite étable",
-"title": "Salle de pratique"
+"title": "Salle de pratique",
+"hero": false
 },
 {
 "id": "u23",
@@ -704,7 +748,8 @@
 "lot": "",
 "lotLabel": "Maison du fermier",
 "type": "Ambiances, ta sélection · Maison du fermier",
-"title": "Salle de soin"
+"title": "Salle de soin",
+"hero": false
 },
 {
 "id": "u24",
@@ -713,7 +758,8 @@
 "lot": "",
 "lotLabel": "Maison du fermier",
 "type": "Ambiances, ta sélection · Maison du fermier",
-"title": "Salon d’attente"
+"title": "Salon d’attente",
+"hero": false
 },
 {
 "id": "u25",
@@ -722,6 +768,7 @@
 "lot": "",
 "lotLabel": "Logis",
 "type": "Ambiances, ta sélection · Logis",
-"title": "Chambre d’hôtes"
+"title": "Chambre d’hôtes",
+"hero": false
 }
 ]
