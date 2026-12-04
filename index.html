@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Ferme-château de Wartet : onze propositions de logements, studios et retraite de yoga. DWELL pour Hélène Guillon.">
+<meta property="og:title" content="Wartet ferme-château">
+<meta property="og:description" content="Onze propositions pour la ferme-château de Wartet. DWELL · Hélène Guillon.">
+<meta property="og:image" content="img/v33/F03.jpg">
+<link rel="icon" href="favicon.png">
+<title>Wartet ferme-château</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,200;9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@300;400;500&display=swap">
+<style>
+/* Une seule page : bandeau des propositions en haut, la maquette en plein cadre, panneaux de verre posés dessus, lots tous visibles à droite. */
+:root {
+  --bg: #141315; --bg-2: #1C1A1D; --ink: #E4E2E6; --muted: #9A969D; --red: #C8463E; --red-deep: #E4E2E6; --sage: #7F8A6E;
+  --glass: rgba(30, 28, 32, .62); --glass-strong: rgba(38, 35, 40, .88); --glass-line: rgba(228, 226, 230, .12); --glass-shadow: rgba(0, 0, 0, .5);
+  --hair: rgba(228, 226, 230, .12); --paper: #C9C6CC; --on-red: #141315; --stage: #1B191C; --lb: #E4E2E6;
+  --f-text: "DM Sans", "Helvetica Neue", Arial, sans-serif; --f-num: "DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: dark;
+}
+:root[data-palette="bordeaux"] {
+  --bg: #1D0A0B; --bg-2: #280F10; --ink: #E9DCDD; --muted: #B08E92; --red: #E06A60; --red-deep: #E9DCDD; --sage: #8A8F74;
+  --glass: rgba(52, 16, 18, .6); --glass-strong: rgba(62, 20, 22, .9); --glass-line: rgba(233, 220, 221, .13); --hair: rgba(233, 220, 221, .13);
+  --paper: #CDBFC1; --on-red: #1D0A0B; --stage: #240C0D; --lb: #E9DCDD;
+}
+:root[data-palette="olive"] {
+  --bg: #161912; --bg-2: #1F2318; --ink: #E1E4D8; --muted: #9BA08C; --red: #D0554A; --red-deep: #E1E4D8; --sage: #9AA582;
+  --glass: rgba(34, 38, 27, .62); --glass-strong: rgba(42, 47, 33, .9); --glass-line: rgba(225, 228, 216, .12); --hair: rgba(225, 228, 216, .12);
+  --paper: #C6C9BC; --on-red: #161912; --stage: #1B1F15; --lb: #E1E4D8;
+}
+*, *::before, *::after { box-sizing: border-box }
+[hidden] { display: none !important }
+html, body { height: 100% }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f-text); font-weight: 300; font-size: 13px; line-height: 1.4; font-variant-numeric: tabular-nums; overflow: hidden }
+.app { height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 12px 14px }
+button { font: inherit; color: inherit }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outline-offset: 2px }
+.cap { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; font-weight: 500; color: var(--muted) }
+.num { font-family: var(--f-num); font-weight: 400 }
+
+/* bandeau */
+.top { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 18px; align-items: center }
+.pal { display: flex; gap: 6px } .pal button { appearance: none; width: 18px; height: 18px; border-radius: 50%; border: 1px solid var(--hair); background: var(--c); cursor: pointer; padding: 0 } .pal button[aria-pressed="true"] { outline: 2px solid var(--red); outline-offset: 2px }
+.brand { display: flex; align-items: center; gap: 14px; padding-right: 18px; border-right: 1px solid var(--hair) }
+.brand svg { height: 15px; width: auto; fill: var(--red-deep) }
+.brand div { display: grid; gap: 1px }
+.brand b { font-weight: 400; font-size: 17px; letter-spacing: -.01em }
+.opts { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(86px, 1fr); gap: 6px; overflow-x: auto; scrollbar-width: none }
+.opts::-webkit-scrollbar { display: none }
+.opt { appearance: none; border: 1px solid var(--hair); background: transparent; border-radius: 12px; padding: 7px 10px 8px; text-align: left; cursor: pointer; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 8px; align-items: start; transition: background .2s, border-color .2s }
+.opt { min-width: 0 }
+.opt:hover { background: var(--glass) }
+.opt i { font-style: normal; font-family: var(--f-num); font-size: 20px; line-height: 1; color: var(--red); font-weight: 300; grid-row: span 2 }
+.opt span { font-size: 11.5px; line-height: 1.22; font-weight: 400; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
+.opt small { font-family: var(--f-num); font-size: 10px; color: var(--muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.opt[aria-selected="true"] { background: var(--red); border-color: var(--red); color: var(--on-red) }
+.opt[aria-selected="true"] i, .opt[aria-selected="true"] small { color: var(--on-red) }
+.opt .fav { color: inherit; opacity: .8 }
+
+/* corps */
+.body { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 10px; min-height: 0 }
+.stage { position: relative; border-radius: 22px; overflow: hidden; background: var(--stage); min-height: 0 }
+.view { position: absolute; inset: 0 }
+#plan { display: grid; place-items: center; padding: 16px 16px 72px 322px }
+#stage.cardmin #plan, #stage.cardmin #rep { padding-left: 16px }
+#plan .paper { background: var(--paper); border-radius: 14px; box-shadow: 0 10px 40px var(--glass-shadow); max-width: 100%; max-height: 100%; aspect-ratio: 71 / 56; height: 100%; overflow: hidden; position: relative }
+#plan svg { display: block; width: 100%; height: 100% }
+#plan svg image { mix-blend-mode: multiply }
+#rep { overflow: auto; padding: 16px 16px 80px }
+#g3d canvas { display: block; width: 100% !important; height: 100% !important; cursor: grab }
+.glass { background: var(--glass); -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%); border: 1px solid var(--glass-line);
+  box-shadow: inset 0 1px 0 var(--glass-line), 0 10px 34px var(--glass-shadow); border-radius: 18px }
+.float { position: absolute; z-index: 3 }
+
+/* fiche de la proposition */
+#card { left: 14px; top: 14px; width: 292px; padding: 14px 16px 14px; display: grid; gap: 10px; max-height: calc(100% - 100px); overflow: auto }
+#card h1 { margin: 0; font-weight: 300; font-size: 19px; line-height: 1.18; letter-spacing: -.01em; text-wrap: balance }
+#card h1 em { font-style: normal; color: var(--red); font-family: var(--f-num); font-weight: 300; margin-right: 6px }
+#card p { margin: 0; color: var(--muted); font-size: 11.8px; line-height: 1.42 }
+.counts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px }
+.counts div { border-top: 1px solid var(--red); padding-top: 5px }
+.counts b { display: block; font-family: var(--f-num); font-weight: 300; font-size: 24px; line-height: 1; color: var(--red) }
+.counts span { font-size: 10.5px; color: var(--muted) }
+.bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; gap: 2px }
+.bar i { display: block; height: 100% }
+.barleg { display: flex; flex-wrap: wrap; gap: 3px 10px; font-size: 10.5px; color: var(--muted) }
+.barleg span::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 2px; margin-right: 4px; background: var(--c) }
+.prog { display: flex; flex-wrap: wrap; gap: 4px }
+.pill { appearance: none; border: 1px solid var(--hair); background: transparent; border-radius: 999px; padding: 3px 9px 3px 7px; font-size: 11px; cursor: pointer; display: inline-flex; gap: 5px; align-items: center }
+.pill i { width: 7px; height: 7px; border-radius: 50% }
+.pill .num { font-size: 10.5px; color: var(--muted) }
+.pill[aria-pressed="true"] { border-color: var(--red); background: var(--glass-strong) }
+#card .hide { appearance: none; position: absolute; right: 10px; top: 10px; border: 0; background: transparent; cursor: pointer; color: var(--muted); font-size: 16px; line-height: 1; padding: 4px }
+#card.min { width: auto; padding: 9px 40px 9px 14px }
+#card.min > :not(h1):not(.hide) { display: none }
+
+/* barre d'outils */
+#tools { left: 50%; bottom: 14px; transform: translateX(-50%); width: max-content; display: flex; align-items: center; gap: 10px; padding: 6px; flex-wrap: wrap; justify-content: center; max-width: calc(100% - 28px) }
+.seg { display: inline-flex; background: rgba(113, 22, 22, .06); border-radius: 12px; padding: 2px }
+.seg button { appearance: none; border: 0; background: transparent; padding: 6px 12px; border-radius: 10px; cursor: pointer; font-size: 12.5px; font-weight: 400; white-space: nowrap }
+.seg button[aria-pressed="true"] { background: var(--red); color: var(--on-red) }
+.tl { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: var(--muted); padding: 0 4px }
+.tl input[type=range] { width: 110px; accent-color: var(--red) }
+.tl input[type=checkbox] { accent-color: var(--red) }
+.ghost { appearance: none; border: 1px solid var(--hair); background: transparent; border-radius: 10px; padding: 5px 10px; cursor: pointer; font-size: 12px }
+
+/* soleil */
+#sun { right: 14px; top: 14px; width: 262px; padding: 12px 14px 12px; display: grid; gap: 8px }
+#sun .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px }
+#sun .t { font-family: var(--f-num); font-size: 22px; font-weight: 300; color: var(--red) }
+#sun .seg { width: 100% } #sun .seg button { flex: 1; padding: 5px 6px; font-size: 11.5px }
+#sun input[type=range] { width: 100%; accent-color: var(--red) }
+#sun svg { width: 100%; height: auto; display: block }
+#sun .meta { font-size: 11px; color: var(--muted); display: flex; justify-content: space-between }
+.play { appearance: none; border: 1px solid var(--hair); background: transparent; border-radius: 50%; width: 28px; height: 28px; cursor: pointer; display: grid; place-items: center }
+
+/* nord */
+#north { right: 14px; bottom: 14px; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50% }
+#north svg { width: 40px; height: 40px; transition: transform .1s linear }
+
+/* étiquettes 3D, bulle */
+#labs { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 2 }
+.lab3 { position: absolute; left: 0; top: 0; background: var(--glass-strong); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: var(--ink); border: 1px solid var(--glass-line);
+  font-size: 10.5px; font-weight: 500; padding: 2px 7px 2px 5px; border-radius: 7px; white-space: nowrap; display: flex; gap: 5px; align-items: center }
+.lab3 i { width: 7px; height: 7px; border-radius: 2px } .lab3 small { font-family: var(--f-num); font-weight: 400; color: var(--muted) }
+.lab3.dim { opacity: .25 }
+#tip { position: absolute; z-index: 5; pointer-events: none; padding: 8px 10px; border-radius: 12px; font-size: 12px; max-width: 260px; transform: translate(-50%, calc(-100% - 12px)) }
+#tip b { font-weight: 500; display: block }
+#tip .num { color: var(--muted) }
+.hint { position: absolute; left: 14px; bottom: 18px; z-index: 2; font-size: 11px; color: var(--muted); max-width: 240px }
+
+
+/* images */
+#gal { overflow: auto; padding: 16px 16px 80px }
+.gwrap { max-width: 1240px; margin: 0 auto; display: grid; gap: 18px }
+.gsec h3 { margin: 0 0 8px; font-weight: 400; font-size: 15px; display: flex; gap: 10px; align-items: baseline }
+.ggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px }
+.gimg { appearance: none; border: 0; padding: 0; background: transparent; cursor: zoom-in; text-align: left; display: grid; gap: 5px }
+.gimg img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; display: block; box-shadow: 0 6px 20px var(--glass-shadow) }
+.gimg span { font-size: 11.5px; color: var(--muted) }
+.gimg[aria-current="true"] img { outline: 2px solid var(--red); outline-offset: 2px }
+.strip { display: flex; gap: 6px; overflow-x: auto; margin-top: 8px; padding-bottom: 2px }
+.strip button { appearance: none; border: 0; padding: 0; background: none; cursor: zoom-in; flex: none }
+.strip img { width: 92px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 7px; display: block }
+#lb { position: fixed; inset: 0; z-index: 50; background: rgba(10, 9, 11, .94); display: grid; grid-template-rows: minmax(0, 1fr) auto; padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)) }
+#lb img { max-width: 100%; max-height: 100%; margin: auto; display: block; border-radius: 10px; object-fit: contain; min-height: 0 }
+#lb .bar { display: flex; align-items: center; gap: 12px; color: var(--lb); padding-top: 12px; font-size: 13px }
+#lb .bar b { font-weight: 400 } #lb .bar .num { opacity: .7; margin-left: auto }
+#lb button { appearance: none; border: 1px solid var(--hair); background: var(--glass); color: var(--lb); border-radius: 10px; padding: 7px 14px; cursor: pointer; font: inherit }
+
+/* comparer */
+#cmp { overflow: auto; padding: 16px 16px 80px }
+.cgrid { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px }
+.ccard { appearance: none; text-align: left; cursor: pointer; border: 1px solid var(--glass-line); background: var(--glass); border-radius: 16px; padding: 12px 14px; display: grid; gap: 8px; color: var(--ink); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px) }
+.ccard:hover, .ccard[aria-current="true"] { border-color: var(--red) }
+.ccard h3 { margin: 0; font-weight: 400; font-size: 14px; line-height: 1.25 } .ccard h3 em { font-style: normal; color: var(--red); font-family: var(--f-num); margin-right: 6px; font-size: 18px }
+.ccard svg { width: 100%; height: auto; background: var(--bg-2); border-radius: 10px }
+.cstats { display: flex; gap: 12px; font-size: 11.5px; color: var(--muted) } .cstats b { color: var(--ink); font-family: var(--f-num); font-weight: 400; font-size: 16px; margin-right: 3px }
+.cpairs { font-size: 11px; color: var(--muted); line-height: 1.5 } .cpairs b { color: var(--ink); font-weight: 500 }
+.sc { display: grid; gap: 4px } .sc .hd { display: flex; justify-content: space-between; align-items: baseline } .sc .hd b { font-family: var(--f-num); font-weight: 300; font-size: 26px; color: var(--red); line-height: 1 }
+.sc .r { display: grid; grid-template-columns: 118px minmax(0, 1fr) 28px; align-items: center; gap: 8px; font-size: 11.5px }
+.sc .t { height: 5px; background: var(--hair); border-radius: 3px; overflow: hidden } .sc .t i { display: block; height: 100%; background: var(--muted); border-radius: 3px } .sc .r.best .t i { background: var(--red) } .sc .r.best em { color: var(--red) }
+.sc em { font-style: normal; font-family: var(--f-num); text-align: right } .sc .why { font-size: 10.5px; color: var(--muted); line-height: 1.35; margin: -1px 0 4px }
+.ctab { max-width: 1400px; margin: 0 auto 16px; border: 1px solid var(--glass-line); background: var(--glass); border-radius: 16px; padding: 10px 14px; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); overflow-x: auto }
+.ctab table { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 640px } .ctab th { text-align: left; font-weight: 500; color: var(--muted); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; padding: 4px 6px }
+.ctab td { padding: 5px 6px; border-top: 1px solid var(--hair) } .ctab td.n { font-family: var(--f-num) } .ctab td.best { color: var(--red); font-weight: 600 } .ctab tr { cursor: pointer } .ctab tr:hover td { background: var(--glass) }
+.ctab .brief { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 11.5px; color: var(--muted); margin: 8px 0 2px } .ctab .brief b { color: var(--ink); font-weight: 500 }
+.cscore { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) auto; gap: 8px; align-items: end; font-size: 10px; color: var(--muted) } .cscore div i { display: block; height: 4px; border-radius: 2px; background: var(--hair); margin-top: 3px; overflow: hidden } .cscore div i u { display: block; height: 100%; background: var(--red); text-decoration: none }
+.cscore b { font-family: var(--f-num); font-weight: 300; font-size: 20px; color: var(--ink) }
+.capb .counts { margin-bottom: 4px } .capl { font-size: 11px; color: var(--muted); line-height: 1.4; margin: 0 } .okc { color: #8DBA7F; font-weight: 600 } .koc { color: var(--red); font-weight: 600 }
+.cnote { max-width: 1400px; margin: 0 auto 12px; font-size: 12.5px; color: var(--muted) }
+/* lots */
+.lots { min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 8px; padding: 14px 12px 12px 14px }
+.lots header { display: flex; justify-content: space-between; align-items: baseline; padding-right: 4px }
+.lots header b { font-weight: 400; font-size: 15px }
+.list { overflow: auto; display: grid; align-content: start; gap: 8px; padding-right: 4px }
+.grp { display: grid; gap: 1px }
+.grp > .cap { padding: 0 6px 3px; display: flex; justify-content: space-between }
+.u { appearance: none; border: 0; background: transparent; text-align: left; cursor: pointer; display: grid; grid-template-columns: 9px 26px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 4px 6px; border-radius: 8px; font-size: 12px }
+.u:hover { background: var(--glass-strong) }
+.u i { width: 9px; height: 9px; border-radius: 2px }
+.u b { font-family: var(--f-num); font-weight: 500; font-size: 11.5px }
+.u span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.u span small { color: var(--muted); font-size: 11px }
+.u em { font-style: normal; font-family: var(--f-num); font-size: 11.5px }
+.u[aria-pressed="true"] { background: var(--glass-strong); box-shadow: inset 2px 0 0 var(--red) }
+.detail { border-top: 1px solid var(--hair); padding: 9px 4px 0; font-size: 12px; min-height: 58px }
+.detail b { font-weight: 500 } .detail .cap { display: block; margin-bottom: 3px }
+.lv { display: flex; gap: 4px; margin-top: 6px } .lv div { flex: 1; border-top: 2px solid var(--red); padding-top: 3px; font-size: 10.5px; color: var(--muted) } .lv div b { display: block; font-family: var(--f-num); font-weight: 400; color: var(--ink); font-size: 12px }
+
+/* répartition */
+.rep { max-width: 1180px; margin: 0 auto; background: var(--glass); -webkit-backdrop-filter: blur(22px); backdrop-filter: blur(22px); border: 1px solid var(--glass-line); border-radius: 18px; padding: 6px 14px 10px; min-width: 760px }
+.rep table { width: 100%; border-collapse: collapse }
+.rep th { text-align: left; padding: 10px 8px 8px; border-bottom: 1px solid var(--red) }
+.rep td { vertical-align: top; padding: 8px; border-bottom: 1px solid var(--hair) }
+.rep td.b { width: 150px; font-weight: 400; font-size: 13.5px }
+.rep td.t, .rep th.t { text-align: right; width: 76px; font-family: var(--f-num) }
+.rep tfoot td { border-bottom: 0; font-family: var(--f-num); color: var(--red) }
+.chip { appearance: none; display: grid; grid-template-columns: 8px auto minmax(0, 1fr) auto; gap: 7px; align-items: center; width: 100%; text-align: left; border: 1px solid var(--hair); background: var(--glass-strong); border-radius: 9px; padding: 4px 8px; margin: 0 0 4px; font-size: 12px; cursor: pointer }
+.chip i { width: 8px; height: 8px; border-radius: 2px }
+.chip b { font-family: var(--f-num); font-weight: 500; font-size: 11.5px }
+.chip em { font-style: normal; font-family: var(--f-num); color: var(--muted); font-size: 11.5px }
+.chip.ghost { background: transparent; border-style: dashed; color: var(--muted) }
+.chip[aria-pressed="true"] { border-color: var(--red); box-shadow: inset 0 0 0 1px var(--red) }
+.chip.dim { opacity: .32 }
+
+
+/* page de garde */
+#cover { position: fixed; inset: 0; z-index: 40; background: var(--bg); display: grid; grid-template-rows: minmax(0, 1fr); overflow: hidden }
+#cover .hero { position: absolute; inset: 0; background: var(--bg) center / cover no-repeat; transform: scale(1.04); transition: transform 1.6s cubic-bezier(.2,.7,.2,1) }
+#cover.in .hero { transform: scale(1) }
+#cover .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12,11,13,.9) 0%, rgba(12,11,13,.72) 38%, rgba(12,11,13,.12) 72%, rgba(12,11,13,0) 100%), linear-gradient(0deg, rgba(12,11,13,.75) 0%, rgba(12,11,13,0) 40%) }
+#cover .inner { position: relative; display: grid; align-content: space-between; height: 100%; padding-block: max(28px, env(safe-area-inset-top, 0px)) max(28px, env(safe-area-inset-bottom, 0px)); padding-left: max(28px, env(safe-area-inset-left, 0px)); padding-right: max(28px, env(safe-area-inset-right, 0px)); color: #EEEAEC }
+#cover .brandc svg { height: 16px; width: auto; fill: #EEEAEC }
+#cover .mid { max-width: 620px; display: grid; gap: 18px }
+#cover .eyebrow { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; font-weight: 500; color: rgba(238,234,236,.7) }
+#cover h1 { margin: 0; font-weight: 200; font-size: clamp(44px, 7vw, 96px); line-height: .95; letter-spacing: -.03em; text-wrap: balance }
+#cover h1 em { font-style: normal; color: var(--red) }
+#cover p.lead { margin: 0; font-size: 16px; line-height: 1.5; color: rgba(238,234,236,.82); max-width: 52ch }
+#cover .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; font-family: var(--f-num); font-size: 12px; color: rgba(238,234,236,.75) }
+#cover .facts b { color: #EEEAEC; font-weight: 400; font-size: 18px; margin-right: 6px }
+#cover .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px }
+.cbtn { appearance: none; border: 1px solid rgba(238,234,236,.28); background: rgba(30,28,32,.45); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); color: #EEEAEC; border-radius: 999px; padding: 12px 20px; font: inherit; font-size: 14px; font-weight: 400; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; transition: background .2s, transform .2s }
+.cbtn:hover { background: rgba(60,56,62,.6); transform: translateY(-1px) }
+.cbtn.main { background: var(--red); border-color: var(--red); color: #141315; font-weight: 500 }
+.cbtn.main:hover { background: var(--red); filter: brightness(1.08) }
+.cbtn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6 }
+#cover .foot { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: end; justify-content: space-between; font-size: 11.5px; color: rgba(238,234,236,.6) }
+#cover .thumbs { display: flex; gap: 8px }
+#cover .thumbs button { appearance: none; padding: 0; border: 1px solid rgba(238,234,236,.25); border-radius: 8px; overflow: hidden; width: 74px; height: 46px; cursor: pointer; background: #000; opacity: .7; transition: opacity .2s }
+#cover .thumbs button[aria-pressed="true"], #cover .thumbs button:hover { opacity: 1; border-color: #EEEAEC }
+#cover .thumbs img { width: 100%; height: 100%; object-fit: cover; display: block }
+#dlmsg { font-size: 12px; color: rgba(238,234,236,.75); min-height: 1em }
+.topr { display: flex; align-items: center; gap: 12px }
+.pdfb { text-decoration: none; appearance: none; border: 1px solid var(--hair); background: transparent; color: var(--ink); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 12px; cursor: pointer; display: inline-flex; gap: 7px; align-items: center; white-space: nowrap }
+.pdfb:hover { background: var(--glass) }
+.pdfb svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.6 }
+.brand { cursor: pointer }
+.brand .logos { display: grid; gap: 7px; justify-items: start }
+.brand .logos img.hg { height: 21px; width: auto; display: block; opacity: .92 }
+#cover .brandc { display: flex; align-items: center; gap: 22px; flex-wrap: wrap }
+#cover .brandc .x { width: 1px; height: 34px; background: rgba(238,234,236,.35) }
+#cover .brandc img.hg { height: 40px; width: auto; display: block }
+#cover .brandc svg { height: 18px }
+.gintro { font-size: 13px; color: var(--muted); max-width: 80ch; margin: 0 }
+.gsec h3 .tag { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); font-weight: 500 }
+@media (max-width: 900px) { #cover .shade { background: linear-gradient(0deg, rgba(12,11,13,.92) 0%, rgba(12,11,13,.7) 55%, rgba(12,11,13,.25) 100%) } #cover .thumbs { display: none } }
+@media (max-width: 900px) {
+  body { overflow: auto }
+  .app { height: auto }
+  .top { grid-template-columns: minmax(0, 1fr) } .brand { border-right: 0; padding-right: 0 }
+  .body { grid-template-columns: minmax(0, 1fr) }
+  .stage { height: 72vh; min-height: 460px }
+  #plan, #rep { padding-left: 16px !important } #card { width: calc(100% - 28px); max-height: 46%; }
+  #sun { width: 220px } #sun svg { display: none }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+</style>
+</head>
+<body>
+
+
+<div id="cover" role="dialog" aria-label="Page de garde">
+  <div class="hero" id="coverHero"></div><div class="shade"></div>
+  <div class="inner">
+    <div class="brandc" id="coverBrand"></div>
+    <div class="mid">
+      <span class="eyebrow">Ferme-château de Wartet · Namur · pour Hélène</span>
+      <h1>Habiter Wartet,<br><em>onze propositions</em></h1>
+      <p class="lead">La grange, les écuries, l’étable et le logis classé : où placer les logements, les studios et la retraite de yoga pour trente personnes, sans toucher aux volumes du bâti.</p>
+      <div class="facts" id="coverFacts"></div>
+      <div class="acts">
+        <button class="cbtn main" id="cEnter" type="button">Entrer</button>
+        <button class="cbtn" id="cProps" type="button">Découvrir les propositions</button>
+        <button class="cbtn" id="cImgs" type="button">Voir les images</button>
+        <a class="cbtn" id="cPdf" href="Wartet_ferme-chateau.pdf" download="Wartet_ferme-chateau.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.5M4.5 7.2 8 10.7l3.5-3.5M3 13.5h10"/></svg>Télécharger le PDF</a>
+      </div>
+      <div id="dlmsg" aria-live="polite"></div>
+    </div>
+    <div class="foot"><span>DWELL · étude de faisabilité · décembre 2026 · images : pistes de façade et d’aménagement, à valider</span><div class="thumbs" id="coverThumbs"></div></div>
+  </div>
+</div>
+<div class="app">
+  <div class="top">
+    <div class="brand">
+      <div class="logos"><svg viewBox="0 348 322 65" role="img" aria-label="DWELL"><path d="M0,358.33c0-6.14,2.47-8.61,8.13-8.61h14.19c17.62,0,27.99,11.16,27.99,30.38s-10.53,31.74-27.99,31.74h-14.19c-5.66,0-8.13-2.47-8.13-8.53v-44.97h0ZM7.57,402.19c0,1.83.96,2.71,2.55,2.71h11.8c12.92,0,20.49-9.17,20.49-24.72s-7.1-23.6-20.25-23.6h-11.96c-1.52,0-2.63.96-2.63,2.63v42.98h0Z"/><path d="M86.43,408.49c-.8,2.87-2.71,3.83-5.26,3.83s-4.55-1.04-5.34-3.91l-15.07-54.86c-.08-.4-.16-.8-.16-1.12,0-1.83,1.52-2.79,3.35-3.11.4-.08.72-.08,1.12-.08,1.52,0,2.95.64,3.43,2.55l9.97,37.64c1.12,4.23,2.15,11.56,2.87,15.63.72-4.15,1.83-11.32,2.95-15.55l9.49-36.76c.64-2.47,2.47-3.51,5.18-3.51,2.55,0,4.39,1.04,5.02,3.59l9.49,36.76c1.04,3.99,2.07,11.4,2.79,15.55.8-4.31,1.99-11.56,3.03-15.47l10.05-37.88c.56-1.91,1.91-2.55,3.59-2.55.32,0,.72,0,1.04.08,1.83.32,3.35,1.28,3.35,3.03,0,.32-.08.64-.16.96l-15.63,55.18c-.8,2.79-2.79,3.83-5.34,3.83-2.39,0-4.55-.96-5.26-3.91l-9.09-35.8c-1.28-4.94-2.15-11.88-2.87-16.27-.8,4.39-1.75,11.16-3.03,16.11l-9.49,36.04h-.02Z"/><path d="M157.72,402.35c0,1.83,1.2,2.55,2.95,2.55h28.55c2.07,0,3.19,1.44,3.19,3.43s-1.12,3.51-3.19,3.51h-30.86c-5.66,0-8.13-2.47-8.13-8.53v-44.97c0-6.14,2.47-8.61,8.13-8.61h30.14c2.07,0,3.19,1.44,3.19,3.43s-1.12,3.51-3.19,3.51h-28.07c-1.91,0-2.71.88-2.71,2.79v16.51h27.19c1.99,0,3.11,1.44,3.11,3.43,0,1.83-1.2,3.35-3.11,3.35h-27.19v19.62-.02Z"/><path d="M205.24,352.67c0-2.39,1.67-3.43,3.83-3.43s3.83,1.04,3.83,3.35v49.28c0,1.83,1.04,2.79,2.87,2.79h28.23c2.07,0,3.27,1.51,3.27,3.51s-1.2,3.67-3.27,3.67h-30.62c-5.66,0-8.13-2.47-8.13-8.53v-50.64h0Z"/><path d="M258.66,352.67c0-2.39,1.67-3.43,3.83-3.43s3.83,1.04,3.83,3.35v49.28c0,1.83,1.04,2.79,2.87,2.79h28.23c2.07,0,3.27,1.51,3.27,3.51s-1.2,3.67-3.27,3.67h-30.62c-5.66,0-8.13-2.47-8.13-8.53v-50.64h0Z"/><path d="M321.75,359.14c0,5.38-4.39,9.77-9.77,9.77s-9.77-4.39-9.77-9.77,4.39-9.77,9.77-9.77,9.77,4.39,9.77,9.77ZM303.29,359.14c0,4.78,3.91,8.69,8.69,8.69s8.69-3.91,8.69-8.69-3.91-8.69-8.69-8.69-8.69,3.91-8.69,8.69ZM317.53,364.4c.04.12.04.2.04.32,0,.44-.36.84-.84.96-.16.04-.36.08-.52.08-.4,0-.76-.16-.88-.56l-.48-1.4c-1.12-3.23-1.36-3.75-3.07-3.75h-2.07v4.98c0,.52-.52.84-1.08.84-.6,0-1.16-.32-1.16-.88v-10.69c0-1.32.52-1.87,1.71-1.87h3.99c2.47,0,3.83,1.32,3.83,3.47,0,1.91-1.16,2.91-2.71,3.27,1.28.32,1.67.84,2.83,4.11l.4,1.12h.01ZM312.86,358.02c1.08,0,1.79-.88,1.79-1.87s-.68-1.67-1.75-1.67h-2.59c-.4,0-.6.24-.6.64v2.91h3.15Z"/></svg><img class="hg" src="hg_logo.png" alt="Hélène Guillon, ensemblière"></div>
+      <div><span class="cap">Ferme-château</span><b>Wartet</b></div>
+    </div>
+    <nav class="opts" id="opts" aria-label="Propositions"></nav>
+    <div class="topr"><a class="pdfb" id="pdfTop" href="Wartet_ferme-chateau.pdf" download="Wartet_ferme-chateau.pdf" title="Télécharger le PDF des onze propositions"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.5M4.5 7.2 8 10.7l3.5-3.5M3 13.5h10"/></svg>PDF</a><div class="pal" role="group" aria-label="Couleurs"><button data-p="" title="Graphite" style="--c:#141315"></button><button data-p="bordeaux" title="Bordeaux" style="--c:#3A1214"></button><button data-p="olive" title="Olive" style="--c:#262A1B"></button></div></div>
+  </div>
+  <div class="body">
+    <section class="stage" id="stage" aria-label="Maquette">
+      <div class="view" id="plan"><div class="paper" id="paper"></div></div>
+      <div class="view" id="rep" hidden></div>
+      <div class="view" id="gal" hidden></div>
+      <div class="view" id="cmp" hidden></div>
+      <div class="view" id="g3d" hidden><div id="labs"></div></div>
+      <div class="float glass" id="card"></div>
+      <div class="float glass" id="sun" hidden>
+        <div class="row"><span class="cap">Soleil · Namur, 50,5° N</span><button class="play" id="play" type="button" aria-label="Lancer la course du soleil">▶</button></div>
+        <div class="seg" id="season" role="group" aria-label="Saison">
+          <button data-s="ete" aria-pressed="true">21 juin</button><button data-s="equi" aria-pressed="false">21 mars</button><button data-s="hiver" aria-pressed="false">21 déc.</button>
+        </div>
+        <div class="row"><span class="t" id="sunT">14:00</span><span class="meta" id="sunA"></span></div>
+        <input type="range" id="hour" min="5" max="22" step="0.25" value="14" aria-label="Heure">
+        <svg id="sunPath" viewBox="0 0 240 84" aria-label="Course du soleil"></svg>
+        <div class="meta"><span id="sunRise"></span><span id="sunSet"></span></div>
+      </div>
+      <div class="float glass" id="north" title="Nord du plan d’ensemble"><svg viewBox="-20 -20 40 40" id="nsvg"><circle r="17" fill="none" stroke="currentColor" stroke-opacity=".25"/><path d="M0,-15 L5,4 L0,1 L-5,4 Z" fill="var(--red)"/><path d="M0,15 L5,4 L0,1 L-5,4 Z" fill="currentColor" fill-opacity=".35"/><text y="-6" x="0" text-anchor="middle" font-size="0" fill="currentColor">N</text></svg></div>
+      <div class="float glass" id="tools">
+        <div class="seg" id="views" role="group" aria-label="Vue">
+          <button data-v="cmp" aria-pressed="false">Comparer</button><button data-v="plan" aria-pressed="true">Plan</button><button data-v="rep" aria-pressed="false">Répartition</button><button data-v="3d" aria-pressed="false">3D</button><button data-v="gal" aria-pressed="false">Images</button>
+        </div>
+        <div class="seg" id="levels" role="group" aria-label="Niveau">
+          <button data-n="0" aria-pressed="true">Rez</button><button data-n="1" aria-pressed="false">1er</button><button data-n="2" aria-pressed="false">2e et combles</button>
+        </div>
+        <div class="seg" id="mode3d" role="group" aria-label="Mode 3D" hidden>
+          <button data-m="rendu" aria-pressed="true">Rendu</button><button data-m="lots" aria-pressed="false">Lots</button>
+        </div>
+        <label class="tl" id="t-open" hidden><input type="checkbox" id="openr"> Ouvrir les toits</label>
+        <label class="tl" id="t-exp" hidden>Écarter <input type="range" id="explode" min="0" max="9" step="0.5" value="0"></label>
+        <button class="ghost" id="reset3d" type="button" hidden>Recentrer</button>
+      </div>
+      <div class="glass" id="tip" hidden></div>
+    </section>
+    <aside class="lots glass" aria-label="Lots">
+      <header><b>Les lots</b><span class="cap" id="lotsN"></span></header>
+      <div class="list" id="list"></div>
+      <div class="detail" id="detail"></div>
+    </aside>
+  </div>
+</div>
+
+<div id="lb" hidden role="dialog" aria-label="Images"><img id="lbImg" alt=""><div class="bar"><button id="lbPrev" type="button">← Précédente</button><b id="lbCap"></b><span class="num" id="lbNum"></span><button id="lbNext" type="button">Suivante →</button><button id="lbClose" type="button">Fermer</button></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const F1 = a => a.toFixed(1).replace('.', ',');
+const NS = 'http://www.w3.org/2000/svg';
+const NORTH = 18.1;               // nord vrai : 18,1° à droite du haut du plan (rose du plan d'ensemble)
+const LAT = 50.47, LON = 4.87;    // Namur
+let SC = null, CAP = null;
+function capTxt(u) { if (!CAP || !P) return ''; const c = CAP.cap[P.key]; const l = c.lots.find(x => x.code === u.code); if (l) return ` · ${l.rooms} ch.`; const t = c.studios.find(x => x.code === u.code); return t ? ` · ${t.beds} lits` : '' }
+function capBlock(k) {
+  if (!CAP || !CAP.cap[k]) return '';
+  const c = CAP.cap[k];
+  const fair = (k === '10' || k === '11') && c.fair ? `<p class="capl">Parts égales (un lot + un studio) : ${c.fair.parts.map(p => `<b>${p.lot}</b>+${p.st} ${F1(p.total)}`).join(' · ')} ; écart ${F1(c.fair.spread)} m².</p>` : '';
+  return `<div class="capb"><div class="cap" style="margin-bottom:5px">Retraite de 30 personnes : <b class="${c.ok_all ? 'okc' : 'koc'}">${c.ok_all ? 'règles respectées' : 'à revoir'}</b></div><div class="counts"><div><b>${c.beds_with_dorm}</b><span>couchages</span></div><div><b>${c.yoga_cap}</b><span>places de yoga</span></div><div><b>${c.residents + c.coliv_people}</b><span>habitants au plus</span></div></div><p class="capl">${c.n_rooms ? `${c.n_rooms} chambres avec douche et WC (${c.room_beds} lits)` : 'Pas de chambre de retraite'} + yoga transformable en dortoir (${c.dorm} couchages) ; ${c.studios.length} studios en plus (${c.studio_beds} lits). Yoga ${F1(c.yoga)} m², ${c.n_lots} logements dont ${c.n_big} de 200 m² et plus.</p>${fair}</div>`;
+}
+ const CRIT = [['s_rent', 'Rentabilité', 'rent'], ['s_conf', 'Confort des logements', 'conf'], ['s_be', 'Retraite, bien-être', 'be'], ['s_simp', 'Simplicité', 'simp']];
+let DATA = null, SITE = null, P = null, COL = {}, level = 0, view = 'plan', sel = null, mode3 = 'rendu', season = 'ete', hour = 14;
+const LEVEL_OF = { 'rez': 0, 'étage': 1, 'étage noble': 1, 'demi-niveau': 1, '1er': 1, 'mezzanine': 2, 'combles': 2, '2e': 2 };
+const LVN = ['rez', '1er étage', '2e et combles'];
+const PAL = {
+  l200: ['#A3241F', '#C2312B', '#7E1A17', '#D0453D', '#8F2A24', '#B83A33'],
+  l100: ['#D2691E', '#E58A3C', '#B35418', '#EFA25E', '#C45F1C', '#F2B47C', '#A84C14', '#F5C597'],
+  studio: ['#2E6FB0', '#4F8CC9', '#24578F', '#6FA3D6', '#3B7BBE', '#5A95CF', '#2A5F99', '#7FB0DD', '#1F4E80', '#8FBDE3'],
+  prog: { YOGA: '#3F5A34', SOIN: '#5C7748', REPAS: '#7A9160', CELL: '#94A87A', SALON: '#2F4428', COLCH: '#7C6A86', COLCO: '#9A88A3', HORS: '#B4A898' }
+};
+function el(tag, a = {}, parent) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); if (parent) parent.appendChild(e); return e }
+function centroid(p) { let a = 0, x = 0, y = 0; for (let i = 0; i < p.length; i++) { const [x0, y0] = p[i], [x1, y1] = p[(i + 1) % p.length]; const f = x0 * y1 - x1 * y0; a += f; x += (x0 + x1) * f; y += (y0 + y1) * f } a /= 2; return Math.abs(a) < 1e-6 ? p[0] : [x / (6 * a), y / (6 * a)] }
+function parea(p) { let a = 0; for (let i = 0; i < p.length; i++) { const [x0, y0] = p[i], [x1, y1] = p[(i + 1) % p.length]; a += x0 * y1 - x1 * y0 } return Math.abs(a) / 2 }
+const short = lab => lab.split(' (')[0].split(',')[0];
+const unitOf = k => P.units.find(u => u.id === k);
+const progOf = k => P.programme.find(p => p.k === k);
+function progName(pr) { return pr.k === 'CELL' ? 'Chambres et dortoirs' : pr.k === 'COLCH' ? 'Chambres du co-living' : pr.k === 'SOIN' ? 'Soins et méditation' : pr.k === 'SALON' ? 'Accueil et salon' : pr.k === 'REPAS' ? 'Cuisine et repas' : pr.name }
+function nameOf(k, z) { const u = unitOf(k); if (u) return [u.code, u.kind.replace('Logement ', '') + ' ' + u.type]; const pr = progOf(k); if (pr) return ['', progName(pr)]; return ['', short(z ? z.lab : k)] }
+function colors() {
+  COL = {}; const idx = { l200: 0, l100: 0, studio: 0 };
+  P.units.forEach(u => { const f = PAL[u.fam] ? u.fam : 'studio'; COL[u.id] = PAL[f][idx[f]++ % PAL[f].length] });
+  Object.entries(PAL.prog).forEach(([k, c]) => COL[k] = c);
+}
+const colOf = k => COL[k] || '#B4A898';
+
+/* ---------- bandeau et panneaux ---------- */
+function opts() {
+  const box = $('opts'); box.innerHTML = '';
+  DATA.proposals.forEach(p => {
+    const n2 = p.units.filter(u => u.fam === 'l200').length, n1 = p.units.filter(u => u.fam === 'l100').length, ns = p.units.filter(u => u.fam === 'studio').length;
+    const b = document.createElement('button'); b.className = 'opt'; b.setAttribute('aria-selected', String(p === P)); b.title = p.title;
+    b.innerHTML = `<i>${p.key}</i><span>${p.title}</span><small>${n2}×200 · ${n1}×100 · ${ns} st.${p.key === '3' ? ' · préférée' : ''}</small>`;
+    b.onclick = () => { location.hash = 'p' + p.key }; box.appendChild(b);
+  });
+}
+function scoreBlock(k, min) {
+  if (!SC || !SC.scores[k]) return '';
+  const q = SC.scores[k];
+  return `<div class="sc"><div class="hd"><span class="cap">Scores sur 10</span><b title="35 % rentabilité, 35 % confort, 15 % bien-être, 15 % simplicité">${F1(q.s_tot)}</b></div>${CRIT.map(([c, lab, w]) => `<div class="r${SC.best[c] === k ? ' best' : ''}"><span>${lab}</span><span class="t"><i style="width:${q[c] * 10}%"></i></span><em>${F1(q[c])}</em></div>${min ? '' : `<div class="why">${q.why[w]}</div>`}`).join('')}</div>`;
+}
+function card() {
+  const c = $('card'); const min = c.classList.contains('min');
+  const U = P.units, n2 = U.filter(u => u.fam === 'l200'), n1 = U.filter(u => u.fam === 'l100'), ns = U.filter(u => u.fam === 'studio');
+  const sum = a => a.reduce((s, u) => s + u.total, 0), ret = P.programme.reduce((s, p) => s + p.a, 0);
+  const parts = [['200 m²', sum(n2), PAL.l200[0]], ['100 m²', sum(n1), PAL.l100[0]], ['Studios', sum(ns), PAL.studio[2]], ['Retraite et communs', ret, PAL.prog.SOIN]].filter(p => p[1] > 0);
+  const tot = parts.reduce((s, p) => s + p[1], 0);
+  c.innerHTML = `<button class="hide" type="button" aria-label="${min ? 'Déplier' : 'Replier'} la fiche">${min ? '+' : '–'}</button>
+    <h1><em>${P.key}</em>${P.title}</h1>
+    <p>${P.place}</p>
+    ${scoreBlock(P.key, min)}
+    <div class="counts"><div><b>${n2.length}</b><span>logements 200</span></div><div><b>${n1.length}</b><span>logements 100</span></div><div><b>${ns.length}</b><span>studios</span></div></div>
+    ${capBlock(P.key)}
+    <div><div class="row cap" style="display:flex;justify-content:space-between;margin-bottom:5px"><span>Surfaces nettes</span><span class="num">${F1(tot)} m²</span></div>
+      <div class="bar">${parts.map(([t, a, col]) => `<i style="width:${a / tot * 100}%;background:${col}" title="${t} ${F1(a)} m²"></i>`).join('')}</div>
+      <div class="barleg" style="margin-top:6px">${parts.map(([t, a, col]) => `<span style="--c:${col}">${t} <span class="num">${Math.round(a)}</span></span>`).join('')}</div></div>
+    ${P.programme.length ? `<div><div class="cap" style="margin-bottom:5px">Retraite et communs</div><div class="prog">${P.programme.map(pr => `<button class="pill" aria-pressed="${sel === pr.k}" data-k="${pr.k}"><i style="background:${colOf(pr.k)}"></i>${progName(pr)} <span class="num">${F1(pr.a)}</span></button>`).join('')}</div></div>` : ''}`;
+  c.querySelector('.hide').onclick = () => { c.classList.toggle('min'); $('stage').classList.toggle('cardmin', c.classList.contains('min')); card() };
+  c.querySelectorAll('.pill').forEach(b => b.onclick = () => select(b.dataset.k));
+}
+function lots() {
+  const list = $('list'); list.innerHTML = '';
+  const grp = (t, arr) => {
+    if (!arr.length) return; const g = document.createElement('div'); g.className = 'grp';
+    g.innerHTML = `<div class="cap"><span>${t}</span><span class="num">${arr.length}</span></div>`;
+    arr.forEach(u => {
+      const b = document.createElement('button'); b.className = 'u'; b.setAttribute('aria-pressed', String(sel === u.id));
+      b.innerHTML = `<i style="background:${colOf(u.id)}"></i><b>${u.code}</b><span>${u.type.replace('de plain-pied', 'plain-pied')} <small>· ${u.place}${capTxt(u)}</small></span><em>${F1(u.total)}</em>`;
+      b.title = `${u.code} · ${u.kind} ${u.type} · ${u.place} · ${F1(u.total)} m²`;
+      b.onclick = () => select(u.id); g.appendChild(b);
+    });
+    list.appendChild(g);
+  };
+  grp('Logements de 200 m²', P.units.filter(u => u.fam === 'l200')); grp('Logements de 100 m²', P.units.filter(u => u.fam === 'l100')); grp('Studios', P.units.filter(u => u.fam === 'studio'));
+  $('lotsN').textContent = P.units.length + ' lots · m² nets';
+  const d = $('detail'); const u = sel && unitOf(sel), pr = sel && progOf(sel);
+  const gi = imgsOf(sel);
+  if (u) d.innerHTML = `<span class="cap">${u.kind} ${u.type}</span><b>${u.code}</b> · ${u.place} · <span class="num">${F1(u.total)} m²</span><div class="lv">${u.levels.map(([w, a]) => `<div>${w}<b>${F1(a)}</b></div>`).join('')}</div>`;
+  else if (pr) d.innerHTML = `<span class="cap">Retraite et communs</span><b>${progName(pr)}</b> · <span class="num">${F1(pr.a)} m²</span>`;
+  const pa = u && pairsOf(P).find(q => q[0] === u.id || q[1] === u.id);
+  if (pa) { const o = unitOf(pa[0] === u.id ? pa[1] : pa[0]); d.insertAdjacentHTML('beforeend', `<div class="cap" style="margin-top:7px">${u.fam === 'studio' ? 'Peut servir de studio d’appoint à' : 'Studio d’appoint proposé'} : <b style="color:var(--ink)">${o.code}</b> · ${o.place}</div>`) }
+  if ((u || pr) && gi.length) d.insertAdjacentHTML('beforeend', `<div class="strip">${gi.map(i => `<button data-i="${GAL.indexOf(i)}" title="${i.title}"><img src="${i.thumb}" alt="${i.title}" loading="lazy"></button>`).join('')}</div>`);
+  d.querySelectorAll('.strip button').forEach(b => b.onclick = () => openLb(+b.dataset.i));
+  if (!u && !pr) d.innerHTML = `<span class="cap">Codes</span>G grange · E écuries · T étable · L logis · S studio. Duplex ou triplex sur plusieurs niveaux, plain-pied sur un seul. Cliquer un lot le montre partout.`;
+}
+function select(k) {
+  sel = sel === k ? null : k;
+  if (view === 'plan' && sel) { const u = unitOf(sel); if (u && !u.levels.some(([w]) => LEVEL_OF[w] === level)) level = LEVEL_OF[u.levels[0][0]] ?? 0; const z = P.zones.find(z => z.k === sel); if (!u && z && z.n !== level) level = z.n }
+  lots(); card();
+  if (view === '3d') paint3d(); else render();
+}
+function showTip(ev, h) { const t = $('tip'), r = $('stage').getBoundingClientRect(); t.innerHTML = h; t.hidden = false; t.style.left = (ev.clientX - r.left) + 'px'; t.style.top = (ev.clientY - r.top) + 'px' }
+function tipFor(k, extra = '') {
+  const u = unitOf(k), pr = progOf(k);
+  if (u) return `<b>${u.code} · ${u.kind.replace('Logement ', '')} ${u.type}</b>${u.place}<br><span class="num">${u.levels.map(([w, a]) => w + ' ' + F1(a)).join(' + ')} = ${F1(u.total)} m²</span>`;
+  if (pr) return `<b>${progName(pr)}</b><span class="num">${F1(pr.a)} m²</span>${extra}`;
+  return '';
+}
+
+/* ---------- vues ---------- */
+function controls() {
+  document.querySelectorAll('#views button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === view)));
+  document.querySelectorAll('#levels button').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.n === level)));
+  document.querySelectorAll('#mode3d button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.m === mode3)));
+  document.querySelectorAll('#season button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.s === season)));
+  const is3 = view === '3d';
+  $('levels').hidden = view !== 'plan'; $('mode3d').hidden = !is3; $('reset3d').hidden = !is3;
+  $('t-open').hidden = !(is3 && mode3 === 'rendu'); $('t-exp').hidden = !(is3 && mode3 === 'lots');
+  $('sun').hidden = !(is3 && mode3 === 'rendu');
+  $('plan').hidden = view !== 'plan'; $('rep').hidden = view !== 'rep'; $('g3d').hidden = !is3; $('gal').hidden = view !== 'gal'; $('cmp').hidden = view !== 'cmp'; if (view === 'gal' || view === 'cmp') { $('levels').hidden = true; $('north').hidden = true; $('card').hidden = true }
+  $('north').hidden = view === 'rep' || view === 'gal' || view === 'cmp'; $('card').hidden = view === 'rep' || view === 'gal' || view === 'cmp';
+  if (view === 'plan') $('nsvg').style.transform = `rotate(${NORTH}deg)`;
+}
+function render() {
+  controls(); $('tip').hidden = true;
+  if (view === 'plan') drawPlan(); else if (view === 'rep') drawRep(); else if (view === 'gal') drawGal(); else if (view === 'cmp') drawCmp(); else show3d();
+}
+function drawPlan() {
+  const paper = $('paper'); paper.innerHTML = '';
+  const [vx0, vy0, vx1, vy1] = DATA.view, [bx0, by0, bx1, by1] = DATA.bounds, W = vx1 - vx0, H = vy1 - vy0;
+  paper.style.aspectRatio = `${W} / ${H}`;
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Plan, ' + LVN[level] + ', proposition ' + P.key }, paper);
+  const tx = x => x - vx0, ty = y => vy1 - y;
+  el('image', { href: 'plan_rez.jpg', x: bx0 - vx0, y: vy1 - by1, width: bx1 - bx0, height: by1 - by0, preserveAspectRatio: 'none', opacity: level === 0 ? .9 : .4 }, svg);
+  const gz = el('g', {}, svg), gl = el('g', {}, svg); const labels = {};
+  P.zones.forEach(z => {
+    const on = z.n === level, voidz = !on && z.ns.includes(level); if (!on && !voidz) return;
+    const c = colOf(z.k), pts = z.p.map(([x, y]) => `${tx(x).toFixed(2)},${ty(y).toFixed(2)}`).join(' ');
+    const poly = el('polygon', { points: pts, fill: c, 'fill-opacity': voidz ? .08 : (sel === z.k ? .78 : .5), stroke: c, 'stroke-width': sel === z.k ? .3 : .12, 'stroke-dasharray': voidz ? '.6 .4' : 'none', opacity: sel && sel !== z.k ? .25 : 1 }, gz);
+    poly.style.cursor = 'pointer';
+    poly.addEventListener('mousemove', ev => showTip(ev, tipFor(z.k) || `<b>${short(z.lab)}</b><span class="num">${F1(z.a)} m²</span>`)); poly.addEventListener('mouseleave', () => { $('tip').hidden = true });
+    poly.addEventListener('click', () => select(z.k));
+    if (on) { const a = parea(z.p); if (!labels[z.k] || labels[z.k].a < a) labels[z.k] = { a, c: centroid(z.p), z, sum: 0 } }
+  });
+  const seen = new Set(); P.zones.forEach(z => { if (z.n === level && labels[z.k] && !seen.has(z.ri)) { seen.add(z.ri); labels[z.k].sum += z.a } });
+  Object.values(labels).forEach(L => {
+    if (L.a < 5) return; const u = unitOf(L.z.k), [cx, cy] = L.c;
+    const g = el('g', { 'pointer-events': 'none', opacity: sel && sel !== L.z.k ? .3 : 1 }, gl); const fs = L.a < 25 ? .78 : .98;
+    const lines = u ? [u.code, F1(u.total) + ' m²'] : [nameOf(L.z.k, L.z)[1], F1(L.sum) + ' m²'];
+    lines.forEach((t, i) => { const e = el('text', { x: tx(cx), y: ty(cy) + (i - (lines.length - 1) / 2) * fs * 1.15, 'text-anchor': 'middle', 'dominant-baseline': 'middle', 'font-size': i ? fs * .8 : fs, 'font-weight': i ? 400 : 600, 'font-family': i ? 'DM Mono, monospace' : 'DM Sans, sans-serif', fill: '#1F0E0B', stroke: '#D9D6DB', 'stroke-width': fs * .3, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }, g); e.textContent = t });
+  });
+  if (level === 0) P.honor.forEach(s => { el('rect', { x: tx(s.x0), y: ty(s.y1), width: s.x1 - s.x0, height: s.y1 - s.y0, fill: 'none', stroke: '#711616', 'stroke-width': .22 }, svg) });
+}
+const BLD = [['C', 'Grange'], ['J', 'Étable'], ['D', 'Maison du fermier'], ['E', 'Tour-porche'], ['F', 'Écuries'], ['A', 'Logis'], ['PS', 'Passerelle'], ['B', 'Aile arrière'], ['DJ', 'Donjon'], ['TS', 'Tour ronde']];
+function drawRep() {
+  const R = {}, seen = new Set();
+  P.zones.forEach(z => {
+    const id = z.ri + '|' + z.b; if (seen.has(id)) return; seen.add(id);
+    const cell = ((R[z.b] = R[z.b] || {})[z.n] = R[z.b][z.n] || {});
+    (cell[z.k] = cell[z.k] || { k: z.k, a: 0, z }).a += z.a;
+    z.ns.filter(n => n !== z.n).forEach(n => { const c2 = (R[z.b][n] = R[z.b][n] || {}); c2['~' + z.k] = { k: z.k, a: 0, z, ghost: true } });
+  });
+  const tot = [0, 0, 0];
+  let h = '<div class="rep"><table><thead><tr><th class="cap">Bâtiment</th><th class="cap">Rez-de-chaussée</th><th class="cap">1er étage</th><th class="cap">2e étage et combles</th><th class="cap t">Total</th></tr></thead><tbody>';
+  BLD.forEach(([b, name]) => {
+    if (!R[b]) return; let rt = 0;
+    const cells = [0, 1, 2].map(n => Object.values((R[b] || {})[n] || {}).sort((a, c) => (a.ghost - c.ghost) || c.a - a.a).map(it => {
+      const [code, nm] = nameOf(it.k, it.z); const dim = sel && sel !== it.k;
+      if (it.ghost) return `<button class="chip ghost${dim ? ' dim' : ''}" data-k="${it.k}"><i style="background:${colOf(it.k)}"></i><b>${code}</b><span>double hauteur</span><em></em></button>`;
+      rt += it.a; tot[n] += it.a;
+      return `<button class="chip${dim ? ' dim' : ''}" aria-pressed="${sel === it.k}" data-k="${it.k}"><i style="background:${colOf(it.k)}"></i><b>${code}</b><span>${nm}</span><em>${F1(it.a)}</em></button>`;
+    }).join('') || '<span style="color:var(--muted)">·</span>');
+    h += `<tr><td class="b">${name}</td><td>${cells[0]}</td><td>${cells[1]}</td><td>${cells[2]}</td><td class="t">${F1(rt)}</td></tr>`;
+  });
+  h += `</tbody><tfoot><tr><td class="cap">Total m²</td><td class="num">${F1(tot[0])}</td><td class="num">${F1(tot[1])}</td><td class="num">${F1(tot[2])}</td><td class="t">${F1(tot[0] + tot[1] + tot[2])}</td></tr></tfoot></table></div>`;
+  $('rep').innerHTML = h; $('rep').querySelectorAll('.chip').forEach(c => c.onclick = () => select(c.dataset.k));
+}
+
+/* ---------- soleil ---------- */
+const SEASONS = { ete: { doy: 172, tz: 2, n: 'Été' }, equi: { doy: 80, tz: 1, n: 'Équinoxe' }, hiver: { doy: 355, tz: 1, n: 'Hiver' } };
+const RAD = Math.PI / 180;
+function sunPos(doy, hr, tz) {
+  const g = 2 * Math.PI / 365 * (doy - 1 + (hr - tz - 12) / 24);
+  const eq = 229.18 * (0.000075 + 0.001868 * Math.cos(g) - 0.032077 * Math.sin(g) - 0.014615 * Math.cos(2 * g) - 0.040849 * Math.sin(2 * g));
+  const d = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g) - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g) - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g);
+  const tst = hr * 60 + eq + 4 * LON - 60 * tz, ha = (tst / 4 - 180) * RAD, la = LAT * RAD;
+  const cz = Math.min(1, Math.max(-1, Math.sin(la) * Math.sin(d) + Math.cos(la) * Math.cos(d) * Math.cos(ha)));
+  const alt = 90 - Math.acos(cz) / RAD;
+  const az = (Math.atan2(Math.sin(ha), Math.cos(ha) * Math.sin(la) - Math.tan(d) * Math.cos(la)) / RAD + 180 + 360) % 360;
+  return { alt, az };
+}
+const hhmm = h => { const m = Math.round(h * 60); return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0') };
+function sunTimes(S) { let rise = null, set = null, prev = sunPos(S.doy, 3, S.tz).alt; for (let h = 3; h <= 23; h += 1 / 60) { const a = sunPos(S.doy, h, S.tz).alt; if (prev <= 0 && a > 0 && rise === null) rise = h; if (prev > 0 && a <= 0) set = h; prev = a } return [rise, set] }
+function sunUI() {
+  const S = SEASONS[season], [rise, set] = sunTimes(S), p = sunPos(S.doy, hour, S.tz);
+  $('sunT').textContent = hhmm(hour);
+  $('sunA').innerHTML = p.alt > 0 ? `hauteur <span class="num">${Math.round(p.alt)}°</span> · azimut <span class="num">${Math.round(p.az)}°</span>` : 'nuit';
+  $('sunRise').textContent = 'lever ' + hhmm(rise); $('sunSet').textContent = 'coucher ' + hhmm(set);
+  const svg = $('sunPath'); svg.innerHTML = ''; const X = az => 10 + (az - 45) / 270 * 220, Y = al => 72 - al / 66 * 64;
+  el('line', { x1: 6, x2: 234, y1: 72, y2: 72, stroke: 'currentColor', 'stroke-opacity': .25 }, svg);
+  [['E', 90], ['S', 180], ['O', 270]].forEach(([t, a]) => { const e = el('text', { x: X(a), y: 82, 'text-anchor': 'middle', 'font-size': 8, fill: 'currentColor', 'fill-opacity': .55, 'font-family': 'DM Mono, monospace' }, svg); e.textContent = t });
+  Object.entries(SEASONS).forEach(([k, s]) => {
+    let d = ''; for (let h = 3; h <= 23; h += .1) { const q = sunPos(s.doy, h, s.tz); if (q.alt < 0) continue; d += (d ? 'L' : 'M') + X(q.az).toFixed(1) + ',' + Y(q.alt).toFixed(1) }
+    el('path', { d, fill: 'none', stroke: k === season ? 'var(--red)' : 'currentColor', 'stroke-opacity': k === season ? 1 : .2, 'stroke-width': k === season ? 1.6 : 1 }, svg);
+  });
+  if (p.alt > 0) { el('circle', { cx: X(p.az), cy: Y(p.alt), r: 5, fill: 'var(--red)' }, svg); el('circle', { cx: X(p.az), cy: Y(p.alt), r: 9, fill: 'var(--red)', 'fill-opacity': .18 }, svg) }
+  applySun();
+}
+let playing = null;
+function play() { if (playing) { clearInterval(playing); playing = null; $('play').textContent = '▶'; return } const [r, s] = sunTimes(SEASONS[season]); if (hour >= s - .1) hour = r; $('play').textContent = '❚❚'; playing = setInterval(() => { hour += .05; if (hour > s + .2) { hour = r } $('hour').value = hour; sunUI() }, 40) }
+
+/* ---------- 3D ---------- */
+const T = { ready: false, meshes: [], key: null, cache: {}, ctx: {}, labels: [] };
+function tex(draw, size = 512) { const c = document.createElement('canvas'); c.width = c.height = size; draw(c.getContext('2d'), size); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t }
+function rnd(seed) { let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647 }
+function noise(g, n, base, vars, r, a = .25) { const R = rnd(7); g.fillStyle = base; g.fillRect(0, 0, n, n); for (let i = 0; i < n * n / 6; i++) { g.fillStyle = vars[Math.floor(R() * vars.length)]; g.globalAlpha = a; const s = 1 + R() * r; g.fillRect(R() * n, R() * n, s, s) } g.globalAlpha = 1 }
+function textures() {
+  const R = rnd(11);
+  return {
+    stone: tex((g, n) => { noise(g, n, '#B8A88E', ['#A8977C', '#C9BBA2', '#9E8D73', '#D2C5AE'], 3); let y = 0; while (y < n) { const h = 22 + R() * 18; let x = -R() * 40; while (x < n) { const w = 30 + R() * 50; g.fillStyle = `rgba(${150 + R() * 50 | 0},${135 + R() * 45 | 0},${110 + R() * 40 | 0},.35)`; g.fillRect(x + 2, y + 2, w - 4, h - 4); x += w } g.fillStyle = 'rgba(90,80,68,.35)'; g.fillRect(0, y, n, 2); y += h } }),
+    slate: tex((g, n) => { g.fillStyle = '#4E525A'; g.fillRect(0, 0, n, n); for (let y = 0; y < n; y += 16) for (let x = (y / 16) % 2 ? -10 : 0; x < n; x += 20) { const v = 66 + R() * 26 | 0; g.fillStyle = `rgb(${v},${v + 2},${v + 6})`; g.fillRect(x + 1, y + 1, 18, 14) } }),
+    paver: tex((g, n) => { g.fillStyle = '#8E8577'; g.fillRect(0, 0, n, n); const s = 26; for (let y = 0; y < n; y += s) for (let x = (y / s) % 2 ? -s / 2 : 0; x < n; x += s) { const v = 150 + R() * 40 | 0; g.fillStyle = `rgb(${v},${v - 8},${v - 22})`; g.fillRect(x + 2, y + 2, s - 4, s - 4) } }),
+    grass: tex((g, n) => noise(g, n, '#67744A', ['#5A6840', '#737F52', '#7E8758', '#4F5C38', '#8A8B5E'], 4, .5)),
+    gravel: tex((g, n) => noise(g, n, '#D2C6B0', ['#BCAF98', '#E2D8C6', '#AA9E88'], 3, .6)),
+    hedge: tex((g, n) => noise(g, n, '#3F5E2E', ['#35522A', '#4D6E37', '#2C4723'], 6, .55)),
+  };
+}
+function boxUV(geo, sc) {
+  const g = geo.index ? geo.toNonIndexed() : geo, p = g.attributes.position, uv = new Float32Array(p.count * 2);
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3(), n = new THREE.Vector3(), t = new THREE.Vector3();
+  for (let i = 0; i < p.count; i += 3) {
+    a.fromBufferAttribute(p, i); b.fromBufferAttribute(p, i + 1); c.fromBufferAttribute(p, i + 2); n.subVectors(c, b).cross(t.subVectors(a, b));
+    const ax = Math.abs(n.x), ay = Math.abs(n.y), az = Math.abs(n.z);
+    [a, b, c].forEach((v, j) => { let u, w; if (ay >= ax && ay >= az) { u = v.x; w = v.z } else if (ax >= az) { u = v.z; w = v.y } else { u = v.x; w = v.y } uv[(i + j) * 2] = u / sc; uv[(i + j) * 2 + 1] = w / sc });
+  }
+  g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.computeVertexNormals(); return g;
+}
+function geo(o) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(o.v, 3)); g.setIndex(o.i); g.computeVertexNormals(); return g }
+function keyOf(o) { return ['L200', 'L100', 'STUDIO'].includes(o.p) ? o.u : o.p }
+function init3d() {
+  if (T.ready) return true;
+  if (!window.THREE || !THREE.OrbitControls) { $('g3d').insertAdjacentHTML('beforeend', '<p class="hint" style="top:20px">La 3D n’a pas pu se charger. Le plan et la répartition restent disponibles.</p>'); return false }
+  const box = $('g3d'); const R = new THREE.WebGLRenderer({ antialias: true }); R.setPixelRatio(Math.min(2, window.devicePixelRatio || 1)); box.prepend(R.domElement);
+  R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
+  const S3 = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, 1.6, 0.5, 1400);
+  const ctl = new THREE.OrbitControls(cam, R.domElement); ctl.enableDamping = true; ctl.maxPolarAngle = Math.PI * .49;
+  const hemi = new THREE.HemisphereLight(0xfdf6ec, 0x8c8270, .7); S3.add(hemi);
+  const sun = new THREE.DirectionalLight(0xfff1dc, 1); sun.target.position.set(24, 0, -52); S3.add(sun, sun.target);
+  sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); Object.assign(sun.shadow.camera, { left: -100, right: 100, top: 100, bottom: -100, near: 1, far: 420 }); sun.shadow.bias = -0.0003; sun.shadow.normalBias = .04;
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), new THREE.MeshLambertMaterial({ color: 0x2A272C })); ground.rotation.x = -Math.PI / 2; ground.position.set(30, -.26, -40); ground.receiveShadow = true; S3.add(ground);
+  Object.assign(T, { ready: true, box, R, S3, cam, ctl, sun, hemi, ground, ray: new THREE.Raycaster(), mouse: new THREE.Vector2(), group: new THREE.Group(), TX: textures() });
+  S3.add(T.group);
+  const TX = T.TX;
+  T.M = {
+    mur: [new THREE.MeshLambertMaterial({ color: 0x6A5A50 }), new THREE.MeshStandardMaterial({ map: TX.stone, roughness: .95, side: THREE.DoubleSide })],
+    facade: [null, new THREE.MeshStandardMaterial({ map: TX.stone, roughness: .95, side: THREE.DoubleSide, transparent: true })],
+    toit: [null, new THREE.MeshStandardMaterial({ map: TX.slate, roughness: .8, side: THREE.DoubleSide })],
+    pierre: [null, new THREE.MeshStandardMaterial({ color: 0xD8CDB8, roughness: .9 })],
+    menuis: [null, new THREE.MeshStandardMaterial({ color: 0x2F3437, roughness: .4 })],
+    bois: [null, new THREE.MeshStandardMaterial({ color: 0x6B4A2F, roughness: .9 })],
+    pile: [new THREE.MeshLambertMaterial({ color: 0x3E3632 }), new THREE.MeshStandardMaterial({ color: 0x6B4A2F, roughness: .9 })],
+    sol: [null, new THREE.MeshStandardMaterial({ map: TX.paver, roughness: 1 })],
+  };
+  fetch('context.json').then(r => r.json()).then(ctx => {
+    ctx.m.forEach(o => {
+      const g = ['mur', 'facade', 'toit', 'sol'].includes(o.k) ? boxUV(geo(o), o.k === 'toit' ? 3 : o.k === 'sol' ? 3.5 : 3.2) : geo(o);
+      const m = new THREE.Mesh(g, T.M[o.k][1] || T.M[o.k][0]); m.castShadow = o.k !== 'sol'; m.receiveShadow = true; (T.ctx[o.k] = T.ctx[o.k] || []).push(m); S3.add(m);
+    });
+    T.veg = ctx.veg; buildLand(); applyMode();
+  }).catch(() => {});
+  resetCam();
+  new ResizeObserver(() => { const w = box.clientWidth, h = box.clientHeight; if (!w || !h) return; R.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix() }).observe(box);
+  let down = null;
+  R.domElement.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY] });
+  R.domElement.addEventListener('pointerup', e => { if (down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) < 5) { const h = pick(e); if (h) select(h.userData.key); else if (sel) select(sel) } down = null });
+  R.domElement.addEventListener('pointermove', e => { const h = pick(e); if (!h) { $('tip').hidden = true; return } const t = tipFor(h.userData.key); if (t) showTip(e, t) });
+  R.domElement.addEventListener('pointerleave', () => { $('tip').hidden = true });
+  (function loop() { requestAnimationFrame(loop); if (view === '3d') { T.ctl.update(); T.R.render(T.S3, T.cam); moveLabels(); compass() } })();
+  return true;
+}
+function ribbon(pl, w) { const L = [], R = []; pl.forEach((p, i) => { const a = pl[Math.max(0, i - 1)], b = pl[Math.min(pl.length - 1, i + 1)], dx = b[0] - a[0], dy = b[1] - a[1], d = Math.hypot(dx, dy) || 1, nx = -dy / d * w / 2, ny = dx / d * w / 2; L.push([p[0] + nx, p[1] + ny]); R.push([p[0] - nx, p[1] - ny]) }); return L.concat(R.reverse()) }
+function tree(x, y, h, r, col) {
+  const g = new THREE.Group();
+  const tr = new THREE.Mesh(new THREE.CylinderGeometry(r * .07, r * .11, h * .5, 6), T.trunk); tr.position.set(x, h * .25, -y); tr.castShadow = true; g.add(tr);
+  const cr = new THREE.Mesh(new THREE.IcosahedronGeometry(r, 1), new THREE.MeshStandardMaterial({ color: col, roughness: 1, flatShading: true })); cr.position.set(x, h - r * .9, -y); cr.scale.set(1, 1.1, 1); cr.castShadow = cr.receiveShadow = true; g.add(cr); return g;
+}
+function buildLand() {
+  if (!SITE || T.land) return;
+  const TX = T.TX, L = new THREE.Group(); T.land = L; T.S3.add(L);
+  T.trunk = new THREE.MeshStandardMaterial({ color: 0x5B4632, roughness: 1 });
+  const M = c => new THREE.MeshStandardMaterial(Object.assign({ roughness: 1 }, c));
+  const grassM = M({ map: TX.grass }), lawnM = M({ map: TX.grass, color: 0xF4F6E6 }), gravelM = M({ map: TX.gravel }), roadM = M({ color: 0x6A6660, roughness: .95 }), hedgeM = M({ map: TX.hedge }), wallM = M({ map: TX.stone, roughness: .95 }), slateM = M({ map: TX.slate, roughness: .8 });
+  const scaleUV = (g, sc) => { const uv = g.attributes.uv; if (uv) for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / sc, uv.getY(i) / sc) };
+  const flat = (pts, z, mat, th, sc) => { const s = new THREE.Shape(pts.map(([x, y]) => new THREE.Vector2(x, y))); const g = new THREE.ExtrudeGeometry(s, { depth: th, bevelEnabled: false }); scaleUV(g, sc); g.rotateX(-Math.PI / 2); const m = new THREE.Mesh(g, mat); m.position.y = z; m.receiveShadow = true; L.add(m); return m };
+  const sh = new THREE.Shape([[-70, -45], [130, -45], [130, 150], [-70, 150]].map(([x, y]) => new THREE.Vector2(x, y)));
+  sh.holes.push(new THREE.Path([[14.4, 0.1], [43.9, 0.1], [43.9, 28.7], [14.4, 28.7]].map(([x, y]) => new THREE.Vector2(x, y))));
+  const gg = new THREE.ShapeGeometry(sh); scaleUV(gg, 7); gg.rotateX(-Math.PI / 2); const grass = new THREE.Mesh(gg, grassM); grass.position.y = -.06; grass.receiveShadow = true; L.add(grass);
+  flat(ribbon(SITE.road, 6.5), -.05, roadM, .04, 4);
+  flat(SITE.entry, -.05, gravelM, .05, 3);
+  flat(SITE.garden, -.05, gravelM, .05, 3);
+  flat(SITE.alley, -.05, gravelM, .05, 3);
+  SITE.parterres.forEach(pt => {
+    flat(pt.p, -.04, lawnM, .1, 6);
+    if (pt.bord) for (let i = 0; i < pt.p.length; i++) { const a = pt.p[i], b = pt.p[(i + 1) % pt.p.length], len = Math.hypot(b[0] - a[0], b[1] - a[1]); const m = new THREE.Mesh(new THREE.BoxGeometry(len, .55, .45), hedgeM); m.position.set((a[0] + b[0]) / 2, .27, -(a[1] + b[1]) / 2); m.rotation.y = Math.atan2(b[1] - a[1], b[0] - a[0]); m.castShadow = m.receiveShadow = true; L.add(m) }
+  });
+  SITE.walls.forEach(w => { for (let i = 0; i + 1 < w.p.length; i++) { const a = w.p[i], b = w.p[i + 1], len = Math.hypot(b[0] - a[0], b[1] - a[1]); const m = new THREE.Mesh(boxUV(new THREE.BoxGeometry(len + .5, w.h, .5), 3.2), wallM); m.position.set((a[0] + b[0]) / 2, w.h / 2, -(a[1] + b[1]) / 2); m.rotation.y = Math.atan2(b[1] - a[1], b[0] - a[0]); m.castShadow = m.receiveShadow = true; L.add(m) } });
+  SITE.pav.forEach(p => { const [x, y] = p.c, s = p.s; const b = new THREE.Mesh(boxUV(new THREE.BoxGeometry(s, 4.2, s), 3.2), wallM); b.position.set(x, 2.1, -y); b.castShadow = b.receiveShadow = true; L.add(b); const r = new THREE.Mesh(new THREE.ConeGeometry(s * .78, 2.6, 4), slateM); r.rotation.y = Math.PI / 4; r.position.set(x, 5.5, -y); r.castShadow = true; L.add(r) });
+  const cols = [0x4A5E2E, 0x56693A, 0x627243, 0x50622F];
+  SITE.trees.forEach(([x, y, h, r], i) => L.add(tree(x, y, h, r, cols[i % 4])));
+  const vm = [0x5B7A35, 0x6C8B41, 0x7E9A4C].map(c => M({ color: c, flatShading: true })), reed = M({ color: 0x9BA65E });
+  (T.veg || []).forEach((v, i) => {
+    const [t, x, y0, z, rx, h, rz, w] = v; let m;
+    if (t === 't') { m = new THREE.Mesh(new THREE.CylinderGeometry(rx, rx * 1.3, h, 6), T.trunk); m.position.set(x, y0 + h / 2, z) }
+    else if (w === 'Roseau') { m = new THREE.Mesh(new THREE.ConeGeometry(Math.max(rx, rz) * 2.2, h, 5), reed); m.position.set(x, y0 + h / 2, z) }
+    else { m = new THREE.Mesh(new THREE.IcosahedronGeometry(1, 1), vm[i % 3]); m.scale.set(rx, h / 2, rz); m.position.set(x, y0 + h / 2, z) }
+    m.castShadow = m.receiveShadow = true; L.add(m);
+  });
+}
+function resetCam() {
+  if (mode3 === 'rendu') { T.cam.position.set(150, 118, 58); T.ctl.target.set(26, 0, -48) }
+  else { T.cam.position.set(92, 62, 48); T.ctl.target.set(31, 2, -17) }
+  T.ctl.update();
+}
+function applySun() {
+  if (!T.ready) return;
+  const r = mode3 === 'rendu';
+  if (!r) { T.sun.position.set(95, 95, 25); T.sun.intensity = .62; T.sun.color.set(0xffffff); T.hemi.intensity = .78; T.S3.background = new THREE.Color('#1B191C'); T.S3.fog = null; return }
+  const S = SEASONS[season], p = sunPos(S.doy, hour, S.tz);
+  const b = (p.az + NORTH) * RAD, el_ = Math.max(p.alt, -2) * RAD, D = 220, tg = T.sun.target.position;
+  T.sun.position.set(tg.x + Math.sin(b) * Math.cos(el_) * D, Math.max(.5, Math.sin(el_) * D), tg.z - Math.cos(b) * Math.cos(el_) * D);
+  const k = Math.max(0, Math.sin(Math.max(p.alt, 0) * RAD));
+  T.sun.intensity = p.alt > 0 ? .45 + .6 * Math.pow(k, .45) : 0;
+  T.sun.color.setRGB(1, .72 + .27 * Math.min(1, k * 2), .5 + .45 * Math.min(1, k * 2));
+  T.hemi.intensity = p.alt > 0 ? .5 + .2 * Math.pow(k, .5) : .3;
+  const sky = new THREE.Color('#1E1C20').lerp(new THREE.Color('#C6CBCE'), Math.min(1, Math.max(0, (p.alt + 4) / 22)));
+  T.S3.background = sky; T.S3.fog = new THREE.Fog(sky, 260, 620);
+}
+function applyMode() {
+  if (!T.ready) return;
+  const r = mode3 === 'rendu', open = r && $('openr').checked;
+  T.ground.visible = !r; if (T.land) T.land.visible = r;
+  for (const k in T.ctx) T.ctx[k].forEach(m => {
+    const M = T.M[k]; m.material = r ? M[1] : (M[0] || M[1]);
+    m.visible = r ? !(open && (k === 'toit' || k === 'bois')) : (k === 'mur' || k === 'pile');
+    if (k === 'facade' && r) { M[1].opacity = open ? .28 : 1; M[1].depthWrite = !open }
+  });
+  T.group.visible = !r || open;
+  applySun(); paint3d();
+}
+function show3d() {
+  if (!init3d()) return;
+  applyMode();
+  const k = P.key; if (T.key === k) { paint3d(); return }
+  T.key = k; T.group.clear(); T.meshes = []; $('labs').innerHTML = ''; T.labels = [];
+  const use = list => {
+    list.forEach(o => {
+      const key = o.pl ? null : keyOf(o);
+      const m = new THREE.Mesh(geo(o), new THREE.MeshLambertMaterial({ color: o.pl ? 0xEFE9E0 : new THREE.Color(colOf(key)), transparent: true }));
+      m.userData = { key, n: DATA.lvn[o.lv] ?? 0, floor: !!o.pl }; m.castShadow = !o.pl; m.receiveShadow = true;
+      if (!o.pl) m.add(new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry, 35), new THREE.LineBasicMaterial({ color: 0x2A1410, transparent: true, opacity: .22 })));
+      T.group.add(m); T.meshes.push(m);
+    });
+    labels(); place(); paint3d();
+  };
+  if (T.cache[k]) use(T.cache[k]); else fetch('mesh_' + k + '.json').then(r => r.json()).then(list => { T.cache[k] = list; if (T.key === k) use(list) }).catch(() => {});
+}
+function labels() {
+  const by = {};
+  T.meshes.forEach(m => { const k = m.userData.key; if (!k) return; m.geometry.computeBoundingBox(); const e = by[k] = by[k] || { box: new THREE.Box3(), n: 0 }; e.box.union(m.geometry.boundingBox); e.n = Math.max(e.n, m.userData.n) });
+  Object.entries(by).forEach(([k, e]) => {
+    const u = unitOf(k), pr = progOf(k); if (!u && !pr) return;
+    const c = new THREE.Vector3(); e.box.getCenter(c);
+    const d = document.createElement('div'); d.className = 'lab3';
+    d.innerHTML = `<i style="background:${colOf(k)}"></i>${u ? u.code : progName(pr)}<small>${F1(u ? u.total : pr.a)}</small>`; $('labs').appendChild(d);
+    T.labels.push({ k, el: d, x: c.x, y: e.box.max.y + .3, z: c.z, n: e.n });
+  });
+}
+function moveLabels() {
+  const on = mode3 === 'lots' || (mode3 === 'rendu' && $('openr').checked); $('labs').hidden = !on; if (!on) return;
+  const w = T.box.clientWidth, h = T.box.clientHeight, d = +$('explode').value, v = new THREE.Vector3();
+  T.labels.forEach(L => {
+    v.set(L.x, L.y + L.n * (mode3 === 'lots' ? d : 0), L.z).project(T.cam);
+    if (v.z > 1 || Math.abs(v.x) > 1.02 || Math.abs(v.y) > 1.02) { L.el.style.display = 'none'; return }
+    L.el.style.display = ''; L.el.style.transform = `translate(${((v.x + 1) / 2 * w).toFixed(1)}px, ${((1 - v.y) / 2 * h).toFixed(1)}px) translate(-50%, -100%)`;
+    L.el.classList.toggle('dim', !!sel && sel !== L.k);
+  });
+}
+function compass() { const t = T.ctl.target, c = T.cam.position; const vb = Math.atan2(t.x - c.x, -(t.z - c.z)) / RAD; $('nsvg').style.transform = `rotate(${NORTH - vb}deg)` }
+function place() { const d = mode3 === 'lots' ? +$('explode').value : 0; T.meshes.forEach(m => { m.position.y = m.userData.n * d }) }
+function paint3d() {
+  const r = mode3 === 'rendu';
+  T.meshes.forEach(m => {
+    const on = !sel || m.userData.key === sel;
+    m.material.opacity = m.userData.floor ? (sel ? .25 : .95) : (on ? (sel ? 1 : (r ? .92 : .78)) : .1);
+    m.material.depthWrite = m.material.opacity > .9;
+    m.material.emissive = new THREE.Color(sel && m.userData.key === sel ? 0x2a0808 : 0x000000);
+  });
+}
+function pick(e) {
+  if (!T.group.visible) return null;
+  const r = T.R.domElement.getBoundingClientRect(); T.mouse.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  T.ray.setFromCamera(T.mouse, T.cam);
+  const hit = T.ray.intersectObjects(T.meshes.filter(m => !m.userData.floor && m.material.opacity > .2), false)[0]; return hit ? hit.object : null;
+}
+
+/* ---------- démarrage ---------- */
+function route() {
+  const m = /^#p([1-9]|1[01])$/.exec(location.hash); const key = m ? m[1] : '3';
+  P = DATA.proposals.find(p => p.key === key) || DATA.proposals[0]; sel = null; colors();
+  if (T.ready) T.key = null;
+  opts(); card(); lots(); render();
+}
+document.querySelectorAll('#views button').forEach(b => b.onclick = () => { view = b.dataset.v; render() });
+document.querySelectorAll('#levels button').forEach(b => b.onclick = () => { level = +b.dataset.n; render() });
+document.querySelectorAll('#mode3d button').forEach(b => b.onclick = () => { mode3 = b.dataset.m; controls(); applyMode(); place(); if (T.ready) resetCam() });
+document.querySelectorAll('#season button').forEach(b => b.onclick = () => { season = b.dataset.s; controls(); sunUI() });
+$('hour').oninput = e => { hour = +e.target.value; sunUI() };
+$('play').onclick = play;
+$('openr').onchange = applyMode; $('explode').oninput = place; $('reset3d').onclick = () => T.ready && resetCam();
+window.addEventListener('hashchange', route);
+function setPal(p) { if (p) document.documentElement.setAttribute('data-palette', p); else document.documentElement.removeAttribute('data-palette'); document.querySelectorAll('.pal button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.p === p))); try { localStorage.setItem('wartet-pal', p) } catch (e) {} }
+document.querySelectorAll('.pal button').forEach(b => b.onclick = () => setPal(b.dataset.p));
+try { setPal(localStorage.getItem('wartet-pal') || '') } catch (e) { setPal('') }
+
+
+/* ---------- comparer les onze propositions ; studio d'appoint ---------- */
+function centers(p) {
+  const c = {}; p.zones.forEach(z => { const [x, y] = centroid(z.p), a = parea(z.p); const e = c[z.k] = c[z.k] || [0, 0, 0]; e[0] += x * a; e[1] += y * a; e[2] += a });
+  for (const k in c) c[k] = [c[k][0] / c[k][2], c[k][1] / c[k][2]]; return c;
+}
+const PAIRS = {};
+function pairsOf(p) {
+  if (PAIRS[p.key]) return PAIRS[p.key];
+  const c = centers(p), big = p.units.filter(u => u.fam !== 'studio' && c[u.id]), st = p.units.filter(u => u.fam === 'studio' && c[u.id]);
+  const d = []; big.forEach(b => st.forEach(s => d.push([Math.hypot(c[b.id][0] - c[s.id][0], c[b.id][1] - c[s.id][1]), b.id, s.id])));
+  d.sort((a, b) => a[0] - b[0]); const ub = new Set(), us = new Set(), out = [];
+  d.forEach(([dist, b, s]) => { if (ub.has(b) || us.has(s)) return; ub.add(b); us.add(s); out.push([b, s, dist]) });
+  return (PAIRS[p.key] = out);
+}
+function miniPlan(p) {
+  const [vx0, vy0, vx1, vy1] = DATA.view, W = vx1 - vx0, H = vy1 - vy0; const keep = P; P = p; colors();
+  const polys = p.zones.filter(z => z.n === 0).map(z => `<polygon points="${z.p.map(([x, y]) => `${(x - vx0).toFixed(1)},${(vy1 - y).toFixed(1)}`).join(' ')}" fill="${colOf(z.k)}" fill-opacity=".85"/>`).join('');
+  P = keep; colors();
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Plan du rez, proposition ${p.key}">${polys}</svg>`;
+}
+function drawCmp() {
+  const ord = SC ? DATA.proposals.map(p => p.key).sort((a, b) => SC.scores[b].s_tot - SC.scores[a].s_tot) : [];
+  const BL = [['s_tot', 'Meilleur équilibre'], ['s_rent', 'Plus rentable'], ['s_conf', 'Meilleur confort'], ['s_be', 'Meilleure retraite'], ['s_simp', 'Plus simple']];
+  const tab = SC ? `<div class="ctab"><table><thead><tr><th>N°</th><th>Proposition</th>${CRIT.map(c => `<th>${c[1]}</th>`).join('')}<th>Note globale</th><th>Couchages</th><th>Yoga (pers.)</th><th>Habitants</th></tr></thead><tbody>${ord.map(k => { const q = SC.scores[k], p = DATA.proposals.find(x => x.key === k);
+      return `<tr data-k="${k}"><td class="n">${k}</td><td>${p.title}</td>${CRIT.map(c => `<td class="n${SC.best[c[0]] === k ? ' best' : ''}">${F1(q[c[0]])}</td>`).join('')}<td class="n${SC.best.s_tot === k ? ' best' : ''}">${F1(q.s_tot)}</td>${CAP ? (c => `<td class="n${c.ok_beds ? '' : ' best'}">${c.beds_with_dorm}</td><td class="n${c.ok_yoga ? '' : ' best'}">${c.yoga_cap}</td><td class="n">${c.residents + c.coliv_people}</td>`)(CAP.cap[k]) : ''}</tr>` }).join('')}</tbody></table>
+      <div class="brief">${BL.map(([c, t]) => `<span>${t} : <b>${SC.best[c]}</b></span>`).join('')}<span>Note globale : 35 % rentabilité, 35 % confort, 15 % bien-être, 15 % simplicité</span><span>Règles : yoga ≥ 100 m², 30 couchages (chambres avec douche + yoga en dortoir), au moins 6 logements dont 3 de 200 m² ; toutes respectées</span></div></div>` : '';
+  $('cmp').innerHTML = tab + `<p class="cnote">Les onze propositions côte à côte, au rez. Chaque grand lot peut recevoir un studio d’appoint, le plus proche, pour des amis ou de la famille de passage ; les paires proposées sont indiquées sous chaque plan. Cliquer une carte l’ouvre.</p><div class="cgrid">${DATA.proposals.map(p => {
+    const n2 = p.units.filter(u => u.fam === 'l200').length, n1 = p.units.filter(u => u.fam === 'l100').length, ns = p.units.filter(u => u.fam === 'studio').length, ret = p.programme.reduce((s, q) => s + q.a, 0);
+    const pr = pairsOf(p).map(([b, s]) => { const B = p.units.find(u => u.id === b), S = p.units.find(u => u.id === s); return `<b>${B.code}</b> + ${S.code}` }).join(' · ');
+    return `<button class="ccard" data-k="${p.key}" aria-current="${p === P}"><h3><em>${p.key}</em>${p.title}</h3>${miniPlan(p)}<div class="cstats"><span><b>${n2}</b>× 200</span><span><b>${n1}</b>× 100</span><span><b>${ns}</b>studios</span><span><b>${Math.round(ret)}</b>m² retraite</span></div><div class="cpairs">Studios d’appoint : ${pr || '—'}</div>${SC ? `<div class="cscore">${CRIT.map(([c, lab]) => `<div>${lab.split(/[ ,]/)[0]} ${F1(SC.scores[p.key][c])}<i><u style="width:${SC.scores[p.key][c] * 10}%"></u></i></div>`).join('')}<b>${F1(SC.scores[p.key].s_tot)}</b></div>` : ''}</button>`;
+  }).join('')}</div>`;
+  $('cmp').querySelectorAll('.ctab tr[data-k]').forEach(t => t.onclick = () => { view = 'plan'; location.hash = 'p' + t.dataset.k });
+  $('cmp').querySelectorAll('.ccard').forEach(b => b.onclick = () => { view = 'plan'; location.hash = 'p' + b.dataset.k; if (P && P.key === b.dataset.k) render() });
+}
+
+/* ---------- images de l'option 3 ---------- */
+let GAL = [], LB = -1;
+const GKEY = { 'R-Yoga': 'YOGA', 'R-Soins': 'SOIN', 'R-Repas': 'REPAS', 'R-Dortoirs': 'CELL', 'R-Accueil': 'SALON' };
+function imgsOf(k) {
+  if (!k || !P || P.key !== '3') return [];
+  const u = unitOf(k); const code = u ? u.code : null;
+  return GAL.filter(i => (code && i.lot === code) || GKEY[i.lot] === k);
+}
+function drawGal() {
+  const groups = {}; GAL.forEach((g, i) => (groups[g.type] = groups[g.type] || []).push([g, i]));
+  $('gal').innerHTML = `<div class="gwrap"><p class="gintro">Toutes les images du projet : d’abord les nouvelles propositions de façade de la grange et le projet de l’étable (à partir des photos de l’existant), puis les pistes d’aménagement intérieur de l’option 3.</p>${Object.entries(groups).map(([t, arr]) => `<section class="gsec"><h3>${t}<span class="cap">${arr.length} images</span>${arr[0][0].isNew ? '<span class="tag">nouveau</span>' : ''}</h3><div class="ggrid">${arr.map(([g, i]) => `<button class="gimg" data-i="${i}"><img src="${g.thumb}" alt="${g.title}" loading="lazy"><span>${g.lotLabel ? g.lotLabel + ' · ' : ''}${g.title}</span></button>`).join('')}</div></section>`).join('')}
+    <p class="cap" style="margin:4px 0 0">Ce sont des pistes d’architecture, pas des plans : les volumes, les murs et les toitures existants sont conservés, seules les ouvertures et les aménagements changent.</p></div>`;
+  $('gal').querySelectorAll('.gimg').forEach(b => b.onclick = () => openLb(+b.dataset.i));
+}
+function openLb(i) { LB = (i + GAL.length) % GAL.length; const g = GAL[LB]; $('lbImg').src = g.file; $('lbImg').alt = g.title; $('lbCap').textContent = `${g.lotLabel ? g.lotLabel + ' · ' : ''}${g.title}`; $('lbNum').textContent = `${LB + 1} / ${GAL.length}`; $('lb').hidden = false }
+function closeLb() { $('lb').hidden = true; LB = -1 }
+$('lbPrev').onclick = () => openLb(LB - 1); $('lbNext').onclick = () => openLb(LB + 1); $('lbClose').onclick = closeLb;
+$('lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb() });
+document.addEventListener('keydown', e => { if ($('lb').hidden) return; if (e.key === 'ArrowRight') openLb(LB + 1); else if (e.key === 'ArrowLeft') openLb(LB - 1); else if (e.key === 'Escape') closeLb() });
+
+/* ---------- page de garde ---------- */
+let HEROES = [], HI = 0, HT = null;
+function dlMsg(html) { const m = $('dlmsg'); if (m) m.innerHTML = html }
+function heroTo(i) {
+  if (!HEROES.length) return; HI = (i + HEROES.length) % HEROES.length;
+  $('coverHero').style.backgroundImage = `url("${HEROES[HI].file}")`;
+  $('coverThumbs').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', String(k === HI)));
+}
+function coverHeroes() {
+  HEROES = GAL.filter(g => g.hero).sort((a, b) => (a.heroRank ?? 99) - (b.heroRank ?? 99)); if (!HEROES.length) return;
+  $('coverThumbs').innerHTML = HEROES.map((g, k) => `<button type="button" aria-label="${g.title}" aria-pressed="false"><img src="${g.thumb}" alt=""></button>`).join('');
+  $('coverThumbs').querySelectorAll('button').forEach((b, k) => b.onclick = () => { heroTo(k); clearInterval(HT); HT = setInterval(() => heroTo(HI + 1), 7000) });
+  heroTo(0); clearInterval(HT); HT = setInterval(() => heroTo(HI + 1), 7000);
+}
+function showCover() { $('cover').hidden = false; requestAnimationFrame(() => $('cover').classList.add('in')) }
+function hideCover(v) { $('cover').hidden = true; $('cover').classList.remove('in'); dlMsg(''); if (v) { view = v; if (DATA) render() } }
+$('coverBrand').innerHTML = document.querySelector('.brand svg').outerHTML + '<span class="x" aria-hidden="true"></span><img class="hg" src="hg_logo.png" alt="Hélène Guillon, ensemblière">';
+$('coverFacts').innerHTML = '<span><b>11</b>propositions</span><span><b>≥ 6</b>logements, dont 3 de 200 m²</span><span><b>30</b>couchages de retraite</span><span><b>≥ 100</b>m² de yoga</span>';
+$('cEnter').onclick = () => hideCover('plan'); $('cProps').onclick = () => hideCover('cmp'); $('cImgs').onclick = () => hideCover('gal');
+
+document.querySelector('.brand').onclick = showCover;
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && !$('cover').hidden && document.activeElement === document.body) hideCover('plan') });
+if (/^#p([1-9]|1[01])$/.test(location.hash)) hideCover(); else showCover();
+fetch('gallery.json').then(r => r.json()).then(g => { GAL = g; coverHeroes(); if (P) { lots(); if (view === 'gal') drawGal() } }).catch(() => {});
+
+Promise.all([fetch('data.json').then(r => r.json()), fetch('site.json').then(r => r.json()).catch(() => null), fetch('scores.json').then(r => r.json()).catch(() => null), fetch('capacity.json').then(r => r.json()).catch(() => null)]).then(([d, s, sc, cp]) => { DATA = d; SITE = s; SC = sc; CAP = cp; route(); sunUI() })
+  .catch(() => { $('paper').innerHTML = '<p style="padding:24px">Les données n’ont pas pu être chargées. Recharge la page.</p>' });
+</script>
+
+</body>
+</html>

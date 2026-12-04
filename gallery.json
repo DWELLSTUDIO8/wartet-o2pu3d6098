@@ -1,0 +1,727 @@
+[
+{
+"id": "v33_F01",
+"file": "img/v33/F01.jpg",
+"thumb": "img/v33/t_F01.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Façade ouest · arc vitré, lecture sobre",
+"isNew": true,
+"hero": true,
+"heroRank": 2
+},
+{
+"id": "v33_F02",
+"file": "img/v33/F02.jpg",
+"thumb": "img/v33/t_F02.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Façade ouest · grandes baies en travées",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_F03",
+"file": "img/v33/F03.jpg",
+"thumb": "img/v33/t_F03.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Façade ouest · le soir, baies éclairées",
+"isNew": true,
+"hero": true,
+"heroRank": 0
+},
+{
+"id": "v33_F04",
+"file": "img/v33/F04.jpg",
+"thumb": "img/v33/t_F04.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Façade ouest · porte charretière vitrée",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_F05",
+"file": "img/v33/F05.jpg",
+"thumb": "img/v33/t_F05.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Façade ouest · fente horizontale sous la corniche",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_F06",
+"file": "img/v33/F06.jpg",
+"thumb": "img/v33/t_F06.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Depuis le pré · rythme des trois duplex",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_F07",
+"file": "img/v33/F07.jpg",
+"thumb": "img/v33/t_F07.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Depuis le pré · une seule grande baie",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_F08",
+"file": "img/v33/F08.jpg",
+"thumb": "img/v33/t_F08.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Pignon · fente verticale et ouverture des combles",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_F09",
+"file": "img/v33/F09.jpg",
+"thumb": "img/v33/t_F09.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Pignon · deux fenêtres superposées",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_F10",
+"file": "img/v33/F10.jpg",
+"thumb": "img/v33/t_F10.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Côté cour · passage vitré et lucarnes à plat",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_F11",
+"file": "img/v33/F11.jpg",
+"thumb": "img/v33/t_F11.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Grange · propositions de façade",
+"title": "Côté cour · façade plus fermée",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_E01",
+"file": "img/v33/E01.jpg",
+"thumb": "img/v33/t_E01.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · façades vers les jardins",
+"title": "Étable côté jardin · grande baie vitrée",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_E02",
+"file": "img/v33/E02.jpg",
+"thumb": "img/v33/t_E02.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · façades vers les jardins",
+"title": "Étable côté jardin · pignon entièrement ouvert",
+"isNew": true,
+"hero": true,
+"heroRank": 3
+},
+{
+"id": "v33_E03",
+"file": "img/v33/E03.jpg",
+"thumb": "img/v33/t_E03.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · façades vers les jardins",
+"title": "Étable côté jardin · le soir",
+"isNew": true,
+"hero": true,
+"heroRank": 1
+},
+{
+"id": "v33_E04",
+"file": "img/v33/E04.jpg",
+"thumb": "img/v33/t_E04.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · façades vers les jardins",
+"title": "Étable vue de biais · baie et combles de la grange",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_E05",
+"file": "img/v33/E05.jpg",
+"thumb": "img/v33/t_E05.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · façades vers les jardins",
+"title": "Étable · pignon de face",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_I01",
+"file": "img/v33/I01.jpg",
+"thumb": "img/v33/t_I01.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
+"title": "Étable rez · grande cuisine et salle à manger",
+"isNew": true,
+"hero": true,
+"heroRank": 4
+},
+{
+"id": "v33_I02",
+"file": "img/v33/I02.jpg",
+"thumb": "img/v33/t_I02.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
+"title": "Étable rez · salle de réception vers le jardin",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_I03",
+"file": "img/v33/I03.jpg",
+"thumb": "img/v33/t_I03.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
+"title": "Étable rez · le dîner de la retraite",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_I04",
+"file": "img/v33/I04.jpg",
+"thumb": "img/v33/t_I04.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
+"title": "Étable combles · séjour de l’appartement",
+"isNew": true,
+"hero": true,
+"heroRank": 5
+},
+{
+"id": "v33_I05",
+"file": "img/v33/I05.jpg",
+"thumb": "img/v33/t_I05.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
+"title": "Étable combles · chambre sous la charpente",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v33_I06",
+"file": "img/v33/I06.jpg",
+"thumb": "img/v33/t_I06.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
+"title": "Étable · coupe sur les deux niveaux",
+"isNew": true,
+"hero": false
+},
+{
+"id": "01_G1_rez_sejour",
+"file": "img/01_G1_rez_sejour.jpg",
+"thumb": "img/t_01_G1_rez_sejour.jpg",
+"lot": "G1",
+"lotLabel": "G1",
+"type": "Duplex de 200 m² dans la grange",
+"title": "Séjour côté jardin"
+},
+{
+"id": "02_G1_rez_escalier",
+"file": "img/02_G1_rez_escalier.jpg",
+"thumb": "img/t_02_G1_rez_escalier.jpg",
+"lot": "G1",
+"lotLabel": "G1",
+"type": "Duplex de 200 m² dans la grange",
+"title": "Entrée et escalier"
+},
+{
+"id": "03_G1_etage_charpente",
+"file": "img/03_G1_etage_charpente.jpg",
+"thumb": "img/t_03_G1_etage_charpente.jpg",
+"lot": "G1",
+"lotLabel": "G1",
+"type": "Duplex de 200 m² dans la grange",
+"title": "Chambre sous la charpente"
+},
+{
+"id": "04_G2_rez_cuisine",
+"file": "img/04_G2_rez_cuisine.jpg",
+"thumb": "img/t_04_G2_rez_cuisine.jpg",
+"lot": "G2",
+"lotLabel": "G2",
+"type": "Duplex de 200 m² dans la grange",
+"title": "Cuisine et salle à manger"
+},
+{
+"id": "05_G2_etage_chambre",
+"file": "img/05_G2_etage_chambre.jpg",
+"thumb": "img/t_05_G2_etage_chambre.jpg",
+"lot": "G2",
+"lotLabel": "G2",
+"type": "Duplex de 200 m² dans la grange",
+"title": "Étage sous la charpente"
+},
+{
+"id": "17_G1_rez_cuisine",
+"file": "img/17_G1_rez_cuisine.jpg",
+"thumb": "img/t_17_G1_rez_cuisine.jpg",
+"lot": "G1",
+"lotLabel": "G1",
+"type": "Duplex de 200 m² dans la grange",
+"title": "Cuisine"
+},
+{
+"id": "06_G3_rez_sejour",
+"file": "img/06_G3_rez_sejour.jpg",
+"thumb": "img/t_06_G3_rez_sejour.jpg",
+"lot": "G3",
+"lotLabel": "G3",
+"type": "Logements de 100 m² dans la grange",
+"title": "Séjour"
+},
+{
+"id": "07_G4_etage_charpente",
+"file": "img/07_G4_etage_charpente.jpg",
+"thumb": "img/t_07_G4_etage_charpente.jpg",
+"lot": "G4",
+"lotLabel": "G4",
+"type": "Logements de 100 m² dans la grange",
+"title": "Séjour-cuisine sous la charpente"
+},
+{
+"id": "08_yoga_v1",
+"file": "img/08_yoga_v1.jpg",
+"thumb": "img/t_08_yoga_v1.jpg",
+"lot": "R-Yoga",
+"lotLabel": "Retraite",
+"type": "Retraite et yoga",
+"title": "Salle de yoga, jour"
+},
+{
+"id": "09_yoga_v2",
+"file": "img/09_yoga_v2.jpg",
+"thumb": "img/t_09_yoga_v2.jpg",
+"lot": "R-Yoga",
+"lotLabel": "Retraite",
+"type": "Retraite et yoga",
+"title": "Salle de yoga, soir"
+},
+{
+"id": "10_meditation_etage",
+"file": "img/10_meditation_etage.jpg",
+"thumb": "img/t_10_meditation_etage.jpg",
+"lot": "R-Soins",
+"lotLabel": "Retraite",
+"type": "Retraite et yoga",
+"title": "Méditation et soins à l’étage"
+},
+{
+"id": "11_petites_chambres",
+"file": "img/11_petites_chambres.jpg",
+"thumb": "img/t_11_petites_chambres.jpg",
+"lot": "R-Dortoirs",
+"lotLabel": "Retraite",
+"type": "Retraite et yoga",
+"title": "Petites chambres sous le toit"
+},
+{
+"id": "12_salle_a_manger_retraite",
+"file": "img/12_salle_a_manger_retraite.jpg",
+"thumb": "img/t_12_salle_a_manger_retraite.jpg",
+"lot": "R-Repas",
+"lotLabel": "Retraite",
+"type": "Retraite et yoga",
+"title": "Salle à manger de la retraite"
+},
+{
+"id": "13_accueil",
+"file": "img/13_accueil.jpg",
+"thumb": "img/t_13_accueil.jpg",
+"lot": "R-Accueil",
+"lotLabel": "Retraite",
+"type": "Retraite et yoga",
+"title": "Accueil"
+},
+{
+"id": "14_E2_rez_sejour",
+"file": "img/14_E2_rez_sejour.jpg",
+"thumb": "img/t_14_E2_rez_sejour.jpg",
+"lot": "E2",
+"lotLabel": "E2",
+"type": "Duplex de 100 m² des écuries",
+"title": "Séjour-cuisine"
+},
+{
+"id": "15_E2_etage_chambre",
+"file": "img/15_E2_etage_chambre.jpg",
+"thumb": "img/t_15_E2_etage_chambre.jpg",
+"lot": "E2",
+"lotLabel": "E2",
+"type": "Duplex de 100 m² des écuries",
+"title": "Petite chambre sous le toit"
+},
+{
+"id": "16_L2_sejour",
+"file": "img/16_L2_sejour.jpg",
+"thumb": "img/t_16_L2_sejour.jpg",
+"lot": "L2",
+"lotLabel": "L2",
+"type": "Logis",
+"title": "Séjour du logis"
+},
+{
+"id": "18_S1_studio",
+"file": "img/18_S1_studio.jpg",
+"thumb": "img/t_18_S1_studio.jpg",
+"lot": "S1",
+"lotLabel": "S1",
+"type": "Studios",
+"title": "Studio de la maison du fermier"
+},
+{
+"id": "19_S2_studio_porche",
+"file": "img/19_S2_studio_porche.jpg",
+"thumb": "img/t_19_S2_studio_porche.jpg",
+"lot": "S2",
+"lotLabel": "S2",
+"type": "Studios",
+"title": "Studio de la tour-porche"
+},
+{
+"id": "20_facade_jardin_v1",
+"file": "img/20_facade_jardin_v1.jpg",
+"thumb": "img/t_20_facade_jardin_v1.jpg",
+"lot": "facades",
+"lotLabel": "Façades",
+"type": "Façades et ouvertures",
+"title": "Façade jardin, proposition A"
+},
+{
+"id": "21_facade_jardin_v2",
+"file": "img/21_facade_jardin_v2.jpg",
+"thumb": "img/t_21_facade_jardin_v2.jpg",
+"lot": "facades",
+"lotLabel": "Façades",
+"type": "Façades et ouvertures",
+"title": "Façade jardin, proposition B"
+},
+{
+"id": "22_facade_cour_v1",
+"file": "img/22_facade_cour_v1.jpg",
+"thumb": "img/t_22_facade_cour_v1.jpg",
+"lot": "facades",
+"lotLabel": "Façades",
+"type": "Façades et ouvertures",
+"title": "Façade sur cour et cour plantée"
+},
+{
+"id": "23_facade_cour_v2",
+"file": "img/23_facade_cour_v2.jpg",
+"thumb": "img/t_23_facade_cour_v2.jpg",
+"lot": "facades",
+"lotLabel": "Façades",
+"type": "Façades et ouvertures",
+"title": "Façade sur cour, détail"
+},
+{
+"id": "24_pignon_sud",
+"file": "img/24_pignon_sud.jpg",
+"thumb": "img/t_24_pignon_sud.jpg",
+"lot": "facades",
+"lotLabel": "Façades",
+"type": "Façades et ouvertures",
+"title": "Pignon sud"
+},
+{
+"id": "27_ecuries_facade_nord",
+"file": "img/27_ecuries_facade_nord.jpg",
+"thumb": "img/t_27_ecuries_facade_nord.jpg",
+"lot": "facades",
+"lotLabel": "Façades",
+"type": "Façades et ouvertures",
+"title": "Écuries côté jardin nord"
+},
+{
+"id": "25_cour_vers_ecuries",
+"file": "img/25_cour_vers_ecuries.jpg",
+"thumb": "img/t_25_cour_vers_ecuries.jpg",
+"lot": "cour",
+"lotLabel": "Cour",
+"type": "La cour",
+"title": "La cour vers les écuries"
+},
+{
+"id": "28_cour_vue_haute",
+"file": "img/28_cour_vue_haute.jpg",
+"thumb": "img/t_28_cour_vue_haute.jpg",
+"lot": "cour",
+"lotLabel": "Cour",
+"type": "La cour",
+"title": "La cour plantée, vue haute"
+},
+{
+"id": "u00",
+"file": "img/u00.jpg",
+"thumb": "img/t_u00.jpg",
+"lot": "",
+"lotLabel": "Extérieurs",
+"type": "Ambiances, ta sélection · Extérieurs",
+"title": "La grange et la cour plantée"
+},
+{
+"id": "u01",
+"file": "img/u01.jpg",
+"thumb": "img/t_u01.jpg",
+"lot": "",
+"lotLabel": "Extérieurs",
+"type": "Ambiances, ta sélection · Extérieurs",
+"title": "Le porche et l’arrivée"
+},
+{
+"id": "u02",
+"file": "img/u02.jpg",
+"thumb": "img/t_u02.jpg",
+"lot": "",
+"lotLabel": "Extérieurs",
+"type": "Ambiances, ta sélection · Extérieurs",
+"title": "Le logis face à la cour"
+},
+{
+"id": "u03",
+"file": "img/u03.jpg",
+"thumb": "img/t_u03.jpg",
+"lot": "",
+"lotLabel": "Extérieurs",
+"type": "Ambiances, ta sélection · Extérieurs",
+"title": "La cour dans son ensemble"
+},
+{
+"id": "u04",
+"file": "img/u04.jpg",
+"thumb": "img/t_u04.jpg",
+"lot": "",
+"lotLabel": "Extérieurs",
+"type": "Ambiances, ta sélection · Extérieurs",
+"title": "Du portail au jardin de cour"
+},
+{
+"id": "u05",
+"file": "img/u05.jpg",
+"thumb": "img/t_u05.jpg",
+"lot": "",
+"lotLabel": "Grange",
+"type": "Ambiances, ta sélection · Grange",
+"title": "Salon et table dans la même travée"
+},
+{
+"id": "u06",
+"file": "img/u06.jpg",
+"thumb": "img/t_u06.jpg",
+"lot": "",
+"lotLabel": "Grange",
+"type": "Ambiances, ta sélection · Grange",
+"title": "Cuisine en retrait du salon"
+},
+{
+"id": "u07",
+"file": "img/u07.jpg",
+"thumb": "img/t_u07.jpg",
+"lot": "",
+"lotLabel": "Grange",
+"type": "Ambiances, ta sélection · Grange",
+"title": "Bibliothèque et salon côté cour"
+},
+{
+"id": "u08",
+"file": "img/u08.jpg",
+"thumb": "img/t_u08.jpg",
+"lot": "",
+"lotLabel": "Grange",
+"type": "Ambiances, ta sélection · Grange",
+"title": "Table sous les fermes"
+},
+{
+"id": "u09",
+"file": "img/u09.jpg",
+"thumb": "img/t_u09.jpg",
+"lot": "",
+"lotLabel": "Grange",
+"type": "Ambiances, ta sélection · Grange",
+"title": "Détail chêne, brique et enduit"
+},
+{
+"id": "u10",
+"file": "img/u10.jpg",
+"thumb": "img/t_u10.jpg",
+"lot": "",
+"lotLabel": "Grange",
+"type": "Ambiances, ta sélection · Grange",
+"title": "Salon ouvert au rez"
+},
+{
+"id": "u11",
+"file": "img/u11.jpg",
+"thumb": "img/t_u11.jpg",
+"lot": "",
+"lotLabel": "Grange",
+"type": "Ambiances, ta sélection · Grange",
+"title": "Table de repas et cuisine"
+},
+{
+"id": "u12",
+"file": "img/u12.jpg",
+"thumb": "img/t_u12.jpg",
+"lot": "",
+"lotLabel": "Grange",
+"type": "Ambiances, ta sélection · Grange",
+"title": "Salon de lecture"
+},
+{
+"id": "u13",
+"file": "img/u13.jpg",
+"thumb": "img/t_u13.jpg",
+"lot": "",
+"lotLabel": "Grange haute",
+"type": "Ambiances, ta sélection · Grange haute",
+"title": "Séjour sous charpente"
+},
+{
+"id": "u14",
+"file": "img/u14.jpg",
+"thumb": "img/t_u14.jpg",
+"lot": "",
+"lotLabel": "Grange haute",
+"type": "Ambiances, ta sélection · Grange haute",
+"title": "Salle à manger"
+},
+{
+"id": "u15",
+"file": "img/u15.jpg",
+"thumb": "img/t_u15.jpg",
+"lot": "",
+"lotLabel": "Grange haute",
+"type": "Ambiances, ta sélection · Grange haute",
+"title": "Le séjour sous les fermes"
+},
+{
+"id": "u16",
+"file": "img/u16.jpg",
+"thumb": "img/t_u16.jpg",
+"lot": "",
+"lotLabel": "Grange haute",
+"type": "Ambiances, ta sélection · Grange haute",
+"title": "Table au droit d’une ferme"
+},
+{
+"id": "u17",
+"file": "img/u17.jpg",
+"thumb": "img/t_u17.jpg",
+"lot": "",
+"lotLabel": "Grange haute",
+"type": "Ambiances, ta sélection · Grange haute",
+"title": "Chambre attenante"
+},
+{
+"id": "u18",
+"file": "img/u18.jpg",
+"thumb": "img/t_u18.jpg",
+"lot": "",
+"lotLabel": "Écuries",
+"type": "Ambiances, ta sélection · Écuries",
+"title": "Réfectoire autour des refends"
+},
+{
+"id": "u19",
+"file": "img/u19.jpg",
+"thumb": "img/t_u19.jpg",
+"lot": "",
+"lotLabel": "Écuries",
+"type": "Ambiances, ta sélection · Écuries",
+"title": "Le salon commun"
+},
+{
+"id": "u20",
+"file": "img/u20.jpg",
+"thumb": "img/t_u20.jpg",
+"lot": "",
+"lotLabel": "Écuries",
+"type": "Ambiances, ta sélection · Écuries",
+"title": "Cuisine et passe"
+},
+{
+"id": "u21",
+"file": "img/u21.jpg",
+"thumb": "img/t_u21.jpg",
+"lot": "",
+"lotLabel": "Écuries",
+"type": "Ambiances, ta sélection · Écuries",
+"title": "Chambre double de retraite"
+},
+{
+"id": "u22",
+"file": "img/u22.jpg",
+"thumb": "img/t_u22.jpg",
+"lot": "",
+"lotLabel": "Petite étable",
+"type": "Ambiances, ta sélection · Petite étable",
+"title": "Salle de pratique"
+},
+{
+"id": "u23",
+"file": "img/u23.jpg",
+"thumb": "img/t_u23.jpg",
+"lot": "",
+"lotLabel": "Maison du fermier",
+"type": "Ambiances, ta sélection · Maison du fermier",
+"title": "Salle de soin"
+},
+{
+"id": "u24",
+"file": "img/u24.jpg",
+"thumb": "img/t_u24.jpg",
+"lot": "",
+"lotLabel": "Maison du fermier",
+"type": "Ambiances, ta sélection · Maison du fermier",
+"title": "Salon d’attente"
+},
+{
+"id": "u25",
+"file": "img/u25.jpg",
+"thumb": "img/t_u25.jpg",
+"lot": "",
+"lotLabel": "Logis",
+"type": "Ambiances, ta sélection · Logis",
+"title": "Chambre d’hôtes"
+}
+]

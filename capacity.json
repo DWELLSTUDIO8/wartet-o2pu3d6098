@@ -1,0 +1,1786 @@
+{
+ "cap": {
+  "1": {
+   "rooms": [
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 1"
+    },
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 2"
+    },
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 3"
+    },
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 4"
+    }
+   ],
+   "n_rooms": 4,
+   "room_beds": 8,
+   "dorm": 30,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 81.8,
+     "type": "duplex",
+     "place": "étable",
+     "beds": 5
+    },
+    {
+     "code": "S2",
+     "area": 89.5,
+     "type": "duplex",
+     "place": "étable",
+     "beds": 5
+    },
+    {
+     "code": "S3",
+     "area": 80.1,
+     "type": "duplex",
+     "place": "maison du fermier",
+     "beds": 5
+    },
+    {
+     "code": "S4",
+     "area": 54.6,
+     "type": "duplex",
+     "place": "tour-porche",
+     "beds": 3
+    },
+    {
+     "code": "S5",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 47.0,
+     "type": "au demi-niveau",
+     "place": "aile arrière du logis",
+     "beds": 3
+    },
+    {
+     "code": "S7",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S8",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 32,
+   "beds_rooms_only": 8,
+   "beds_with_dorm": 38,
+   "beds_all": 70,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 101.0,
+   "yoga_cap": 30,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "G1",
+     "area": 215.4,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 215.4,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 108.9,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G4",
+     "area": 108.9,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G5",
+     "area": 108.9,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G6",
+     "area": 108.9,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    }
+   ],
+   "n_lots": 8,
+   "n_big": 3,
+   "ok_lots": true,
+   "lot_rooms": 24,
+   "residents": 48,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": {
+    "parts": [
+     {
+      "lot": "G1",
+      "lot_a": 215.4,
+      "st": "S4",
+      "st_a": 54.6,
+      "total": 270.0
+     },
+     {
+      "lot": "L1",
+      "lot_a": 239.1,
+      "st": "S8",
+      "st_a": 30.9,
+      "total": 270.0
+     },
+     {
+      "lot": "G2",
+      "lot_a": 215.4,
+      "st": "S6",
+      "st_a": 47.0,
+      "total": 262.4
+     },
+     {
+      "lot": "G4",
+      "lot_a": 108.9,
+      "st": "S2",
+      "st_a": 89.5,
+      "total": 198.4
+     },
+     {
+      "lot": "G3",
+      "lot_a": 108.9,
+      "st": "S1",
+      "st_a": 81.8,
+      "total": 190.7
+     },
+     {
+      "lot": "G5",
+      "lot_a": 108.9,
+      "st": "S3",
+      "st_a": 80.1,
+      "total": 189.0
+     },
+     {
+      "lot": "L2",
+      "lot_a": 123.5,
+      "st": "S7",
+      "st_a": 56.3,
+      "total": 179.8
+     },
+     {
+      "lot": "G6",
+      "lot_a": 108.9,
+      "st": "S5",
+      "st_a": 68.9,
+      "total": 177.8
+     }
+    ],
+    "spread": 92.2,
+    "mean": 217.3
+   },
+   "ok_all": true
+  },
+  "2": {
+   "rooms": [
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 1"
+    },
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 2"
+    },
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 3"
+    },
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 4"
+    }
+   ],
+   "n_rooms": 4,
+   "room_beds": 8,
+   "dorm": 30,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 43.6,
+     "type": "de plain-pied à l’étage",
+     "place": "maison du fermier",
+     "beds": 3
+    },
+    {
+     "code": "S2",
+     "area": 54.6,
+     "type": "duplex",
+     "place": "tour-porche",
+     "beds": 3
+    },
+    {
+     "code": "S3",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S4",
+     "area": 47.0,
+     "type": "au demi-niveau",
+     "place": "aile arrière du logis",
+     "beds": 3
+    },
+    {
+     "code": "S5",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 20,
+   "beds_rooms_only": 8,
+   "beds_with_dorm": 38,
+   "beds_all": 58,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 101.0,
+   "yoga_cap": 30,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "G1",
+     "area": 215.4,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 215.4,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 108.9,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G4",
+     "area": 108.9,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G5",
+     "area": 108.9,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G6",
+     "area": 108.9,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    },
+    {
+     "code": "T1",
+     "area": 207.8,
+     "rooms": 4,
+     "people": 8
+    }
+   ],
+   "n_lots": 9,
+   "n_big": 4,
+   "ok_lots": true,
+   "lot_rooms": 28,
+   "residents": 56,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": null,
+   "ok_all": true
+  },
+  "3": {
+   "rooms": [
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 1"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 2"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 3"
+    }
+   ],
+   "n_rooms": 6,
+   "room_beds": 12,
+   "dorm": 35,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 43.6,
+     "type": "de plain-pied à l’étage",
+     "place": "maison du fermier",
+     "beds": 3
+    },
+    {
+     "code": "S2",
+     "area": 54.6,
+     "type": "duplex",
+     "place": "tour-porche",
+     "beds": 3
+    },
+    {
+     "code": "S3",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S4",
+     "area": 47.0,
+     "type": "au demi-niveau",
+     "place": "aile arrière du logis",
+     "beds": 3
+    },
+    {
+     "code": "S5",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 20,
+   "beds_rooms_only": 12,
+   "beds_with_dorm": 47,
+   "beds_all": 67,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 116.6,
+   "yoga_cap": 35,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "E1",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "E2",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "E3",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G4",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    }
+   ],
+   "n_lots": 9,
+   "n_big": 3,
+   "ok_lots": true,
+   "lot_rooms": 26,
+   "residents": 52,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": null,
+   "ok_all": true
+  },
+  "4": {
+   "rooms": [
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 1"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 2"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 3"
+    }
+   ],
+   "n_rooms": 6,
+   "room_beds": 12,
+   "dorm": 39,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 81.0,
+     "type": "triplex",
+     "place": "tour-porche + écuries",
+     "beds": 6
+    },
+    {
+     "code": "S2",
+     "area": 43.6,
+     "type": "de plain-pied à l’étage",
+     "place": "maison du fermier",
+     "beds": 3
+    },
+    {
+     "code": "S3",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S4",
+     "area": 47.0,
+     "type": "au demi-niveau",
+     "place": "aile arrière du logis",
+     "beds": 3
+    },
+    {
+     "code": "S5",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 23,
+   "beds_rooms_only": 12,
+   "beds_with_dorm": 51,
+   "beds_all": 74,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 131.9,
+   "yoga_cap": 39,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "E1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "E2",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G4",
+     "area": 101.1,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    }
+   ],
+   "n_lots": 8,
+   "n_big": 4,
+   "ok_lots": true,
+   "lot_rooms": 26,
+   "residents": 52,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": null,
+   "ok_all": true
+  },
+  "5": {
+   "rooms": [
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 1"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 2"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 3"
+    }
+   ],
+   "n_rooms": 6,
+   "room_beds": 12,
+   "dorm": 39,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 43.6,
+     "type": "de plain-pied à l’étage",
+     "place": "maison du fermier",
+     "beds": 3
+    },
+    {
+     "code": "S2",
+     "area": 54.6,
+     "type": "duplex",
+     "place": "tour-porche",
+     "beds": 3
+    },
+    {
+     "code": "S3",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S4",
+     "area": 47.0,
+     "type": "au demi-niveau",
+     "place": "aile arrière du logis",
+     "beds": 3
+    },
+    {
+     "code": "S5",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 20,
+   "beds_rooms_only": 12,
+   "beds_with_dorm": 51,
+   "beds_all": 71,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 131.9,
+   "yoga_cap": 39,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "G1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G4",
+     "area": 101.1,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    }
+   ],
+   "n_lots": 6,
+   "n_big": 3,
+   "ok_lots": true,
+   "lot_rooms": 20,
+   "residents": 40,
+   "coliv_rooms": 11,
+   "coliv_people": 22,
+   "fair": {
+    "parts": [
+     {
+      "lot": "L1",
+      "lot_a": 239.1,
+      "st": "S6",
+      "st_a": 30.9,
+      "total": 270.0
+     },
+     {
+      "lot": "G2",
+      "lot_a": 200.0,
+      "st": "S2",
+      "st_a": 54.6,
+      "total": 254.6
+     },
+     {
+      "lot": "G1",
+      "lot_a": 200.0,
+      "st": "S1",
+      "st_a": 43.6,
+      "total": 243.6
+     },
+     {
+      "lot": "L2",
+      "lot_a": 123.5,
+      "st": "S4",
+      "st_a": 47.0,
+      "total": 170.5
+     },
+     {
+      "lot": "G3",
+      "lot_a": 100.0,
+      "st": "S3",
+      "st_a": 68.9,
+      "total": 168.9
+     },
+     {
+      "lot": "G4",
+      "lot_a": 101.1,
+      "st": "S5",
+      "st_a": 56.3,
+      "total": 157.4
+     }
+    ],
+    "spread": 112.6,
+    "mean": 210.8
+   },
+   "ok_all": true
+  },
+  "6": {
+   "rooms": [
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 1"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 2"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 3"
+    }
+   ],
+   "n_rooms": 6,
+   "room_beds": 12,
+   "dorm": 39,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 43.6,
+     "type": "de plain-pied à l’étage",
+     "place": "maison du fermier",
+     "beds": 3
+    },
+    {
+     "code": "S2",
+     "area": 54.6,
+     "type": "duplex",
+     "place": "tour-porche",
+     "beds": 3
+    },
+    {
+     "code": "S3",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S4",
+     "area": 47.0,
+     "type": "au demi-niveau",
+     "place": "aile arrière du logis",
+     "beds": 3
+    },
+    {
+     "code": "S5",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 20,
+   "beds_rooms_only": 12,
+   "beds_with_dorm": 51,
+   "beds_all": 71,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 130.8,
+   "yoga_cap": 39,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "E1",
+     "area": 108.8,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "E2",
+     "area": 108.8,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "E3",
+     "area": 108.8,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G4",
+     "area": 103.4,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    }
+   ],
+   "n_lots": 9,
+   "n_big": 3,
+   "ok_lots": true,
+   "lot_rooms": 26,
+   "residents": 52,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": null,
+   "ok_all": true
+  },
+  "7": {
+   "rooms": [
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 1"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 2"
+    },
+    {
+     "area": 28.7,
+     "n": 2,
+     "where": "Dortoir 3"
+    }
+   ],
+   "n_rooms": 6,
+   "room_beds": 12,
+   "dorm": 40,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 62.4,
+     "type": "duplex",
+     "place": "écuries ouest",
+     "beds": 4
+    },
+    {
+     "code": "S2",
+     "area": 64.0,
+     "type": "duplex",
+     "place": "écuries ouest",
+     "beds": 4
+    },
+    {
+     "code": "S3",
+     "area": 43.6,
+     "type": "de plain-pied à l’étage",
+     "place": "maison du fermier",
+     "beds": 3
+    },
+    {
+     "code": "S4",
+     "area": 54.6,
+     "type": "duplex",
+     "place": "tour-porche",
+     "beds": 3
+    },
+    {
+     "code": "S5",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 47.0,
+     "type": "au demi-niveau",
+     "place": "aile arrière du logis",
+     "beds": 3
+    },
+    {
+     "code": "S7",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S8",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 28,
+   "beds_rooms_only": 12,
+   "beds_with_dorm": 52,
+   "beds_all": 80,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 132.4,
+   "yoga_cap": 40,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "E1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    }
+   ],
+   "n_lots": 6,
+   "n_big": 5,
+   "ok_lots": true,
+   "lot_rooms": 24,
+   "residents": 48,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": null,
+   "ok_all": true
+  },
+  "8": {
+   "rooms": [
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 1"
+    },
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 2"
+    },
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 3"
+    },
+    {
+     "area": 17.4,
+     "n": 1,
+     "where": "Chambre 4"
+    }
+   ],
+   "n_rooms": 4,
+   "room_beds": 8,
+   "dorm": 30,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 81.8,
+     "type": "duplex",
+     "place": "étable",
+     "beds": 5
+    },
+    {
+     "code": "S2",
+     "area": 89.5,
+     "type": "duplex",
+     "place": "étable",
+     "beds": 5
+    },
+    {
+     "code": "S3",
+     "area": 80.1,
+     "type": "duplex",
+     "place": "maison du fermier",
+     "beds": 5
+    },
+    {
+     "code": "S4",
+     "area": 54.6,
+     "type": "duplex",
+     "place": "tour-porche",
+     "beds": 3
+    },
+    {
+     "code": "S5",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 47.0,
+     "type": "au demi-niveau",
+     "place": "aile arrière du logis",
+     "beds": 3
+    },
+    {
+     "code": "S7",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S8",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 32,
+   "beds_rooms_only": 8,
+   "beds_with_dorm": 38,
+   "beds_all": 70,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 101.0,
+   "yoga_cap": 30,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "G1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G4",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    }
+   ],
+   "n_lots": 6,
+   "n_big": 5,
+   "ok_lots": true,
+   "lot_rooms": 24,
+   "residents": 48,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": null,
+   "ok_all": true
+  },
+  "9": {
+   "rooms": [
+    {
+     "area": 32.3,
+     "n": 2,
+     "where": "Chambre 1"
+    },
+    {
+     "area": 31.9,
+     "n": 2,
+     "where": "Chambre 2"
+    },
+    {
+     "area": 31.8,
+     "n": 2,
+     "where": "Chambre 3"
+    },
+    {
+     "area": 31.4,
+     "n": 2,
+     "where": "Chambre 4"
+    },
+    {
+     "area": 32.3,
+     "n": 2,
+     "where": "Chambre 5"
+    },
+    {
+     "area": 31.4,
+     "n": 2,
+     "where": "Chambre 6"
+    },
+    {
+     "area": 28.1,
+     "n": 2,
+     "where": "Chambre sous les combles 7"
+    },
+    {
+     "area": 28.1,
+     "n": 2,
+     "where": "Chambre sous les combles 8"
+    },
+    {
+     "area": 28.1,
+     "n": 2,
+     "where": "Chambre sous les combles 9"
+    },
+    {
+     "area": 28.1,
+     "n": 2,
+     "where": "Chambre sous les combles 10"
+    }
+   ],
+   "n_rooms": 20,
+   "room_beds": 40,
+   "dorm": 65,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 81.0,
+     "type": "triplex",
+     "place": "tour-porche + écuries",
+     "beds": 6
+    },
+    {
+     "code": "S2",
+     "area": 43.6,
+     "type": "de plain-pied à l’étage",
+     "place": "maison du fermier",
+     "beds": 3
+    },
+    {
+     "code": "S3",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S4",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 16,
+   "beds_rooms_only": 40,
+   "beds_with_dorm": 105,
+   "beds_all": 121,
+   "ok_beds": true,
+   "ok_rooms_only": true,
+   "yoga": 216.2,
+   "yoga_cap": 65,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "E1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "E2",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    },
+    {
+     "code": "T1",
+     "area": 207.8,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "X1",
+     "area": 115.9,
+     "rooms": 3,
+     "people": 6
+    }
+   ],
+   "n_lots": 6,
+   "n_big": 3,
+   "ok_lots": true,
+   "lot_rooms": 21,
+   "residents": 42,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": null,
+   "ok_all": true
+  },
+  "10": {
+   "rooms": [],
+   "n_rooms": 0,
+   "room_beds": 0,
+   "dorm": 35,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 81.0,
+     "type": "triplex",
+     "place": "tour-porche + écuries",
+     "beds": 6
+    },
+    {
+     "code": "S2",
+     "area": 41.2,
+     "type": "de plain-pied à l’étage",
+     "place": "étable",
+     "beds": 3
+    },
+    {
+     "code": "S3",
+     "area": 44.9,
+     "type": "de plain-pied à l’étage",
+     "place": "étable",
+     "beds": 3
+    },
+    {
+     "code": "S4",
+     "area": 43.6,
+     "type": "de plain-pied à l’étage",
+     "place": "maison du fermier",
+     "beds": 3
+    },
+    {
+     "code": "S5",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 47.0,
+     "type": "au demi-niveau",
+     "place": "aile arrière du logis",
+     "beds": 3
+    },
+    {
+     "code": "S7",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S8",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 29,
+   "beds_rooms_only": 0,
+   "beds_with_dorm": 35,
+   "beds_all": 64,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 116.7,
+   "yoga_cap": 35,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "E1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "E2",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "G1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G4",
+     "area": 100.0,
+     "rooms": 2,
+     "people": 4
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "L2",
+     "area": 123.5,
+     "rooms": 3,
+     "people": 6
+    }
+   ],
+   "n_lots": 8,
+   "n_big": 5,
+   "ok_lots": true,
+   "lot_rooms": 28,
+   "residents": 56,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": {
+    "parts": [
+     {
+      "lot": "L1",
+      "lot_a": 239.1,
+      "st": "S8",
+      "st_a": 30.9,
+      "total": 270.0
+     },
+     {
+      "lot": "G3",
+      "lot_a": 200.0,
+      "st": "S6",
+      "st_a": 47.0,
+      "total": 247.0
+     },
+     {
+      "lot": "G1",
+      "lot_a": 200.0,
+      "st": "S3",
+      "st_a": 44.9,
+      "total": 244.9
+     },
+     {
+      "lot": "G2",
+      "lot_a": 200.0,
+      "st": "S4",
+      "st_a": 43.6,
+      "total": 243.6
+     },
+     {
+      "lot": "E1",
+      "lot_a": 200.0,
+      "st": "S2",
+      "st_a": 41.2,
+      "total": 241.2
+     },
+     {
+      "lot": "E2",
+      "lot_a": 100.0,
+      "st": "S1",
+      "st_a": 81.0,
+      "total": 181.0
+     },
+     {
+      "lot": "L2",
+      "lot_a": 123.5,
+      "st": "S7",
+      "st_a": 56.3,
+      "total": 179.8
+     },
+     {
+      "lot": "G4",
+      "lot_a": 100.0,
+      "st": "S5",
+      "st_a": 68.9,
+      "total": 168.9
+     }
+    ],
+    "spread": 101.1,
+    "mean": 222.1
+   },
+   "ok_all": true
+  },
+  "11": {
+   "rooms": [
+    {
+     "area": 15.0,
+     "n": 1,
+     "where": "Chambre avec douche et WC 1"
+    },
+    {
+     "area": 15.0,
+     "n": 1,
+     "where": "Chambre avec douche et WC 2"
+    },
+    {
+     "area": 14.5,
+     "n": 1,
+     "where": "Chambre avec douche et WC 3"
+    },
+    {
+     "area": 14.5,
+     "n": 1,
+     "where": "Chambre avec douche et WC 4"
+    },
+    {
+     "area": 15.0,
+     "n": 1,
+     "where": "Chambre avec douche et WC 5"
+    },
+    {
+     "area": 15.0,
+     "n": 1,
+     "where": "Chambre avec douche et WC 6"
+    },
+    {
+     "area": 15.0,
+     "n": 1,
+     "where": "Chambre avec douche et WC 7"
+    },
+    {
+     "area": 15.0,
+     "n": 1,
+     "where": "Chambre avec douche et WC 8"
+    },
+    {
+     "area": 14.6,
+     "n": 1,
+     "where": "Chambre avec douche et WC (maison du fermier) 21"
+    },
+    {
+     "area": 14.6,
+     "n": 1,
+     "where": "Chambre avec douche et WC (maison du fermier) 22"
+    },
+    {
+     "area": 14.6,
+     "n": 1,
+     "where": "Chambre avec douche et WC (maison du fermier) 23"
+    },
+    {
+     "area": 12.8,
+     "n": 1,
+     "where": "Chambre avec douche et WC (demi-niveau du logis)"
+    },
+    {
+     "area": 18.4,
+     "n": 1,
+     "where": "Chambre avec douche et WC (demi-niveau du logis)"
+    }
+   ],
+   "n_rooms": 13,
+   "room_beds": 26,
+   "dorm": 40,
+   "studios": [
+    {
+     "code": "S1",
+     "area": 62.4,
+     "type": "duplex",
+     "place": "écuries ouest",
+     "beds": 4
+    },
+    {
+     "code": "S2",
+     "area": 64.0,
+     "type": "duplex",
+     "place": "écuries ouest",
+     "beds": 4
+    },
+    {
+     "code": "S3",
+     "area": 54.6,
+     "type": "duplex",
+     "place": "tour-porche",
+     "beds": 3
+    },
+    {
+     "code": "S4",
+     "area": 68.9,
+     "type": "de plain-pied au rez",
+     "place": "aile arrière du logis",
+     "beds": 4
+    },
+    {
+     "code": "S5",
+     "area": 56.3,
+     "type": "triplex",
+     "place": "donjon",
+     "beds": 4
+    },
+    {
+     "code": "S6",
+     "area": 30.9,
+     "type": "triplex",
+     "place": "tour ronde",
+     "beds": 3
+    }
+   ],
+   "studio_beds": 22,
+   "beds_rooms_only": 26,
+   "beds_with_dorm": 66,
+   "beds_all": 88,
+   "ok_beds": true,
+   "ok_rooms_only": false,
+   "yoga": 132.4,
+   "yoga_cap": 40,
+   "ok_yoga": true,
+   "lots": [
+    {
+     "code": "E1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G1",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G2",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "G3",
+     "area": 200.0,
+     "rooms": 4,
+     "people": 8
+    },
+    {
+     "code": "L1",
+     "area": 239.1,
+     "rooms": 5,
+     "people": 10
+    },
+    {
+     "code": "T1",
+     "area": 207.8,
+     "rooms": 4,
+     "people": 8
+    }
+   ],
+   "n_lots": 6,
+   "n_big": 6,
+   "ok_lots": true,
+   "lot_rooms": 25,
+   "residents": 50,
+   "coliv_rooms": 0,
+   "coliv_people": 0,
+   "fair": {
+    "parts": [
+     {
+      "lot": "L1",
+      "lot_a": 239.1,
+      "st": "S6",
+      "st_a": 30.9,
+      "total": 270.0
+     },
+     {
+      "lot": "G2",
+      "lot_a": 200.0,
+      "st": "S4",
+      "st_a": 68.9,
+      "total": 268.9
+     },
+     {
+      "lot": "G1",
+      "lot_a": 200.0,
+      "st": "S2",
+      "st_a": 64.0,
+      "total": 264.0
+     },
+     {
+      "lot": "E1",
+      "lot_a": 200.0,
+      "st": "S1",
+      "st_a": 62.4,
+      "total": 262.4
+     },
+     {
+      "lot": "T1",
+      "lot_a": 207.8,
+      "st": "S3",
+      "st_a": 54.6,
+      "total": 262.4
+     },
+     {
+      "lot": "G3",
+      "lot_a": 200.0,
+      "st": "S5",
+      "st_a": 56.3,
+      "total": 256.3
+     }
+    ],
+    "spread": 13.7,
+    "mean": 264.0
+   },
+   "ok_all": true
+  }
+ },
+ "target": 30,
+ "rules": {
+  "yoga": "Yoga : au moins 100 m², soit 30 pratiquants (3,3 m² par personne).",
+  "beds": "30 couchages pour une retraite : chambres de retraite avec douche et WC (une chambre double par tranche de 14 m²), plus la salle de yoga transformable en dortoir (3,3 m² par couchage, avec vestiaires et douches). Les studios d’appoint s’ajoutent quand ils sont libres.",
+  "lots": "Au moins 6 logements, dont 3 de 200 m² et 3 de 100 m² au moins ; des logements plus grands sont acceptés. Le reste en studios.",
+  "studios": "Studio : 2 lits sous 40 m², 3 de 40 à 60 m², 4 de 60 à 75 m², 5 au-delà ; un lit de plus pour un triplex (tours, donjon).",
+  "lotsr": "Lot : 2 chambres sous 110 m², 3 sous 150 m², 4 sous 225 m², 5 au-delà ; 2 personnes par chambre au plus."
+ }
+}
