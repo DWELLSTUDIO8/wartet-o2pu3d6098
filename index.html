@@ -345,12 +345,12 @@ const NS = 'http://www.w3.org/2000/svg';
 const NORTH = 18.1;               // nord vrai : 18,1° à droite du haut du plan (rose du plan d'ensemble)
 const LAT = 50.47, LON = 4.87;    // Namur
 let SC = null, CAP = null;
-function capTxt(u) { if (!CAP || !P) return ''; const c = CAP.cap[P.key]; const l = c.lots.find(x => x.code === u.code); if (l) return ` · ${l.rooms} ch.`; const t = c.studios.find(x => x.code === u.code); return t ? ` · ${t.beds} lits` : '' }
+function capTxt(u) { if (!CAP || !P) return ''; const c = CAP.cap[P.key]; const l = c.lots.find(x => x.code === u.code); if (l) return ` · ${l.rooms} ch.`; return '' }
 function capBlock(k) {
   if (!CAP || !CAP.cap[k]) return '';
   const c = CAP.cap[k];
-  const fair = (k === '10' || k === '11') && c.fair ? `<p class="capl">Parts égales (un lot + un studio) : ${c.fair.parts.map(p => `<b>${p.lot}</b>+${p.st} ${F1(p.total)}`).join(' · ')} ; écart ${F1(c.fair.spread)} m².</p>` : '';
-  return `<div class="capb"><div class="cap" style="margin-bottom:5px">Retraite de 30 personnes : <b class="${c.ok_all ? 'okc' : 'koc'}">${c.ok_all ? 'règles respectées' : 'à revoir'}</b></div><div class="counts"><div><b>${c.beds_with_dorm}</b><span>couchages</span></div><div><b>${c.yoga_cap}</b><span>places de yoga</span></div><div><b>${c.residents + c.coliv_people}</b><span>habitants au plus</span></div></div><p class="capl">${c.n_rooms ? `${c.n_rooms} chambres avec douche et WC (${c.room_beds} lits)` : 'Pas de chambre de retraite'} + yoga transformable en dortoir (${c.dorm} couchages) ; ${c.studios.length} studios en plus (${c.studio_beds} lits). Yoga ${F1(c.yoga)} m², ${c.n_lots} logements dont ${c.n_big} de 200 m² et plus.</p>${fair}</div>`;
+  const fair = k === '11' && c.fair ? `<p class="capl">Parts presque égales (un lot + un studio) : ${c.fair.parts.map(p => `<b>${p.lot}</b>+${p.st} ${F1(p.total)}`).join(' · ')} ; écart ${F1(c.fair.spread)} m².</p>` : '';
+  return `<div class="capb"><div class="cap" style="margin-bottom:5px">Retraite de 30 personnes : <b class="${c.ok_all ? 'okc' : 'koc'}">${c.ok_all ? 'règles respectées' : 'à revoir'}</b></div><div class="counts"><div><b>${c.beds}</b><span>couchages</span></div><div><b>${c.n_rooms}</b><span>chambres</span></div><div><b>${c.yoga_cap}</b><span>places de yoga</span></div></div><p class="capl">${c.n_double} chambres doubles et ${c.n_single} simples, chacune avec douche et WC : ${c.room_where.join(', ')}. Yoga ${F1(c.yoga)} m². ${c.n_lots} logements dont ${c.n_big} de 200 m² et plus ; ${c.studios.length} studios (logement d’appoint, bureau ou atelier).</p>${fair}</div>`;
 }
  const CRIT = [['s_rent', 'Rentabilité', 'rent'], ['s_conf', 'Confort des logements', 'conf'], ['s_be', 'Retraite, bien-être', 'be'], ['s_simp', 'Simplicité', 'simp']];
 let DATA = null, SITE = null, P = null, COL = {}, level = 0, view = 'plan', sel = null, mode3 = 'rendu', season = 'ete', hour = 14;
@@ -368,7 +368,7 @@ function parea(p) { let a = 0; for (let i = 0; i < p.length; i++) { const [x0, y
 const short = lab => lab.split(' (')[0].split(',')[0];
 const unitOf = k => P.units.find(u => u.id === k);
 const progOf = k => P.programme.find(p => p.k === k);
-function progName(pr) { return pr.k === 'CELL' ? 'Chambres et dortoirs' : pr.k === 'COLCH' ? 'Chambres du co-living' : pr.k === 'SOIN' ? 'Soins et méditation' : pr.k === 'SALON' ? 'Accueil et salon' : pr.k === 'REPAS' ? 'Cuisine et repas' : pr.name }
+function progName(pr) { return pr.k === 'CELL' ? 'Chambres de la retraite' : pr.k === 'COLCH' ? 'Chambres du co-living' : pr.k === 'SOIN' ? 'Soins et méditation' : pr.k === 'SALON' ? 'Accueil et salon' : pr.k === 'REPAS' ? 'Cuisine et repas' : pr.name }
 function nameOf(k, z) { const u = unitOf(k); if (u) return [u.code, u.kind.replace('Logement ', '') + ' ' + u.type]; const pr = progOf(k); if (pr) return ['', progName(pr)]; return ['', short(z ? z.lab : k)] }
 function colors() {
   COL = {}; const idx = { l200: 0, l100: 0, studio: 0 };
@@ -431,7 +431,7 @@ function lots() {
   if (u) d.innerHTML = `<span class="cap">${u.kind} ${u.type}</span><b>${u.code}</b> · ${u.place} · <span class="num">${F1(u.total)} m²</span><div class="lv">${u.levels.map(([w, a]) => `<div>${w}<b>${F1(a)}</b></div>`).join('')}</div>`;
   else if (pr) d.innerHTML = `<span class="cap">Retraite et communs</span><b>${progName(pr)}</b> · <span class="num">${F1(pr.a)} m²</span>`;
   const pa = u && pairsOf(P).find(q => q[0] === u.id || q[1] === u.id);
-  if (pa) { const o = unitOf(pa[0] === u.id ? pa[1] : pa[0]); d.insertAdjacentHTML('beforeend', `<div class="cap" style="margin-top:7px">${u.fam === 'studio' ? 'Peut servir de studio d’appoint à' : 'Studio d’appoint proposé'} : <b style="color:var(--ink)">${o.code}</b> · ${o.place}</div>`) }
+  if (pa) { const o = unitOf(pa[0] === u.id ? pa[1] : pa[0]); d.insertAdjacentHTML('beforeend', `<div class="cap" style="margin-top:7px">${u.fam === 'studio' ? 'Studio, bureau ou atelier, à côté de' : 'Studio, bureau ou atelier proposé'} : <b style="color:var(--ink)">${o.code}</b> · ${o.place}</div>`) }
   if ((u || pr) && gi.length) d.insertAdjacentHTML('beforeend', `<div class="strip">${gi.map(i => `<button data-i="${GAL.indexOf(i)}" title="${i.title}"><img src="${i.thumb}" alt="${i.title}" loading="lazy"></button>`).join('')}</div>`);
   d.querySelectorAll('.strip button').forEach(b => b.onclick = () => openLb(+b.dataset.i));
   if (!u && !pr) d.innerHTML = `<span class="cap">Codes</span>G grange · E écuries · T étable · L logis · S studio. Duplex ou triplex sur plusieurs niveaux, plain-pied sur un seul. Cliquer un lot le montre partout.`;
@@ -789,13 +789,13 @@ function miniPlan(p) {
 function drawCmp() {
   const ord = SC ? DATA.proposals.map(p => p.key).sort((a, b) => SC.scores[b].s_tot - SC.scores[a].s_tot) : [];
   const BL = [['s_tot', 'Meilleur équilibre'], ['s_rent', 'Plus rentable'], ['s_conf', 'Meilleur confort'], ['s_be', 'Meilleure retraite'], ['s_simp', 'Plus simple']];
-  const tab = SC ? `<div class="ctab"><table><thead><tr><th>N°</th><th>Proposition</th>${CRIT.map(c => `<th>${c[1]}</th>`).join('')}<th>Note globale</th><th>Couchages</th><th>Yoga (pers.)</th><th>Habitants</th></tr></thead><tbody>${ord.map(k => { const q = SC.scores[k], p = DATA.proposals.find(x => x.key === k);
-      return `<tr data-k="${k}"><td class="n">${k}</td><td>${p.title}</td>${CRIT.map(c => `<td class="n${SC.best[c[0]] === k ? ' best' : ''}">${F1(q[c[0]])}</td>`).join('')}<td class="n${SC.best.s_tot === k ? ' best' : ''}">${F1(q.s_tot)}</td>${CAP ? (c => `<td class="n${c.ok_beds ? '' : ' best'}">${c.beds_with_dorm}</td><td class="n${c.ok_yoga ? '' : ' best'}">${c.yoga_cap}</td><td class="n">${c.residents + c.coliv_people}</td>`)(CAP.cap[k]) : ''}</tr>` }).join('')}</tbody></table>
-      <div class="brief">${BL.map(([c, t]) => `<span>${t} : <b>${SC.best[c]}</b></span>`).join('')}<span>Note globale : 35 % rentabilité, 35 % confort, 15 % bien-être, 15 % simplicité</span><span>Règles : yoga ≥ 100 m², 30 couchages (chambres avec douche + yoga en dortoir), au moins 6 logements dont 3 de 200 m² ; toutes respectées</span></div></div>` : '';
-  $('cmp').innerHTML = tab + `<p class="cnote">Les onze propositions côte à côte, au rez. Chaque grand lot peut recevoir un studio d’appoint, le plus proche, pour des amis ou de la famille de passage ; les paires proposées sont indiquées sous chaque plan. Cliquer une carte l’ouvre.</p><div class="cgrid">${DATA.proposals.map(p => {
+  const tab = SC ? `<div class="ctab"><table><thead><tr><th>N°</th><th>Proposition</th>${CRIT.map(c => `<th>${c[1]}</th>`).join('')}<th>Note globale</th><th>Couchages retraite</th><th>Chambres</th><th>Logements</th></tr></thead><tbody>${ord.map(k => { const q = SC.scores[k], p = DATA.proposals.find(x => x.key === k);
+      return `<tr data-k="${k}"><td class="n">${k}</td><td>${p.title}</td>${CRIT.map(c => `<td class="n${SC.best[c[0]] === k ? ' best' : ''}">${F1(q[c[0]])}</td>`).join('')}<td class="n${SC.best.s_tot === k ? ' best' : ''}">${F1(q.s_tot)}</td>${CAP ? (c => `<td class="n">${c.beds}</td><td class="n">${c.n_double} D + ${c.n_single} S</td><td class="n">${c.n_lots} + ${c.studios.length} st.</td>`)(CAP.cap[k]) : ''}</tr>` }).join('')}</tbody></table>
+      <div class="brief">${BL.map(([c, t]) => `<span>${t} : <b>${SC.best[c]}</b></span>`).join('')}<span>Note globale : 35 % rentabilité, 35 % confort, 15 % bien-être, 15 % simplicité</span><span>Règles : yoga ≥ 100 m², exactement 30 couchages en chambres avec douche et WC, au moins 6 logements dont 3 de 200 m² ; toutes respectées</span></div></div>` : '';
+  $('cmp').innerHTML = tab + `<p class="cnote">Les onze propositions côte à côte, au rez. Chaque proposition loge exactement 30 personnes en retraite, en chambres avec douche et WC, regroupées autour du yoga. Chaque grand lot peut recevoir un studio, le plus proche, comme logement d’appoint, bureau ou atelier ; les paires proposées sont indiquées sous chaque plan. Cliquer une carte l’ouvre.</p><div class="cgrid">${DATA.proposals.map(p => {
     const n2 = p.units.filter(u => u.fam === 'l200').length, n1 = p.units.filter(u => u.fam === 'l100').length, ns = p.units.filter(u => u.fam === 'studio').length, ret = p.programme.reduce((s, q) => s + q.a, 0);
     const pr = pairsOf(p).map(([b, s]) => { const B = p.units.find(u => u.id === b), S = p.units.find(u => u.id === s); return `<b>${B.code}</b> + ${S.code}` }).join(' · ');
-    return `<button class="ccard" data-k="${p.key}" aria-current="${p === P}"><h3><em>${p.key}</em>${p.title}</h3>${miniPlan(p)}<div class="cstats"><span><b>${n2}</b>× 200</span><span><b>${n1}</b>× 100</span><span><b>${ns}</b>studios</span><span><b>${Math.round(ret)}</b>m² retraite</span></div><div class="cpairs">Studios d’appoint : ${pr || '—'}</div>${SC ? `<div class="cscore">${CRIT.map(([c, lab]) => `<div>${lab.split(/[ ,]/)[0]} ${F1(SC.scores[p.key][c])}<i><u style="width:${SC.scores[p.key][c] * 10}%"></u></i></div>`).join('')}<b>${F1(SC.scores[p.key].s_tot)}</b></div>` : ''}</button>`;
+    return `<button class="ccard" data-k="${p.key}" aria-current="${p === P}"><h3><em>${p.key}</em>${p.title}</h3>${miniPlan(p)}<div class="cstats"><span><b>${n2}</b>× 200</span><span><b>${n1}</b>× 100</span><span><b>${ns}</b>studios</span><span><b>${Math.round(ret)}</b>m² retraite</span></div><div class="cpairs">Studio, bureau ou atelier : ${pr || '—'}</div>${SC ? `<div class="cscore">${CRIT.map(([c, lab]) => `<div>${lab.split(/[ ,]/)[0]} ${F1(SC.scores[p.key][c])}<i><u style="width:${SC.scores[p.key][c] * 10}%"></u></i></div>`).join('')}<b>${F1(SC.scores[p.key].s_tot)}</b></div>` : ''}</button>`;
   }).join('')}</div>`;
   $('cmp').querySelectorAll('.ctab tr[data-k]').forEach(t => t.onclick = () => { view = 'plan'; location.hash = 'p' + t.dataset.k });
   $('cmp').querySelectorAll('.ccard').forEach(b => b.onclick = () => { view = 'plan'; location.hash = 'p' + b.dataset.k; if (P && P.key === b.dataset.k) render() });
@@ -838,7 +838,7 @@ function coverHeroes() {
 function showCover() { $('cover').hidden = false; requestAnimationFrame(() => $('cover').classList.add('in')) }
 function hideCover(v) { $('cover').hidden = true; $('cover').classList.remove('in'); dlMsg(''); if (v) { view = v; if (DATA) render() } }
 $('coverBrand').innerHTML = document.querySelector('.brand svg').outerHTML + '<span class="x" aria-hidden="true"></span><img class="hg" src="hg_logo.png" alt="Hélène Guillon, ensemblière">';
-$('coverFacts').innerHTML = '<span><b>11</b>propositions</span><span><b>≥ 6</b>logements, dont 3 de 200 m²</span><span><b>30</b>couchages de retraite</span><span><b>≥ 100</b>m² de yoga</span>';
+$('coverFacts').innerHTML = '<span><b>11</b>propositions</span><span><b>≥ 6</b>logements, dont 3 de 200 m²</span><span><b>30</b>couchages de retraite, en chambres</span><span><b>≥ 100</b>m² de yoga</span>';
 $('cEnter').onclick = () => hideCover('plan'); $('cProps').onclick = () => hideCover('cmp'); $('cImgs').onclick = () => hideCover('gal');
 
 document.querySelector('.brand').onclick = showCover;
