@@ -845,7 +845,7 @@ $('cEnter').onclick = () => hideCover('plan'); $('cProps').onclick = () => hideC
 
 document.querySelector('.brand').onclick = showCover;
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && !$('cover').hidden && document.activeElement === document.body) hideCover('plan') });
-if (/^#p([1-9]|1[01])$/.test(location.hash)) hideCover(); else showCover();
+showCover();   // la page d'accueil s'ouvre toujours en premier, même si le lien vise une proposition
 fetch('gallery.json').then(r => r.json()).then(g => { GAL = g; coverHeroes(); if (P) { lots(); if (view === 'gal') drawGal() } }).catch(() => {});
 
 Promise.all([fetch('data.json').then(r => r.json()), fetch('site.json').then(r => r.json()).catch(() => null), fetch('scores.json').then(r => r.json()).catch(() => null), fetch('capacity.json').then(r => r.json()).catch(() => null)]).then(([d, s, sc, cp]) => { DATA = d; SITE = s; SC = sc; CAP = cp; route(); sunUI() })
