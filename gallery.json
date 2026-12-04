@@ -1,5 +1,27 @@
 [
 {
+"id": "v34_07_grange_cour_portes_v2",
+"file": "img/v34/07_grange_cour_portes_v2.jpg",
+"thumb": "img/v34/t_07_grange_cour_portes_v2.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Rendus photo-réalistes · décembre 2026",
+"title": "Grange côté cour : passage vitré partagé, plancher à 4 m",
+"isNew": true,
+"hero": false
+},
+{
+"id": "v34_08_jardins_arriere_v1",
+"file": "img/v34/08_jardins_arriere_v1.jpg",
+"thumb": "img/v34/t_08_jardins_arriere_v1.jpg",
+"lot": "",
+"lotLabel": "",
+"type": "Rendus photo-réalistes · décembre 2026",
+"title": "L’étable et la grange côté jardins",
+"isNew": true,
+"hero": false
+},
+{
 "id": "v33_F01",
 "file": "img/v33/F01.jpg",
 "thumb": "img/v33/t_F01.jpg",
@@ -7,7 +29,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Façade ouest · arc vitré, lecture sobre",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -18,7 +40,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Façade ouest · grandes baies en travées",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -29,7 +51,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Façade ouest · le soir, baies éclairées",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -40,7 +62,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Façade ouest · porte charretière vitrée",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -51,7 +73,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Façade ouest · fente horizontale sous la corniche",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -62,7 +84,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Depuis le pré · rythme des trois duplex",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -73,7 +95,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Depuis le pré · une seule grande baie",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -84,7 +106,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Pignon · fente verticale et ouverture des combles",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -95,7 +117,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Pignon · deux fenêtres superposées",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -106,7 +128,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Côté cour · passage vitré et lucarnes à plat",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -117,7 +139,7 @@
 "lotLabel": "",
 "type": "Grange · propositions de façade",
 "title": "Côté cour · façade plus fermée",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -128,7 +150,7 @@
 "lotLabel": "",
 "type": "Étable · façades vers les jardins",
 "title": "Étable côté jardin · grande baie vitrée",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -139,7 +161,7 @@
 "lotLabel": "",
 "type": "Étable · façades vers les jardins",
 "title": "Étable côté jardin · pignon entièrement ouvert",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -150,7 +172,7 @@
 "lotLabel": "",
 "type": "Étable · façades vers les jardins",
 "title": "Étable côté jardin · le soir",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -161,7 +183,7 @@
 "lotLabel": "",
 "type": "Étable · façades vers les jardins",
 "title": "Étable vue de biais · baie et combles de la grange",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -172,7 +194,7 @@
 "lotLabel": "",
 "type": "Étable · façades vers les jardins",
 "title": "Étable · pignon de face",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -183,7 +205,7 @@
 "lotLabel": "",
 "type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
 "title": "Étable rez · grande cuisine et salle à manger",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -194,7 +216,7 @@
 "lotLabel": "",
 "type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
 "title": "Étable rez · salle de réception vers le jardin",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -205,7 +227,7 @@
 "lotLabel": "",
 "type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
 "title": "Étable rez · le dîner de la retraite",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -216,7 +238,7 @@
 "lotLabel": "",
 "type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
 "title": "Étable combles · séjour de l’appartement",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -227,7 +249,7 @@
 "lotLabel": "",
 "type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
 "title": "Étable combles · chambre sous la charpente",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -238,7 +260,7 @@
 "lotLabel": "",
 "type": "Étable · cuisine de la retraite au rez, appartement sous les combles",
 "title": "Étable · coupe sur les deux niveaux",
-"isNew": true,
+"isNew": false,
 "hero": false
 },
 {
@@ -549,7 +571,8 @@
 "lotLabel": "Extérieurs",
 "type": "Ambiances, ta sélection · Extérieurs",
 "title": "La cour dans son ensemble",
-"hero": false
+"hero": true,
+"heroRank": 0
 },
 {
 "id": "u04",
@@ -559,7 +582,8 @@
 "lotLabel": "Extérieurs",
 "type": "Ambiances, ta sélection · Extérieurs",
 "title": "Du portail au jardin de cour",
-"hero": false
+"hero": true,
+"heroRank": 1
 },
 {
 "id": "u05",
@@ -569,7 +593,8 @@
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
 "title": "Salon et table dans la même travée",
-"hero": false
+"hero": true,
+"heroRank": 2
 },
 {
 "id": "u06",
@@ -579,7 +604,8 @@
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
 "title": "Cuisine en retrait du salon",
-"hero": false
+"hero": true,
+"heroRank": 3
 },
 {
 "id": "u07",
@@ -589,7 +615,8 @@
 "lotLabel": "Grange",
 "type": "Ambiances, ta sélection · Grange",
 "title": "Bibliothèque et salon côté cour",
-"hero": false
+"hero": true,
+"heroRank": 4
 },
 {
 "id": "u08",

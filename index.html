@@ -210,7 +210,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
 
 /* page de garde */
 #cover { position: fixed; inset: 0; z-index: 40; background: var(--bg); display: grid; grid-template-rows: minmax(0, 1fr); overflow: hidden }
-#cover .hero { position: absolute; inset: 0; background: var(--bg) center / cover no-repeat; transform: scale(1.04); transition: transform 1.6s cubic-bezier(.2,.7,.2,1) }
+#cover .hero { position: absolute; inset: 0; background: var(--bg) center / cover no-repeat; transform: scale(1.04); transition: transform 1.6s cubic-bezier(.2,.7,.2,1), opacity .7s ease }
 #cover.in .hero { transform: scale(1) }
 #cover .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12,11,13,.9) 0%, rgba(12,11,13,.72) 38%, rgba(12,11,13,.12) 72%, rgba(12,11,13,0) 100%), linear-gradient(0deg, rgba(12,11,13,.75) 0%, rgba(12,11,13,0) 40%) }
 #cover .inner { position: relative; display: grid; align-content: space-between; height: 100%; padding-block: max(28px, env(safe-area-inset-top, 0px)) max(28px, env(safe-area-inset-bottom, 0px)); padding-left: max(28px, env(safe-area-inset-left, 0px)); padding-right: max(28px, env(safe-area-inset-right, 0px)); color: #EEEAEC }
@@ -269,7 +269,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
     <div class="brandc" id="coverBrand"></div>
     <div class="mid">
       <span class="eyebrow">Ferme-château de Wartet · Namur · pour Hélène</span>
-      <h1>Habiter Wartet,<br><em>onze propositions</em></h1>
+      <h1>Concept<br><em>séparation des lots</em></h1>
       <p class="lead">La grange, les écuries, l’étable et le logis classé : où placer les logements, les studios et la retraite de yoga pour trente personnes, sans toucher aux volumes du bâti.</p>
       <div class="facts" id="coverFacts"></div>
       <div class="acts">
@@ -280,7 +280,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
       </div>
       <div id="dlmsg" aria-live="polite"></div>
     </div>
-    <div class="foot"><span>DWELL · étude de faisabilité · décembre 2026 · images : pistes de façade et d’aménagement, à valider</span><div class="thumbs" id="coverThumbs"></div></div>
+    <div class="foot"><span>Image conceptuelle réalisée par IA</span><div class="thumbs" id="coverThumbs" hidden></div></div>
   </div>
 </div>
 <div class="app">
@@ -826,14 +826,16 @@ let HEROES = [], HI = 0, HT = null;
 function dlMsg(html) { const m = $('dlmsg'); if (m) m.innerHTML = html }
 function heroTo(i) {
   if (!HEROES.length) return; HI = (i + HEROES.length) % HEROES.length;
-  $('coverHero').style.backgroundImage = `url("${HEROES[HI].file}")`;
+  const el = $('coverHero'), src = HEROES[HI].file; el.style.opacity = '1'; el.style.filter = 'none';
+  if (!el.style.backgroundImage) el.style.backgroundImage = `url("${src}")`;
+  else { el.style.opacity = '0'; setTimeout(() => { el.style.backgroundImage = `url("${src}")`; el.style.opacity = '1' }, 700) }
   $('coverThumbs').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', String(k === HI)));
 }
 function coverHeroes() {
   HEROES = GAL.filter(g => g.hero).sort((a, b) => (a.heroRank ?? 99) - (b.heroRank ?? 99)); if (!HEROES.length) { $('coverHero').style.backgroundImage = 'url("plan_rez.jpg")'; $('coverHero').style.opacity = '.10'; $('coverHero').style.filter = 'invert(1) grayscale(1)'; return; }
   $('coverThumbs').innerHTML = HEROES.map((g, k) => `<button type="button" aria-label="${g.title}" aria-pressed="false"><img src="${g.thumb}" alt=""></button>`).join('');
   $('coverThumbs').querySelectorAll('button').forEach((b, k) => b.onclick = () => { heroTo(k); clearInterval(HT); HT = setInterval(() => heroTo(HI + 1), 7000) });
-  heroTo(0); clearInterval(HT); HT = setInterval(() => heroTo(HI + 1), 7000);
+  heroTo(0); clearInterval(HT); HT = setInterval(() => heroTo(HI + 1), 8000);
 }
 function showCover() { $('cover').hidden = false; requestAnimationFrame(() => $('cover').classList.add('in')) }
 function hideCover(v) { $('cover').hidden = true; $('cover').classList.remove('in'); dlMsg(''); if (v) { view = v; if (DATA) render() } }
