@@ -371,13 +371,13 @@
    "cells": 15
   },
   "3": {
-   "s_rent": 9.6,
-   "s_conf": 9.3,
+   "s_rent": 9.8,
+   "s_conf": 9.4,
    "s_be": 8.8,
    "s_simp": 7.8,
-   "s_tot": 9.1,
+   "s_tot": 9.2,
    "why": {
-    "rent": "1262,6 m² d’appartements, 257,7 m² de studios, 479,6 m² de retraite ; 14 unités à vendre ou louer.",
+    "rent": "1289,0 m² d’appartements, 257,7 m² de studios, 479,6 m² de retraite ; 14 unités à vendre ou louer.",
     "conf": "6 appartements sur 9 avec accès direct au jardin, 9 traversants, 0 sans accès au sol. Le meilleur : G1 (sud, est) ; le moins bon : L2 (accès sur la cour).",
     "be": "Yoga 116,6 m² (35 pratiquants), 30 couchages en 18 chambres (12 doubles, 6 simples) avec douche et WC, retraite sur 3 bâtiments.",
     "simp": "14 unités, 4 triplex, retraite répartie sur 3 bâtiments."
@@ -457,15 +457,15 @@
     },
     "E3": {
      "code": "E3",
-     "score": 8.2,
-     "sun": 5.5,
+     "score": 8.3,
+     "sun": 5.7,
      "ext": "accès direct au jardin",
      "trav": true,
      "orient": [
-      "sud",
-      "nord"
+      "nord",
+      "sud"
      ],
-     "area": 100.0
+     "area": 126.4
     },
     "L1": {
      "code": "L1",
@@ -555,7 +555,7 @@
    "units": 14,
    "n_lots": 9,
    "n_st": 5,
-   "a_lots": 1262.63,
+   "a_lots": 1289.03,
    "a_st": 257.69,
    "a_ret": 479.60999999999996,
    "yoga": 116.61,
@@ -1433,16 +1433,16 @@
    "cells": 15
   },
   "9": {
-   "s_rent": 9.1,
-   "s_conf": 7.8,
+   "s_rent": 8.6,
+   "s_conf": 8.6,
    "s_be": 9.2,
-   "s_simp": 9.1,
-   "s_tot": 8.7,
+   "s_simp": 9.4,
+   "s_tot": 8.8,
    "why": {
-    "rent": "986,4 m² d’appartements, 356,4 m² de studios, 640,4 m² de retraite ; 12 unités à vendre ou louer.",
+    "rent": "986,4 m² d’appartements, 211,8 m² de studios, 785,0 m² de retraite ; 10 unités à vendre ou louer.",
     "conf": "3 appartements sur 6 avec accès direct au jardin, 6 traversants, 0 sans accès au sol. Le meilleur : T1 (est, ouest) ; le moins bon : X1 (accès côté rue).",
     "be": "Yoga 197,4 m² (59 pratiquants), 30 couchages en 15 chambres (15 doubles, 0 simples) avec douche et WC, retraite sur 1 bâtiment.",
-    "simp": "12 unités, 5 triplex."
+    "simp": "10 unités, 5 triplex."
    },
    "lots": {
     "E1": {
@@ -1519,30 +1519,6 @@
     },
     "S1": {
      "code": "S1",
-     "score": 6.0,
-     "sun": 6.6,
-     "ext": "à l’étage, sans accès direct au sol",
-     "trav": true,
-     "orient": [
-      "est",
-      "ouest"
-     ],
-     "area": 72.3
-    },
-    "S2": {
-     "code": "S2",
-     "score": 5.1,
-     "sun": 4.4,
-     "ext": "à l’étage, sans accès direct au sol",
-     "trav": true,
-     "orient": [
-      "est",
-      "ouest"
-     ],
-     "area": 72.3
-    },
-    "S3": {
-     "code": "S3",
      "score": 6.8,
      "sun": 5.7,
      "ext": "accès direct au jardin",
@@ -1553,8 +1529,8 @@
      ],
      "area": 81.0
     },
-    "S4": {
-     "code": "S4",
+    "S2": {
+     "code": "S2",
      "score": 5.6,
      "sun": 5.6,
      "ext": "à l’étage, sans accès direct au sol",
@@ -1565,8 +1541,8 @@
      ],
      "area": 43.6
     },
-    "S5": {
-     "code": "S5",
+    "S3": {
+     "code": "S3",
      "score": 7.1,
      "sun": 5.5,
      "ext": "accès sur la cour",
@@ -1577,8 +1553,8 @@
      ],
      "area": 56.3
     },
-    "S6": {
-     "code": "S6",
+    "S4": {
+     "code": "S4",
      "score": 6.3,
      "sun": 5.5,
      "ext": "accès côté rue",
@@ -1590,12 +1566,12 @@
      "area": 30.9
     }
    },
-   "units": 12,
+   "units": 10,
    "n_lots": 6,
-   "n_st": 6,
+   "n_st": 4,
    "a_lots": 986.35,
-   "a_st": 356.44,
-   "a_ret": 640.41,
+   "a_st": 211.8,
+   "a_ret": 785.05,
    "yoga": 197.38,
    "cells": 15
   },
@@ -1938,7 +1914,7 @@
   "s_rent": "11",
   "s_conf": "11",
   "s_be": "9",
-  "s_simp": "11",
+  "s_simp": "9",
   "s_tot": "11"
  },
  "weights": {

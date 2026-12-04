@@ -538,9 +538,9 @@
     },
     {
      "code": "E3",
-     "area": 100.0,
-     "rooms": 2,
-     "people": 4
+     "area": 126.4,
+     "rooms": 3,
+     "people": 6
     },
     {
      "code": "G1",
@@ -582,8 +582,8 @@
    "n_lots": 9,
    "n_big": 3,
    "ok_lots": true,
-   "lot_rooms": 26,
-   "residents": 52,
+   "lot_rooms": 27,
+   "residents": 54,
    "coliv_rooms": 0,
    "coliv_people": 0,
    "fair": null,
@@ -1624,36 +1624,24 @@
    "studios": [
     {
      "code": "S1",
-     "area": 72.3,
-     "type": "mezzanine",
-     "place": "grange sud"
-    },
-    {
-     "code": "S2",
-     "area": 72.3,
-     "type": "mezzanine",
-     "place": "grange centre"
-    },
-    {
-     "code": "S3",
      "area": 81.0,
      "type": "triplex",
      "place": "tour-porche + écuries"
     },
     {
-     "code": "S4",
+     "code": "S2",
      "area": 43.6,
      "type": "de plain-pied à l’étage",
      "place": "maison du fermier"
     },
     {
-     "code": "S5",
+     "code": "S3",
      "area": 56.3,
      "type": "triplex",
      "place": "donjon"
     },
     {
-     "code": "S6",
+     "code": "S4",
      "area": 30.9,
      "type": "triplex",
      "place": "tour ronde"
