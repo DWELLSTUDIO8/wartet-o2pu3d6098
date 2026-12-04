@@ -108,7 +108,11 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
 .ghost { appearance: none; border: 1px solid var(--hair); background: transparent; border-radius: 10px; padding: 5px 10px; cursor: pointer; font-size: 12px }
 
 /* soleil */
-#sun { right: 14px; top: 14px; width: 262px; padding: 12px 14px 12px; display: grid; gap: 8px }
+#sun { right: 14px; top: 62px; width: 262px; padding: 12px 14px 12px; display: grid; gap: 8px }
+#sunBtn { right: 14px; top: 14px; appearance: none; display: flex; align-items: center; gap: 8px; padding: 8px 14px 8px 10px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 12px; color: var(--ink) }
+#sunBtn svg { width: 18px; height: 18px; fill: none; stroke: var(--red); stroke-width: 1.6; stroke-linecap: round }
+#sunBtn[aria-expanded="true"] { background: var(--glass-strong); border-color: var(--red) }
+#sun .heads { display: flex; gap: 6px; align-items: center }
 #sun .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px }
 #sun .t { font-family: var(--f-num); font-size: 22px; font-weight: 300; color: var(--red) }
 #sun .seg { width: 100% } #sun .seg button { flex: 1; padding: 5px 6px; font-size: 11.5px }
@@ -300,8 +304,9 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
       <div class="view" id="cmp" hidden></div>
       <div class="view" id="g3d" hidden><div id="labs"></div></div>
       <div class="float glass" id="card"></div>
+      <button class="float glass" id="sunBtn" type="button" hidden aria-expanded="false" aria-controls="sun" title="Afficher ou masquer la simulation des ombres"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></svg>Simulation ombre</button>
       <div class="float glass" id="sun" hidden>
-        <div class="row"><span class="cap">Soleil · Namur, 50,5° N</span><button class="play" id="play" type="button" aria-label="Lancer la course du soleil">▶</button></div>
+        <div class="row"><span class="cap">Soleil · Namur, 50,5° N</span><span class="heads"><button class="play" id="play" type="button" aria-label="Lancer la course du soleil">▶</button><button class="play" id="sunClose" type="button" aria-label="Fermer la simulation des ombres">✕</button></span></div>
         <div class="seg" id="season" role="group" aria-label="Saison">
           <button data-s="ete" aria-pressed="true">21 juin</button><button data-s="equi" aria-pressed="false">21 mars</button><button data-s="hiver" aria-pressed="false">21 déc.</button>
         </div>
@@ -451,6 +456,8 @@ function tipFor(k, extra = '') {
 }
 
 /* ---------- vues ---------- */
+let sunOpen = false; try { sunOpen = localStorage.getItem('wartet-sun') === '1' } catch (e) {}
+function setSun(v) { sunOpen = v; try { localStorage.setItem('wartet-sun', v ? '1' : '0') } catch (e) {} controls() }
 function controls() {
   document.querySelectorAll('#views button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === view)));
   document.querySelectorAll('#levels button').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.n === level)));
@@ -459,7 +466,7 @@ function controls() {
   const is3 = view === '3d';
   $('levels').hidden = view !== 'plan'; $('mode3d').hidden = !is3; $('reset3d').hidden = !is3;
   $('t-open').hidden = !(is3 && mode3 === 'rendu'); $('t-exp').hidden = !(is3 && mode3 === 'lots');
-  $('sun').hidden = !(is3 && mode3 === 'rendu');
+  const sunOk = is3 && mode3 === 'rendu'; $('sunBtn').hidden = !sunOk; $('sun').hidden = !(sunOk && sunOpen); $('sunBtn').setAttribute('aria-expanded', String(sunOpen));
   $('plan').hidden = view !== 'plan'; $('rep').hidden = view !== 'rep'; $('g3d').hidden = !is3; $('gal').hidden = view !== 'gal'; $('cmp').hidden = view !== 'cmp'; if (view === 'gal' || view === 'cmp') { $('levels').hidden = true; $('north').hidden = true; $('card').hidden = true }
   $('north').hidden = view === 'rep' || view === 'gal' || view === 'cmp'; $('card').hidden = view === 'rep' || view === 'gal' || view === 'cmp';
   if (view === 'plan') $('nsvg').style.transform = `rotate(${NORTH}deg)`;
@@ -762,7 +769,7 @@ document.querySelectorAll('#levels button').forEach(b => b.onclick = () => { lev
 document.querySelectorAll('#mode3d button').forEach(b => b.onclick = () => { mode3 = b.dataset.m; controls(); applyMode(); place(); if (T.ready) resetCam() });
 document.querySelectorAll('#season button').forEach(b => b.onclick = () => { season = b.dataset.s; controls(); sunUI() });
 $('hour').oninput = e => { hour = +e.target.value; sunUI() };
-$('play').onclick = play;
+$('play').onclick = play; $('sunBtn').onclick = () => setSun(!sunOpen); $('sunClose').onclick = () => setSun(false);
 $('openr').onchange = applyMode; $('explode').oninput = place; $('reset3d').onclick = () => T.ready && resetCam();
 window.addEventListener('hashchange', route);
 function setPal(p) { if (p) document.documentElement.setAttribute('data-palette', p); else document.documentElement.removeAttribute('data-palette'); document.querySelectorAll('.pal button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.p === p))); try { localStorage.setItem('wartet-pal', p) } catch (e) {} }
