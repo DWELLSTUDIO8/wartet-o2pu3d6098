@@ -264,6 +264,16 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
   #sun { width: 220px } #sun svg { display: none }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+#cover .mid { gap: 16px }
+#v2block { display: grid; gap: 16px }
+#cover .vtag { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--red); font-weight: 500 }
+#v1block { display: grid; gap: 8px; margin-top: 10px; padding: 14px 16px; width: min(560px, 100%); border: 1px solid rgba(238,234,236,.18); border-radius: 14px; background: rgba(12,11,13,.45); backdrop-filter: blur(10px) }
+#v1block .vtag { color: rgba(238,234,236,.6) }
+#v1block .v1t { font-weight: 300; font-size: 20px; letter-spacing: -.01em }
+#v1block p { margin: 0; font-size: 13px; line-height: 1.45; color: rgba(238,234,236,.72) }
+#v1block .facts { font-size: 11px; gap: 4px 16px } #v1block .facts b { font-size: 14px }
+#v1block .cbtn { padding: 7px 12px; font-size: 12px }
+#verseg { border-right: 1px solid rgba(113,22,22,.18); border-radius: 12px 0 0 12px; padding-right: 4px; margin-right: 2px }
 </style>
 </head>
 <body>
@@ -275,18 +285,32 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
     <div class="brandc" id="coverBrand"></div>
     <div class="mid">
       <span class="eyebrow">Ferme-château de Wartet · Namur · pour Hélène</span>
-      <h1><span>Cinq concepts</span><em>de division des lots</em></h1>
-      <p class="lead">La grange, les écuries, l’étable et le logis classé : où placer les logements, les studios et la retraite de yoga pour trente personnes, sans toucher aux volumes du bâti.</p>
-      <div class="facts" id="coverFacts"></div>
-      <div class="acts">
-        <button class="cbtn main" id="cEnter" type="button">Entrer</button>
-        <button class="cbtn" id="cProps" type="button">Découvrir les propositions</button>
-        <button class="cbtn" id="cImgs" type="button">Voir les images</button>
-        <a class="cbtn" id="cPdf" href="Wartet_ferme-chateau_01.pdf" download="Wartet_ferme-chateau_01.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.5M4.5 7.2 8 10.7l3.5-3.5M3 13.5h10"/></svg>Télécharger le PDF</a>
+      <div id="v2block">
+        <span class="vtag">Deuxième version · version corrigée</span>
+        <h1><span>La grange</span><em>en cinq logements</em></h1>
+        <p class="lead">Deux duplex et deux penthouses. Luc et Hélène au sud, Raphaël et Flo au nord avec un séjour d’été sur les champs, Gaëlle au premier étage, Jess et Daan et Lisa sous la charpente.</p>
+        <div class="facts"><span><b>5</b>logements dans la grange</span><span><b>2</b>duplex</span><span><b>2</b>penthouses</span><span><b>30</b>lits de retraite</span></div>
+        <div class="acts">
+          <a class="cbtn main" href="version-corrigee/#entrer">Entrer · deuxième version</a>
+          <a class="cbtn" href="version-corrigee/#coupes">Voir les coupes</a>
+          <a class="cbtn" href="version-corrigee/#images">Voir les images</a>
+        </div>
+      </div>
+      <div id="v1block">
+        <span class="vtag">Première version</span>
+        <b class="v1t">Cinq concepts de division des lots</b>
+        <p>La grange, les écuries, l’étable et le logis classé : où placer les logements, les studios et la retraite de yoga pour trente personnes.</p>
+        <div class="facts" id="coverFacts"></div>
+        <div class="acts">
+          <button class="cbtn" id="cEnter" type="button">Entrer · première version</button>
+          <button class="cbtn" id="cProps" type="button">Les cinq concepts</button>
+          <button class="cbtn" id="cImgs" type="button">Images</button>
+          <a class="cbtn" id="cPdf" href="Wartet_ferme-chateau_01.pdf" download="Wartet_ferme-chateau_01.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.5M4.5 7.2 8 10.7l3.5-3.5M3 13.5h10"/></svg>PDF</a>
+        </div>
       </div>
       <div id="dlmsg" aria-live="polite"></div>
     </div>
-    <div class="foot"><span>Image conceptuelle réalisée par IA</span><div class="thumbs" id="coverThumbs" hidden></div></div>
+    <div class="foot"><span>Images conceptuelles de la deuxième version, réalisées par IA</span><div class="thumbs" id="coverThumbs" hidden></div></div>
   </div>
 </div>
 <div class="app">
@@ -319,6 +343,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--red); outli
       </div>
       <div class="float glass" id="north" title="Nord du plan d’ensemble"><svg viewBox="-20 -20 40 40" id="nsvg"><circle r="17" fill="none" stroke="currentColor" stroke-opacity=".25"/><path d="M0,-15 L5,4 L0,1 L-5,4 Z" fill="var(--red)"/><path d="M0,15 L5,4 L0,1 L-5,4 Z" fill="currentColor" fill-opacity=".35"/><text y="-6" x="0" text-anchor="middle" font-size="0" fill="currentColor">N</text></svg></div>
       <div class="float glass" id="tools">
+        <div class="seg" id="verseg" role="group" aria-label="Version"><button type="button" data-u="./#v1" aria-pressed="true">Version 1</button><button type="button" data-u="version-corrigee/#entrer" aria-pressed="false">Version 2</button></div>
         <div class="seg" id="views" role="group" aria-label="Vue">
           <button data-v="cmp" aria-pressed="false">Comparer</button><button data-v="plan" aria-pressed="true">Plan</button><button data-v="rep" aria-pressed="false">Répartition</button><button data-v="3d" aria-pressed="false">3D</button><button data-v="gal" aria-pressed="false">Images</button>
         </div>
@@ -844,8 +869,9 @@ function heroTo(i) {
   else { el.style.opacity = '0'; setTimeout(() => { el.style.backgroundImage = `url("${src}")`; el.style.opacity = '1' }, 700) }
   $('coverThumbs').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', String(k === HI)));
 }
+const V2HEROES = [{"file": "version-corrigee/img/nord_jardin_A.jpg", "thumb": "version-corrigee/img/t_nord_jardin_A.jpg", "title": "Le pignon nord ouvert sur le jardin clos"}, {"file": "version-corrigee/img/nord_aerien_A.jpg", "thumb": "version-corrigee/img/t_nord_aerien_A.jpg", "title": "Le jardin clos et la grange, depuis le nord-ouest"}, {"file": "version-corrigee/img/nord_jardin_C.jpg", "thumb": "version-corrigee/img/t_nord_jardin_C.jpg", "title": "Le pignon nord à l’heure bleue"}, {"file": "version-corrigee/img/atelier_A.jpg", "thumb": "version-corrigee/img/t_atelier_A.jpg", "title": "Le grand atelier en double hauteur, en journée"}, {"file": "version-corrigee/img/atelier_mezzanine.jpg", "thumb": "version-corrigee/img/t_atelier_mezzanine.jpg", "title": "L’atelier avec mezzanine"}, {"file": "version-corrigee/img/atelier_etage.jpg", "thumb": "version-corrigee/img/t_atelier_etage.jpg", "title": "L’atelier avec étage complet"}];
 function coverHeroes() {
-  HEROES = GAL.filter(g => g.hero).sort((a, b) => (a.heroRank ?? 99) - (b.heroRank ?? 99)); if (!HEROES.length) { $('coverHero').style.backgroundImage = 'url("plan_rez.jpg")'; $('coverHero').style.opacity = '.10'; $('coverHero').style.filter = 'invert(1) grayscale(1)'; return; }
+  HEROES = V2HEROES; if (!HEROES.length) { $('coverHero').style.backgroundImage = 'url("plan_rez.jpg")'; $('coverHero').style.opacity = '.10'; $('coverHero').style.filter = 'invert(1) grayscale(1)'; return; }
   $('coverThumbs').innerHTML = HEROES.map((g, k) => `<button type="button" aria-label="${g.title}" aria-pressed="false"><img src="${g.thumb}" alt=""></button>`).join('');
   $('coverThumbs').querySelectorAll('button').forEach((b, k) => b.onclick = () => { heroTo(k); clearInterval(HT); HT = setInterval(() => heroTo(HI + 1), 7000) });
   heroTo(0); clearInterval(HT); HT = setInterval(() => heroTo(HI + 1), 8000);
@@ -858,7 +884,8 @@ $('cEnter').onclick = () => hideCover('plan'); $('cProps').onclick = () => hideC
 
 document.querySelector('.brand').onclick = showCover;
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && !$('cover').hidden && document.activeElement === document.body) hideCover('plan') });
-showCover();   // la page d'accueil s'ouvre toujours en premier, même si le lien vise une proposition
+document.querySelectorAll('#verseg button').forEach(b => b.onclick = () => { if (b.getAttribute('aria-pressed') !== 'true') location.href = b.dataset.u });
+if (location.hash === '#v1') { history.replaceState(null, '', location.pathname); hideCover('plan') } else showCover();   // la page d'accueil s'ouvre toujours en premier, même si le lien vise une proposition
 fetch('gallery.json').then(r => r.json()).then(g => { GAL = g; coverHeroes(); if (P) { lots(); if (view === 'gal') drawGal() } }).catch(() => {});
 
 Promise.all([fetch('data.json').then(r => r.json()), fetch('site.json').then(r => r.json()).catch(() => null), fetch('scores.json').then(r => r.json()).catch(() => null), fetch('capacity.json').then(r => r.json()).catch(() => null)]).then(([d, s, sc, cp]) => { DATA = d; SITE = s; SC = sc; CAP = cp; route(); sunUI() })
